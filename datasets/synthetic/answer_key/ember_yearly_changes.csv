@@ -1,0 +1,344 @@
+file,line,column,original_value,new_value,change_type,note
+india_yearly_full_release_long_format_synthetic.csv,4,Category,Capacity,capacity,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,16,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,22,Value,12.85,128.5,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,36,Year,2019,19,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,118,(whole row),,,duplicate_row,exact copy of line 117
+india_yearly_full_release_long_format_synthetic.csv,121,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,130,Year,2020,20,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,194,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,234,Value,1.08,108,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,289,(whole row),,,duplicate_row,exact copy of line 288
+india_yearly_full_release_long_format_synthetic.csv,371,Unit,ktCO2,ktCO2 ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,402,(whole row),,,duplicate_row,exact copy of line 401
+india_yearly_full_release_long_format_synthetic.csv,430,Category,Electricity generation,Electricity  generation,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,433,Year,2024,24,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,476,Value,2272.45,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,586,Value,9.89,19.78,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,593,(whole row),,,duplicate_row,exact copy of line 592
+india_yearly_full_release_long_format_synthetic.csv,857,Year,2023,23,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,859,Category,Power sector emissions,Power  sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,864,Year,2024,2024,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,994,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,997,Value,39.63,3.963,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,1089,(whole row),,,duplicate_row,exact copy of line 1088
+india_yearly_full_release_long_format_synthetic.csv,1124,(whole row),,,duplicate_row,exact copy of line 1123
+india_yearly_full_release_long_format_synthetic.csv,1154,Year,2021,2021,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,1210,State,Arunachal Pradesh,arunachal pradesh,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,1539,Value,0.27,n.a.,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,1605,State,Assam,Assam ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,1617,State,Assam,ASSAM,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,1672,Value,53.88,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,1674,State,Assam,Assam ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,1699,Value,1700.27,2125.3375,conflicting_duplicate,copy of line 1698: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,1701,Value,21.66,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,1703,Value,631.29,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,1792,State,Assam,Assam ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,1928,Unit,%,% ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2017,Value,26617.38,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,2021,Unit,%,% ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2104,Category,Power sector emissions,Power  sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2124,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,2171,(whole row),,,duplicate_row,exact copy of line 2170
+india_yearly_full_release_long_format_synthetic.csv,2222,Value,0.01,0.03,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,2251,Category,Power sector emissions,power sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2305,State,Bihar,Bihar ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2320,Year,2024,24,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,2332,Category,Power sector emissions,Power  sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2382,Category,Electricity generation,ELECTRICITY GENERATION,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2395,Year,2019,19,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,2403,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,2410,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2415,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,2510,State,Chandigarh,chandigarh,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2538,State,Chandigarh,Chandigarh  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2553,Category,Power sector emissions,power sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2554,State,Chandigarh,chandigarh,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2620,(whole row),,,duplicate_row,exact copy of line 2619
+india_yearly_full_release_long_format_synthetic.csv,2630,Year,2022,22,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,2737,Unit,MW,MW ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2844,Value,528.33,792.495,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,2866,Unit,%,% ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,2927,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,3014,Unit,ktCO2,KTCO2,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,3053,Unit,MW,MW ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,3148,(whole row),,,duplicate_row,exact copy of line 3147
+india_yearly_full_release_long_format_synthetic.csv,3183,(whole row),,,duplicate_row,exact copy of line 3182
+india_yearly_full_release_long_format_synthetic.csv,3192,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,3289,State,Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli and Daman and Diu ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,3383,(whole row),,,duplicate_row,exact copy of line 3382
+india_yearly_full_release_long_format_synthetic.csv,3530,State,Dadra and Nagar Haveli and Daman and Diu,dadra and nagar haveli and daman and diu,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,3548,Value,55.55,-55.55,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,3686,Unit,%,% ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,3715,Value,0.0,0,conflicting_duplicate,copy of line 3714: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,3732,(whole row),,,duplicate_row,exact copy of line 3731
+india_yearly_full_release_long_format_synthetic.csv,3768,Value,3.69,0.369,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,3787,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,4024,Value,31.12,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,4118,(whole row),,,duplicate_row,exact copy of line 4117
+india_yearly_full_release_long_format_synthetic.csv,4246,Unit,GWh,GWh  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,4272,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,4314,(whole row),,,duplicate_row,exact copy of line 4313
+india_yearly_full_release_long_format_synthetic.csv,4492,Unit,ktCO2,ktCO2  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,4499,Year,2024,24,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,4590,Category,Power sector emissions,Power sector emissions ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,4605,Unit,MW,mw,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,4660,Year,2020,2020,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,4690,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,4705,Value,6.27,31.35,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,4833,Value,112.48,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,4878,Value,870.72,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,4887,State,Gujarat,Gujarat  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,4896,Value,55229.46,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,4947,Unit,GWh,gwh,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,4980,Unit,ktCO2,KTCO2,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,4987,Unit,MW,MW  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5072,Year,2020,20,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,5212,Category,Power sector emissions,Power  sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5225,Value,431.59,4315.9,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,5298,State,Haryana,haryana,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5309,Year,2023,23,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,5328,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5352,Value,38.79,58.185,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,5355,(whole row),,,duplicate_row,exact copy of line 5354
+india_yearly_full_release_long_format_synthetic.csv,5461,Year,2019,19,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,5495,Unit,GWh,GWH,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5498,Year,2019,19,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,5593,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5596,Value,1.66,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,5636,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,5644,(whole row),,,duplicate_row,exact copy of line 5643
+india_yearly_full_release_long_format_synthetic.csv,5698,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,5707,Value,0.14,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,5743,Value,1001.61,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,5744,State,Himachal Pradesh,himachal pradesh,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5751,Year,2022,22,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,5804,(whole row),,,duplicate_row,exact copy of line 5803
+india_yearly_full_release_long_format_synthetic.csv,5904,State,Himachal Pradesh,himachal pradesh,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,5968,Value,10746.75,16120.125,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,6129,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,6134,Year,2021,2021,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,6194,Value,174506.78,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,6377,Value,6422.16,n.a.,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,6405,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,6420,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,6501,Year,2020,2020,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,6597,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,6610,Value,0.28,1.4,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,6625,State,Jammu and Kashmir,jammu and kashmir,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,6754,Year,2023,23,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,6773,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,6787,Category,Capacity,CAPACITY,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,6904,State,Jharkhand,jharkhand,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,6925,Category,Power sector emissions,power sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,6929,Category,Power sector emissions,POWER SECTOR EMISSIONS,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,6962,Year,2020,2020,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,6980,Unit,%,% ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,7031,Value,0.06,-0.06,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,7075,Value,0.0,n.a.,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,7112,Value,0.0,-,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,7200,Year,2023,23,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,7217,Value,5.74,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,7225,State,Jharkhand,Jharkhand  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,7278,Year,2024,24,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,7387,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,7388,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,7416,Value,72.74,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,7542,Category,Power sector emissions,POWER SECTOR EMISSIONS,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,7583,Value,23122.98,-23122.98,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,7597,Value,7460.61,14921.22,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,7692,Value,856.78,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,7714,Value,9505.2,95052,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,7745,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,7794,(whole row),,,duplicate_row,exact copy of line 7793
+india_yearly_full_release_long_format_synthetic.csv,7801,Value,2078.52,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,7857,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,7891,Value,5.21,6.5125,conflicting_duplicate,copy of line 7890: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,7963,Value,336.08,420.1,conflicting_duplicate,copy of line 7962: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,8000,(whole row),,,duplicate_row,exact copy of line 7999
+india_yearly_full_release_long_format_synthetic.csv,8014,Year,2021,2021,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,8028,Year,2022,22,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,8038,Category,Capacity,Capacity  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,8082,Value,0.08,0.1,conflicting_duplicate,copy of line 8081: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,8104,Value,33.6,336,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,8114,Unit,MW,MW ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,8126,Value,81.36,101.7,conflicting_duplicate,copy of line 8125: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,8274,Category,Capacity,capacity,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,8276,Year,2021,2021,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,8360,Value,100.0,-100,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,8369,(whole row),,,duplicate_row,exact copy of line 8368
+india_yearly_full_release_long_format_synthetic.csv,8429,State,Ladakh,LADAKH,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,8435,Value,100.0,300,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,8503,Value,7.8,0.78,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,8553,Value,9.95,19.9,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,8555,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,8586,Category,Capacity,capacity,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,8643,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,8752,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,8810,(whole row),,,duplicate_row,exact copy of line 8809
+india_yearly_full_release_long_format_synthetic.csv,8858,(whole row),,,duplicate_row,exact copy of line 8857
+india_yearly_full_release_long_format_synthetic.csv,8864,(whole row),,,duplicate_row,exact copy of line 8863
+india_yearly_full_release_long_format_synthetic.csv,8957,Year,2023,23,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,8984,State,Lakshadweep,LAKSHADWEEP,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,9011,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,9023,(whole row),,,duplicate_row,exact copy of line 9022
+india_yearly_full_release_long_format_synthetic.csv,9065,Category,Electricity generation,electricity generation,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,9213,Value,2334.71,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,9249,Value,141572.95,-141572.95,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,9365,Value,6014.34,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,9461,Value,146307.67,182884.5875,conflicting_duplicate,copy of line 9460: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,9578,(whole row),,,duplicate_row,exact copy of line 9577
+india_yearly_full_release_long_format_synthetic.csv,9595,(whole row),,,duplicate_row,exact copy of line 9594
+india_yearly_full_release_long_format_synthetic.csv,9662,State,Maharashtra,MAHARASHTRA,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,9770,Category,Electricity generation,ELECTRICITY GENERATION,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,9783,State,Maharashtra,Maharashtra  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,9785,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,9887,Year,2023,23,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,9917,Value,3207.08,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,9926,Value,3.38,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,9939,Value,3.42,342,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,9996,(whole row),,,duplicate_row,exact copy of line 9995
+india_yearly_full_release_long_format_synthetic.csv,10001,(whole row),,,duplicate_row,exact copy of line 10000
+india_yearly_full_release_long_format_synthetic.csv,10012,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,10133,State,Manipur,Manipur ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,10137,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,10144,(whole row),,,duplicate_row,exact copy of line 10143
+india_yearly_full_release_long_format_synthetic.csv,10173,Category,Electricity generation,electricity generation,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,10239,Value,100.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,10299,Year,2022,22,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,10590,Year,2020,2020,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,10662,State,Meghalaya,Meghalaya ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,10736,Value,1056.84,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,10743,(whole row),,,duplicate_row,exact copy of line 10742
+india_yearly_full_release_long_format_synthetic.csv,10746,Category,Power sector emissions,power sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,10790,(whole row),,,duplicate_row,exact copy of line 10789
+india_yearly_full_release_long_format_synthetic.csv,10793,Unit,GWh,GWh ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,10885,Category,Electricity generation,Electricity generation ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,10886,Unit,GWh,GWH,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,10954,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,11039,Value,0.24,1.2,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,11123,Value,148.27,185.3375,conflicting_duplicate,copy of line 11122: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,11356,State,Mizoram,MIZORAM,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,11416,Value,100.0,125,conflicting_duplicate,copy of line 11415: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,11477,(whole row),,,duplicate_row,exact copy of line 11476
+india_yearly_full_release_long_format_synthetic.csv,11526,(whole row),,,duplicate_row,exact copy of line 11525
+india_yearly_full_release_long_format_synthetic.csv,11613,Value,23.99,71.97,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,11621,Year,2021,2021,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,11698,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,11712,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,11739,(whole row),,,duplicate_row,exact copy of line 11738
+india_yearly_full_release_long_format_synthetic.csv,11851,State,Nagaland,Nagaland  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,11861,Year,2024,2024,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,11944,State,Odisha,Odisha ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,11946,Year,2020,20,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,11970,(whole row),,,duplicate_row,exact copy of line 11969
+india_yearly_full_release_long_format_synthetic.csv,12086,Category,Power sector emissions,power sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,12112,Category,Capacity,capacity,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,12195,Value,90.22,9.022,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,12309,(whole row),,,duplicate_row,exact copy of line 12308
+india_yearly_full_release_long_format_synthetic.csv,12349,Unit,MW,MW  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,12431,Category,Electricity generation,ELECTRICITY GENERATION,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,12471,Year,2020,20,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,12652,Value,7.54,75.4,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,12655,Category,Capacity,Capacity  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,12873,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,12894,(whole row),,,duplicate_row,exact copy of line 12893
+india_yearly_full_release_long_format_synthetic.csv,12936,(whole row),,,duplicate_row,exact copy of line 12935
+india_yearly_full_release_long_format_synthetic.csv,12942,Value,468.04,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,13054,Unit,MW,MW  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,13072,(whole row),,,duplicate_row,exact copy of line 13071
+india_yearly_full_release_long_format_synthetic.csv,13077,Unit,GWh,GWH,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,13144,Value,6601.73,8252.1625,conflicting_duplicate,copy of line 13143: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,13196,State,Punjab,Punjab  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,13214,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,13241,Value,1445.58,-,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,13312,Value,705.02,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,13337,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,13347,Year,2022,2022,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,13360,(whole row),,,duplicate_row,exact copy of line 13359
+india_yearly_full_release_long_format_synthetic.csv,13384,Category,Electricity generation,Electricity  generation,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,13390,Value,805.78,-805.78,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,13405,Unit,%,% ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,13447,Value,17.67,26.505,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,13546,Category,Electricity generation,ELECTRICITY GENERATION,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,13570,Year,2019,2019,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,13581,(whole row),,,duplicate_row,exact copy of line 13580
+india_yearly_full_release_long_format_synthetic.csv,13608,(whole row),,,duplicate_row,exact copy of line 13607
+india_yearly_full_release_long_format_synthetic.csv,13682,Value,36.84,3.684,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,13685,Value,1.02,102,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,13702,Value,8.42,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,13728,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,13734,Value,71.95,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,13756,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,13790,Value,6048.83,7561.0375,conflicting_duplicate,copy of line 13789: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,13836,Year,2023,2023,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,13949,State,Rajasthan,RAJASTHAN,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,13955,(whole row),,,duplicate_row,exact copy of line 13954
+india_yearly_full_release_long_format_synthetic.csv,13960,Value,437.99,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,13999,Value,100.0,10000,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,14014,Category,Electricity generation,Electricity generation ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,14042,Value,266.39,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,14108,Value,263.15,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,14165,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,14183,Unit,%,%  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,14220,State,Sikkim,Sikkim ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,14401,Year,2024,24,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,14442,(whole row),,,duplicate_row,exact copy of line 14441
+india_yearly_full_release_long_format_synthetic.csv,14454,Value,13073.63,-13073.63,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,14489,Value,4759.84,5949.8,conflicting_duplicate,copy of line 14488: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,14540,Value,0.0,-,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,14546,(whole row),,,duplicate_row,exact copy of line 14545
+india_yearly_full_release_long_format_synthetic.csv,14632,Category,Electricity generation,electricity generation,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,14659,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,14688,(whole row),,,duplicate_row,exact copy of line 14687
+india_yearly_full_release_long_format_synthetic.csv,14764,Value,23575.19,117875.95,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,14911,(whole row),,,duplicate_row,exact copy of line 14910
+india_yearly_full_release_long_format_synthetic.csv,15062,(whole row),,,duplicate_row,exact copy of line 15061
+india_yearly_full_release_long_format_synthetic.csv,15117,Value,5899.99,29499.95,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,15158,Category,Capacity,CAPACITY,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,15300,Value,332.72,33.272,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,15331,Category,Electricity generation,ELECTRICITY GENERATION,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,15388,Value,328.24,410.3,conflicting_duplicate,copy of line 15387: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,15399,Value,1132.1,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,15405,(whole row),,,duplicate_row,exact copy of line 15404
+india_yearly_full_release_long_format_synthetic.csv,15516,Year,2020,2020,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,15595,Value,3129.81,3912.2625,conflicting_duplicate,copy of line 15594: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,15627,Year,2022,2022,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,15639,Value,0.0,n.a.,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,15642,Category,Electricity generation,Electricity  generation,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,15681,Value,0.32,n.a.,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,15716,(whole row),,,duplicate_row,exact copy of line 15715
+india_yearly_full_release_long_format_synthetic.csv,15792,State,Tripura,Tripura  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,15900,Year,2019,19,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,15936,Category,Power sector emissions,Power  sector emissions,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,15945,Value,22409.0,33613.5,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,16013,Year,2020,20,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,16050,Year,2021,21,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,16118,Value,4481.25,-4481.25,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,16122,State,Uttar Pradesh,uttar pradesh,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,16214,(whole row),,,duplicate_row,exact copy of line 16213
+india_yearly_full_release_long_format_synthetic.csv,16233,Value,124572.2,186858.3,spike,value multiplied (spike)
+india_yearly_full_release_long_format_synthetic.csv,16280,Value,0.73,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,16296,Value,172204.82,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,16395,Value,16.25,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,16450,Value,347.57,34757,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,16459,State,Uttarakhand,Uttarakhand ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,16578,Value,100.0,-100,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,16596,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,16620,Value,15.78,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,16639,Year,2022,22,date_format,day-first date or two-digit year
+india_yearly_full_release_long_format_synthetic.csv,16642,Value,664.0,66.4,decimal_slip,decimal point in the wrong place
+india_yearly_full_release_long_format_synthetic.csv,16646,Value,575.53,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,16653,State,Uttarakhand,Uttarakhand ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,16710,Year,2023,2023,missing_rows,record removed just above this row
+india_yearly_full_release_long_format_synthetic.csv,16824,Value,1.59,1.9875,conflicting_duplicate,copy of line 16823: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,16864,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,16964,Unit,MW,MW  ,label_variant,"spelling, case or spacing changed"
+india_yearly_full_release_long_format_synthetic.csv,17006,Value,67784.56,n.a.,text_in_number,text written into a number cell
+india_yearly_full_release_long_format_synthetic.csv,17022,Value,67784.56,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,17026,Value,0.0,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,17048,(whole row),,,duplicate_row,exact copy of line 17047
+india_yearly_full_release_long_format_synthetic.csv,17081,Value,147.97,,missing_value,value left blank
+india_yearly_full_release_long_format_synthetic.csv,17140,Value,0.0,0,conflicting_duplicate,copy of line 17139: copy differs from the original row
+india_yearly_full_release_long_format_synthetic.csv,17168,Value,7.31,-7.31,negative_value,negative where it is impossible
+india_yearly_full_release_long_format_synthetic.csv,17232,Value,1473.54,1841.925,conflicting_duplicate,copy of line 17231: copy differs from the original row

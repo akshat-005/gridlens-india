@@ -1,0 +1,291 @@
+file,line,column,original_value,new_value,change_type,note
+weighted_daily_mean_utci_india_synthetic.csv,70,(whole row),,,duplicate_row,exact copy of line 69
+weighted_daily_mean_utci_india_synthetic.csv,133,utci,304.8376148643091,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,354,(whole row),,,duplicate_row,exact copy of line 353
+weighted_daily_mean_utci_india_synthetic.csv,420,utci,295.48709493163085,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,421,utci,295.7972061423722,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,422,utci,295.82858100325166,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,423,utci,294.5879505247738,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,424,utci,293.24294452432565,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,425,utci,294.48222065961403,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,426,utci,295.90925987147295,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,427,utci,295.9327641500306,294.9424971916118,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,495,utci,305.71811505641534,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,521,utci,304.84600827383815,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,538,utci,304.3611192369134,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,701,utci,293.3698841276091,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,718,utci,289.422395331642,361.777994,conflicting_duplicate,copy of line 717: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,725,utci,290.83657584103526,29.083658,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,784,utci,291.99786163585657,364.997327,conflicting_duplicate,copy of line 783: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,944,utci,303.014247644899,378.76781,conflicting_duplicate,copy of line 943: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,1023,utci,299.1675554716995,N/A,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,1038,utci,296.86772841359823,N/A,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,1098,utci,289.021638754225,361.277048,conflicting_duplicate,copy of line 1097: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,1118,utci,289.85372801619974,16.703728,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,1156,utci,291.1683391432822,29116.833914,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,1225,date,1982-05-02,02/05/1982,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,1245,(whole row),,,duplicate_row,exact copy of line 1244
+weighted_daily_mean_utci_india_synthetic.csv,1268,utci,304.837659844985,381.047075,conflicting_duplicate,copy of line 1267: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,1287,utci,304.53590269022965,30.45359,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,1335,(whole row),,,duplicate_row,exact copy of line 1334
+weighted_daily_mean_utci_india_synthetic.csv,1353,utci,302.947235742499,29.797236,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,1414,utci,295.79647825883904,22.646478,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,1455,(whole row),,,duplicate_row,exact copy of line 1454
+weighted_daily_mean_utci_india_synthetic.csv,1460,utci,290.7276164984543,363.409521,conflicting_duplicate,copy of line 1459: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,1462,utci,290.56873274920287,-,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,1551,utci,297.9426079938795,29794.260799,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,1576,utci,299.8677670229992,-299.867767,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,1588,utci,302.05980074653445,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,1607,utci,304.62762616220743,31.477626,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,1609,date,1983-05-16,16/05/1983,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,1629,utci,306.06756964967985,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,1669,utci,305.4198873362747,32.269887,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,1724,utci,300.84179431313214,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,1757,date,1983-10-11,11/10/1983,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,1770,utci,296.306634393759,23.156634,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,1864,utci,289.06759527649183,289.37977405842435,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,1865,utci,289.03532296691634,289.37977405842435,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,1866,utci,288.8877891361604,289.37977405842435,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,1867,utci,288.8160905519755,289.37977405842435,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,1868,utci,289.5618105207581,289.37977405842435,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,1869,utci,290.5389043590649,289.37977405842435,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,1870,utci,291.77262784583996,289.37977405842435,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,1913,date,1984-03-15,15/03/1984,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,1954,utci,303.4626765882378,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2093,utci,300.40159345576666,27.251593,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,2203,utci,290.9714904217223,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2280,utci,298.2226696928668,25.07267,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,2282,utci,296.8032059793114,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2324,utci,303.5472066460037,30.354721,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,2327,utci,302.85544072857476,29.705441,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,2424,utci,300.868250983178,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2426,utci,302.68350512945057,301.5735098436349,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,2427,utci,302.96142496110406,301.5735098436349,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,2428,utci,303.34427058797405,301.5735098436349,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,2429,utci,303.2305303952461,301.5735098436349,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,2430,utci,302.55197993225477,301.5735098436349,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,2470,(whole row),,,duplicate_row,exact copy of line 2469
+weighted_daily_mean_utci_india_synthetic.csv,2477,utci,302.8137134561127,29.663713,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,2595,utci,291.20489832150184,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2616,utci,291.53729820744377,18.387298,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,2712,date,1986-05-22,22/05/1986,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,2714,(whole row),,,duplicate_row,exact copy of line 2713
+weighted_daily_mean_utci_india_synthetic.csv,2744,utci,303.02270035578323,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2781,utci,300.0901700461008,375.112713,conflicting_duplicate,copy of line 2780: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,2793,utci,302.30188159204965,29.151882,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,2847,utci,301.4534165345792,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2959,(whole row),,,duplicate_row,exact copy of line 2958
+weighted_daily_mean_utci_india_synthetic.csv,2968,utci,291.9144446611595,-,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,2980,utci,291.73245168967003,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,2996,utci,294.02439202628113,441.036588,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,3078,utci,306.00785560468563,32.857856,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,3091,utci,306.5310969353909,3065.310969,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,3223,(whole row),,,duplicate_row,exact copy of line 3222
+weighted_daily_mean_utci_india_synthetic.csv,3250,utci,296.1959814083695,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,3256,utci,295.3389338929175,369.173667,conflicting_duplicate,copy of line 3255: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,3395,utci,298.3879234689235,25.237923,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,3399,utci,300.9727827460983,27.822783,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,3400,utci,301.2420090432234,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,3412,utci,302.85550836337814,605.711017,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,3465,utci,305.52860360933727,32.378604,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,3863,utci,303.8281520403531,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,3864,utci,302.1669617159012,-302.166962,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,3884,utci,299.2165702598683,374.020713,conflicting_duplicate,copy of line 3883: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,3902,(whole row),,,duplicate_row,exact copy of line 3901
+weighted_daily_mean_utci_india_synthetic.csv,4002,date,1989-11-25,25/11/1989,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,4005,(whole row),,,duplicate_row,exact copy of line 4004
+weighted_daily_mean_utci_india_synthetic.csv,4185,utci,305.01213523810446,3050.121352,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,4218,utci,302.2616437810707,-302.261644,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,4255,(whole row),,,duplicate_row,exact copy of line 4254
+weighted_daily_mean_utci_india_synthetic.csv,4294,utci,301.94407381062706,28.794074,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,4310,utci,301.668602345996,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,4323,utci,300.8169265785772,27.666927,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,4744,date,1991-12-05,05/12/1991,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,4747,utci,292.13710545633063,18.987105,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,4779,(whole row),,,duplicate_row,exact copy of line 4778
+weighted_daily_mean_utci_india_synthetic.csv,4846,utci,294.0231410614086,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,4865,utci,299.2761694830717,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,4906,date,1992-05-17,1992-05-17,missing_rows,3 day(s) removed just above this row
+weighted_daily_mean_utci_india_synthetic.csv,4918,date,1992-05-29,29/05/1992,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,4967,utci,300.730936485086,27.580936,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,5022,date,1992-09-10,10/09/1992,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,5036,utci,301.66560654719484,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,5216,(whole row),,,duplicate_row,exact copy of line 5215
+weighted_daily_mean_utci_india_synthetic.csv,5386,utci,299.6677243648899,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5387,utci,299.86479444093857,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5388,utci,300.5929694328513,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5389,utci,300.8256161422597,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5390,utci,300.9865981283788,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5391,utci,301.30096893463036,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5392,utci,301.0593374980801,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5393,utci,300.846177501237,601.692355,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,5394,utci,301.2079454086189,300.06406191188773,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,5454,utci,295.9680906665415,22.818091,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,5583,utci,299.4892091087688,26.339209,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,5656,utci,306.2580354097324,30.625804,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,5699,(whole row),,,duplicate_row,exact copy of line 5698
+weighted_daily_mean_utci_india_synthetic.csv,5712,utci,300.3014475633911,30030.144756,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,5725,utci,300.974332085316,27.824332,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,5751,utci,301.45606868395464,28.306069,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,6016,utci,306.79510754079035,33.645108,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,6052,utci,304.73804212927666,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,6079,utci,302.6954578428807,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,6232,utci,291.689442882991,583.378886,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,6420,utci,303.21147556035925,30321.147556,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,6496,date,1996-09-21,21/09/1996,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,6756,utci,305.80110665522517,611.602213,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,6794,utci,302.34600775261265,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,6863,utci,302.0098170324476,28.859817,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,6956,utci,289.298524569799,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,6980,date,1998-01-18,18/01/1998,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,7010,utci,294.28710772791374,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,7041,utci,296.52816676776445,370.660208,conflicting_duplicate,copy of line 7040: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,7051,utci,296.63605060389,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,7067,utci,302.05482741728355,28.904827,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,7101,(whole row),,,duplicate_row,exact copy of line 7100
+weighted_daily_mean_utci_india_synthetic.csv,7103,utci,306.8734694749884,-,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,7177,utci,303.2839852941623,379.104982,conflicting_duplicate,copy of line 7176: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,7183,utci,302.43332674643995,29.283327,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,7244,date,1998-10-06,06/10/1998,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,7382,utci,294.2286557292496,21.078656,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,7402,utci,295.4860729055975,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,7474,date,1999-05-24,24/05/1999,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,7530,date,1999-07-19,19/07/1999,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,7607,(whole row),,,duplicate_row,exact copy of line 7606
+weighted_daily_mean_utci_india_synthetic.csv,7693,date,1999-12-28,28/12/1999,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,7759,date,2000-03-03,03/03/2000,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,7821,utci,304.21515002122845,31.06515,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,8052,utci,288.8356884190635,N/A,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,8114,utci,294.6122476145596,n.a.,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,8223,utci,304.2048233230405,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,8234,(whole row),,,duplicate_row,exact copy of line 8233
+weighted_daily_mean_utci_india_synthetic.csv,8265,utci,301.56470867514673,452.347063,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,8369,utci,298.7684268019749,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,8445,(whole row),,,duplicate_row,exact copy of line 8444
+weighted_daily_mean_utci_india_synthetic.csv,8599,utci,304.12670019473325,3041.267002,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,8707,utci,301.80642238976,1509.032112,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,8736,(whole row),,,duplicate_row,exact copy of line 8735
+weighted_daily_mean_utci_india_synthetic.csv,8738,utci,296.70786503381765,23.557865,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,8807,(whole row),,,duplicate_row,exact copy of line 8806
+weighted_daily_mean_utci_india_synthetic.csv,8949,date,2003-06-02,02/06/2003,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,8999,(whole row),,,duplicate_row,exact copy of line 8998
+weighted_daily_mean_utci_india_synthetic.csv,9191,utci,290.32743620516277,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,9215,date,2004-02-26,2004-02-26,missing_rows,4 day(s) removed just above this row
+weighted_daily_mean_utci_india_synthetic.csv,9258,utci,301.70949663688083,-301.709497,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,9283,date,2004-05-04,04/05/2004,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,9284,utci,302.7423971399736,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,9288,utci,305.55908563150274,305.2433008048083,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9289,utci,305.17912228394346,305.2433008048083,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9290,utci,305.2849224141039,305.2433008048083,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9291,utci,305.3427988146463,305.2433008048083,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9292,utci,305.69581834719196,305.2433008048083,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9352,utci,302.78065732568723,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,9452,utci,297.7222089251323,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,9516,utci,291.75850043984997,18.6085,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,9559,(whole row),,,duplicate_row,exact copy of line 9558
+weighted_daily_mean_utci_india_synthetic.csv,9571,date,2005-02-19,2005-02-19,missing_rows,4 day(s) removed just above this row
+weighted_daily_mean_utci_india_synthetic.csv,9581,date,2005-03-01,01/03/2005,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,9835,(whole row),,,duplicate_row,exact copy of line 9834
+weighted_daily_mean_utci_india_synthetic.csv,9849,(whole row),,,duplicate_row,exact copy of line 9848
+weighted_daily_mean_utci_india_synthetic.csv,9896,date,2006-01-12,2006-01-12,missing_rows,4 day(s) removed just above this row
+weighted_daily_mean_utci_india_synthetic.csv,9922,utci,293.17534465013773,1465.876723,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,9942,utci,296.7281663697427,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,9943,utci,295.9279733414497,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,9945,utci,296.15159981840975,23.0016,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,9952,utci,297.85969200719313,297.97385243574746,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9953,utci,295.2721098981505,297.97385243574746,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9954,utci,294.7722569445078,297.97385243574746,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9955,utci,295.83647912360806,297.97385243574746,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9956,utci,296.76351736824705,297.97385243574746,stuck_sensor,value repeats an earlier day
+weighted_daily_mean_utci_india_synthetic.csv,9996,utci,302.27544289909804,3022.754429,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,10130,utci,302.0848951730835,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,10171,date,2006-10-14,14/10/2006,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,10237,utci,291.1049934160204,-291.104993,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,10268,utci,289.90651745534853,434.859776,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,10343,utci,300.20276209661506,27.052762,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,10377,date,2007-05-08,08/05/2007,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,10380,utci,304.8618834999692,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,10386,utci,305.6695763439131,32.519576,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,10400,date,2007-05-31,31/05/2007,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,10454,utci,302.572699096238,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,10536,utci,299.7234509746242,26.573451,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,10562,(whole row),,,duplicate_row,exact copy of line 10561
+weighted_daily_mean_utci_india_synthetic.csv,10691,(whole row),,,duplicate_row,exact copy of line 10690
+weighted_daily_mean_utci_india_synthetic.csv,10730,utci,303.69318745363483,911.079562,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,10788,utci,301.727048015416,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,10954,utci,294.2021873097117,21.052187,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,11006,utci,292.99570862926254,19.845709,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,11040,(whole row),,,duplicate_row,exact copy of line 11039
+weighted_daily_mean_utci_india_synthetic.csv,11063,utci,298.56389832092026,25.413898,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,11068,utci,298.4397907126903,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,11098,utci,302.3778611977413,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,11297,date,2009-11-10,10/11/2009,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,11325,utci,292.10305985848674,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,11354,utci,289.2841628806627,16.134163,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,11412,utci,298.1743148784154,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,11498,utci,306.07844886867593,3060.784489,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,11508,(whole row),,,duplicate_row,exact copy of line 11507
+weighted_daily_mean_utci_india_synthetic.csv,11632,date,2010-10-10,10/10/2010,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,11652,(whole row),,,duplicate_row,exact copy of line 11651
+weighted_daily_mean_utci_india_synthetic.csv,11662,utci,296.55955490773516,370.699444,conflicting_duplicate,copy of line 11661: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,11771,utci,293.7283162990761,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,11868,(whole row),,,duplicate_row,exact copy of line 11867
+weighted_daily_mean_utci_india_synthetic.csv,11905,date,2011-07-07,07/07/2011,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,11909,utci,302.97598895734916,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,11975,(whole row),,,duplicate_row,exact copy of line 11974
+weighted_daily_mean_utci_india_synthetic.csv,12026,(whole row),,,duplicate_row,exact copy of line 12025
+weighted_daily_mean_utci_india_synthetic.csv,12037,utci,296.47771371703544,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,12069,(whole row),,,duplicate_row,exact copy of line 12068
+weighted_daily_mean_utci_india_synthetic.csv,12144,utci,293.2930246318826,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,12146,(whole row),,,duplicate_row,exact copy of line 12145
+weighted_daily_mean_utci_india_synthetic.csv,12195,utci,302.695854798697,605.39171,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,12244,utci,305.72055475877033,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,12423,(whole row),,,duplicate_row,exact copy of line 12422
+weighted_daily_mean_utci_india_synthetic.csv,12438,utci,291.9674947856087,-291.967495,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,12478,utci,288.1664018504664,15.016402,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,12493,utci,290.6476115078555,17.497612,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,12501,utci,291.48483370280707,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,12572,utci,304.4401257076287,3044.401257,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,12619,(whole row),,,duplicate_row,exact copy of line 12618
+weighted_daily_mean_utci_india_synthetic.csv,12675,utci,300.62845970449905,27.47846,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,12808,(whole row),,,duplicate_row,exact copy of line 12807
+weighted_daily_mean_utci_india_synthetic.csv,12814,(whole row),,,duplicate_row,exact copy of line 12813
+weighted_daily_mean_utci_india_synthetic.csv,13036,(whole row),,,duplicate_row,exact copy of line 13035
+weighted_daily_mean_utci_india_synthetic.csv,13094,(whole row),,,duplicate_row,exact copy of line 13093
+weighted_daily_mean_utci_india_synthetic.csv,13112,utci,299.46157183100894,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,13156,utci,294.1452391956192,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,13235,date,2015-02-16,16/02/2015,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,13242,utci,296.65007436352795,n.a.,text_in_number,text written into a number cell
+weighted_daily_mean_utci_india_synthetic.csv,13248,date,2015-03-05,2015-03-05,missing_rows,4 day(s) removed just above this row
+weighted_daily_mean_utci_india_synthetic.csv,13350,date,2015-06-15,15/06/2015,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,13371,date,2015-07-10,2015-07-10,missing_rows,4 day(s) removed just above this row
+weighted_daily_mean_utci_india_synthetic.csv,13441,utci,302.9942472054972,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,13478,utci,299.09572476922324,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,13552,utci,292.84516863874484,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,13692,(whole row),,,duplicate_row,exact copy of line 13691
+weighted_daily_mean_utci_india_synthetic.csv,13790,utci,302.44595080544826,-302.445951,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,13870,utci,293.7786758043037,881.336027,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,13931,date,2017-01-19,19/01/2017,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,14027,utci,302.79870514892144,454.198058,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,14072,date,2017-06-09,09/06/2017,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,14085,(whole row),,,duplicate_row,exact copy of line 14084
+weighted_daily_mean_utci_india_synthetic.csv,14134,utci,303.0842601390313,378.855325,conflicting_duplicate,copy of line 14133: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,14302,utci,290.5722191150099,435.858329,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,14303,utci,290.28409976043383,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,14402,date,2018-05-03,03/05/2018,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,14429,utci,305.89374896412824,-305.893749,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,14483,(whole row),,,duplicate_row,exact copy of line 14482
+weighted_daily_mean_utci_india_synthetic.csv,14601,utci,294.8014333002647,29480.14333,decimal_slip,decimal point in the wrong place
+weighted_daily_mean_utci_india_synthetic.csv,14683,date,2019-02-07,07/02/2019,date_format,day-first date or two-digit year
+weighted_daily_mean_utci_india_synthetic.csv,14685,utci,288.947299865323,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,14700,utci,293.83302863347103,20.683029,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,14814,utci,305.3221692919038,381.652712,conflicting_duplicate,copy of line 14813: copy differs from the original row
+weighted_daily_mean_utci_india_synthetic.csv,14845,(whole row),,,duplicate_row,exact copy of line 14844
+weighted_daily_mean_utci_india_synthetic.csv,14973,utci,295.5559394504904,591.111879,spike,value multiplied (spike)
+weighted_daily_mean_utci_india_synthetic.csv,15052,utci,289.39658282191095,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,15097,utci,299.58522875495674,26.435229,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,15165,utci,304.23651907999766,,missing_value,value left blank
+weighted_daily_mean_utci_india_synthetic.csv,15177,utci,304.14801792478335,30.998018,unit_mix_K_vs_C,Celsius value in a Kelvin column
+weighted_daily_mean_utci_india_synthetic.csv,15189,utci,304.71703912661616,-304.717039,negative_value,negative where it is impossible
+weighted_daily_mean_utci_india_synthetic.csv,15373,(whole row),,,duplicate_row,exact copy of line 15372
+weighted_daily_mean_utci_india_synthetic.csv,15375,utci,289.29460913392666,361.618261,conflicting_duplicate,copy of line 15374: copy differs from the original row

@@ -1,0 +1,1853 @@
+{
+  "coverage": {
+    "ember_monthly": [
+      "2019-01-01",
+      "2025-11-01"
+    ],
+    "demand_daily": [
+      "2013-01-01",
+      "2024-04-28"
+    ],
+    "weather_daily": [
+      "2013-01-01",
+      "2024-04-28"
+    ]
+  },
+  "national_yearly": [
+    {
+      "year": 2019,
+      "months": 12,
+      "gen_gwh": 1378509.82,
+      "coal_gwh": 998835.23,
+      "renewables_gwh": 286427.82,
+      "wind_solar_gwh": 109581.95,
+      "solar_gwh": 46267.67,
+      "wind_gwh": 63314.28,
+      "hydro_gwh": 161716.14,
+      "nuclear_gwh": 45162.88,
+      "fossil_gwh": 1046919.12,
+      "emissions_kt": 853374.52,
+      "renewable_share_pct": 20.778076140219298,
+      "wind_solar_share_pct": 7.949304996608583,
+      "coal_share_pct": 72.45760715727073,
+      "co2_intensity_g_per_kwh": 619.0558149233931
+    },
+    {
+      "year": 2020,
+      "months": 12,
+      "gen_gwh": 1342629.08,
+      "coal_gwh": 947534.03,
+      "renewables_gwh": 298182.64,
+      "wind_solar_gwh": 119110.93000000001,
+      "solar_gwh": 58683.509999999995,
+      "wind_gwh": 60427.42,
+      "hydro_gwh": 163364.8,
+      "nuclear_gwh": 44613.11,
+      "fossil_gwh": 999833.3300000001,
+      "emissions_kt": 813949.28,
+      "renewable_share_pct": 22.20886203358563,
+      "wind_solar_share_pct": 8.87146954987747,
+      "coal_share_pct": 70.57303049029744,
+      "co2_intensity_g_per_kwh": 606.2354019622455
+    },
+    {
+      "year": 2021,
+      "months": 12,
+      "gen_gwh": 1470121.55,
+      "coal_gwh": 1072844.71,
+      "renewables_gwh": 313878.08,
+      "wind_solar_gwh": 136400.15,
+      "solar_gwh": 68305.89,
+      "wind_gwh": 68094.26000000001,
+      "hydro_gwh": 159985.35,
+      "nuclear_gwh": 43917.93,
+      "fossil_gwh": 1112325.54,
+      "emissions_kt": 911102.27,
+      "renewable_share_pct": 21.35048493099091,
+      "wind_solar_share_pct": 9.278154585245009,
+      "coal_share_pct": 72.97659911182174,
+      "co2_intensity_g_per_kwh": 619.7462175831652
+    },
+    {
+      "year": 2022,
+      "months": 12,
+      "gen_gwh": 1594834.18,
+      "coal_gwh": 1164741.46,
+      "renewables_gwh": 358564.9,
+      "wind_solar_gwh": 165205.47999999998,
+      "solar_gwh": 95160.31,
+      "wind_gwh": 70045.17,
+      "hydro_gwh": 174506.8,
+      "nuclear_gwh": 46194.68,
+      "fossil_gwh": 1190074.6,
+      "emissions_kt": 981474.6,
+      "renewable_share_pct": 22.482895369097246,
+      "wind_solar_share_pct": 10.358787269031316,
+      "coal_share_pct": 73.03213554151442,
+      "co2_intensity_g_per_kwh": 615.4085561421815
+    },
+    {
+      "year": 2023,
+      "months": 12,
+      "gen_gwh": 1704979.42,
+      "coal_gwh": 1265172.25,
+      "renewables_gwh": 361866.73,
+      "wind_solar_gwh": 195515.74,
+      "solar_gwh": 113409.35,
+      "wind_gwh": 82106.39,
+      "hydro_gwh": 148747.5,
+      "nuclear_gwh": 48204.43,
+      "fossil_gwh": 1294908.26,
+      "emissions_kt": 1066112.3800000001,
+      "renewable_share_pct": 21.224111315079686,
+      "wind_solar_share_pct": 11.467337242111697,
+      "coal_share_pct": 74.20454670356081,
+      "co2_intensity_g_per_kwh": 625.2934009021646
+    },
+    {
+      "year": 2024,
+      "months": 12,
+      "gen_gwh": 1804423.83,
+      "coal_gwh": 1327955.71,
+      "renewables_gwh": 387472.44,
+      "wind_solar_gwh": 215339.22,
+      "solar_gwh": 133795.05,
+      "wind_gwh": 81544.17,
+      "hydro_gwh": 155796.69,
+      "nuclear_gwh": 54704.06,
+      "fossil_gwh": 1362247.33,
+      "emissions_kt": 1120726.33,
+      "renewable_share_pct": 21.47347167322657,
+      "wind_solar_share_pct": 11.93396010514891,
+      "coal_share_pct": 73.59444538038493,
+      "co2_intensity_g_per_kwh": 621.099273555925
+    },
+    {
+      "year": 2025,
+      "months": 11,
+      "gen_gwh": 1677496.99,
+      "coal_gwh": 1173080.15,
+      "renewables_gwh": 430550.11,
+      "wind_solar_gwh": 248235.7,
+      "solar_gwh": 149238.23,
+      "wind_gwh": 98997.47,
+      "hydro_gwh": 167788.02,
+      "nuclear_gwh": 49593.52,
+      "fossil_gwh": 1197353.36,
+      "emissions_kt": 989594.82,
+      "renewable_share_pct": 25.666222506902976,
+      "wind_solar_share_pct": 14.797981843174574,
+      "coal_share_pct": 69.93038777375094,
+      "co2_intensity_g_per_kwh": 589.9234549446196
+    }
+  ],
+  "generation_growth": {
+    "first_year": 2019,
+    "last_full_year": 2024,
+    "total_pct": 30.896697565781572,
+    "cagr_pct": 5.5323812998125055,
+    "covid_2020_yoy_pct": -2.6028643016848485,
+    "yoy_pct": {
+      "2020": -2.6028643016848485,
+      "2021": 9.495732805072276,
+      "2022": 8.483150934016304,
+      "2023": 6.9063756835209045,
+      "2024": 5.8325871170926025
+    }
+  },
+  "jan_nov_2025_vs_2024": {
+    "total": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 1677496.9900000002,
+      "old": 1663538.6300000004,
+      "pct": 0.8390763970416382,
+      "y_new": 2025,
+      "y_old": 2024
+    },
+    "coal": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 1173080.15,
+      "old": 1221345.78,
+      "pct": -3.951839912199162,
+      "y_new": 2025,
+      "y_old": 2024
+    },
+    "solar": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 149238.23,
+      "old": 123087.84,
+      "pct": 21.245307416232183,
+      "y_new": 2025,
+      "y_old": 2024
+    },
+    "wind": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 98997.47,
+      "old": 75796.68,
+      "pct": 30.609243043362856,
+      "y_new": 2025,
+      "y_old": 2024
+    },
+    "wind_solar": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 248235.69999999998,
+      "old": 198884.52,
+      "pct": 24.813987534072535,
+      "y_new": 2025,
+      "y_old": 2024
+    },
+    "renewables": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 430550.11000000004,
+      "old": 359953.46,
+      "pct": 19.612716043901912,
+      "y_new": 2025,
+      "y_old": 2024
+    },
+    "hydro": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 167788.02,
+      "old": 147243.83,
+      "pct": 13.952496345687294,
+      "y_new": 2025,
+      "y_old": 2024
+    },
+    "emissions": {
+      "months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "new": 989594.8200000001,
+      "old": 1031121.7600000002,
+      "pct": -4.027355605413674,
+      "y_new": 2025,
+      "y_old": 2024
+    }
+  },
+  "fuel_mix_pct": {
+    "2019": {
+      "coal": 72.458,
+      "gas": 3.481,
+      "other_fossil": 0.008,
+      "nuclear": 3.276,
+      "hydro": 11.731,
+      "solar": 3.356,
+      "wind": 4.593,
+      "bioenergy": 1.07,
+      "other_renewables": 0.028
+    },
+    "2024": {
+      "coal": 73.594,
+      "gas": 1.88,
+      "other_fossil": 0.02,
+      "nuclear": 3.032,
+      "hydro": 8.634,
+      "solar": 7.415,
+      "wind": 4.519,
+      "bioenergy": 0.747,
+      "other_renewables": 0.158
+    }
+  },
+  "mix_shift_pp": {
+    "coal": 1.1359999999999957,
+    "gas": -1.601,
+    "other_fossil": 0.012,
+    "nuclear": -0.24399999999999977,
+    "hydro": -3.0969999999999995,
+    "solar": 4.059,
+    "wind": -0.07399999999999984,
+    "bioenergy": -0.32300000000000006,
+    "other_renewables": 0.13
+  },
+  "solar_capacity": {
+    "first_period": "2019-03-01",
+    "first_mw": 28225.72,
+    "last_period": "2025-11-01",
+    "last_mw": 132594.98,
+    "multiple": 4.697665108277132
+  },
+  "capacity_gw_last": {
+    "coal": 226.25683999999998,
+    "gas": 20.12241,
+    "nuclear": 8.78,
+    "hydro": 55.53727,
+    "solar": 132.59498000000002,
+    "wind": 53.9817,
+    "bioenergy": 11.61018
+  },
+  "trend_generation": {
+    "ols_log_month_fe": {
+      "n": 83,
+      "slope_per_year": 0.056833297250503234,
+      "ci_low": 0.04671557206980455,
+      "ci_high": 0.06695102243120192,
+      "p_value": 3.438615688343656e-28,
+      "r2": 0.8556336760045583,
+      "growth_pct_per_year": 5.847934427023915,
+      "growth_ci_pct": [
+        4.782393629814252,
+        6.924310796424571
+      ]
+    },
+    "ols_excluding_2020": {
+      "n": 71,
+      "slope_per_year": 0.05183344355057362,
+      "ci_low": 0.04589800240652119,
+      "ci_high": 0.05776888469462605,
+      "p_value": 1.1254342436279269e-65,
+      "r2": 0.9144268701202942,
+      "growth_pct_per_year": 5.320031059984376,
+      "growth_ci_pct": [
+        4.6967617333265155,
+        5.947010765522354
+      ]
+    },
+    "theil_sen_gwh_per_year": {
+      "n": 83,
+      "slope_per_year": 7172.4529278221735,
+      "ci_low": 6480.911703542961,
+      "ci_high": 7914.056876712327
+    },
+    "ols_gwh_per_year": {
+      "n": 83,
+      "slope_per_year": 7462.405220706155,
+      "ci_low": 6208.438310848078,
+      "ci_high": 8716.372130564232,
+      "p_value": 1.9508700020507738e-31,
+      "r2": 0.8666410898953524
+    }
+  },
+  "trend_solar_share": {
+    "n": 83,
+    "slope_per_year": 0.878981357309145,
+    "ci_low": 0.7982894628859845,
+    "ci_high": 0.9596732517323054,
+    "p_value": 3.8995343972915706e-101,
+    "r2": 0.9457732546637713
+  },
+  "generation_anomalies": [
+    {
+      "period": "2020-04-01",
+      "gen_gwh": 91499.53,
+      "robust_z": -6.604246397223643
+    }
+  ],
+  "seasonal_index_generation": {
+    "1": 0.9635890439674402,
+    "2": 0.9144453615369962,
+    "3": 1.0096099172013442,
+    "4": 0.9957699243639202,
+    "5": 1.0513246395337965,
+    "6": 1.0527585233505976,
+    "7": 1.0623994673161623,
+    "8": 1.0664872891286017,
+    "9": 1.0226050285767574,
+    "10": 0.9889570632733827,
+    "11": 0.9039495355662795,
+    "12": 0.9681042061847216
+  },
+  "seasonal_renewable_share_pct": {
+    "ren_share": {
+      "1": 16.677564831502863,
+      "2": 17.39313462664749,
+      "3": 17.591014713088885,
+      "4": 18.370311026033708,
+      "5": 22.34789812179287,
+      "6": 24.653272181310808,
+      "7": 27.162287051374676,
+      "8": 28.859896382984672,
+      "9": 26.803558997871082,
+      "10": 21.250545454587947,
+      "11": 18.30316374185156,
+      "12": 18.00094430614439
+    },
+    "solar_share": {
+      "1": 4.97627570179688,
+      "2": 5.717368967475437,
+      "3": 5.952082396639976,
+      "4": 5.862556692726272,
+      "5": 5.7544677630680185,
+      "6": 5.23996943317676,
+      "7": 4.631255384650044,
+      "8": 4.734844389105047,
+      "9": 5.1826144871832,
+      "10": 5.843721719347724,
+      "11": 5.645949187782115,
+      "12": 5.497739763055726
+    },
+    "wind_share": {
+      "1": 2.9660079183675205,
+      "2": 2.9089070592443473,
+      "3": 2.8926473548938048,
+      "4": 3.140780788077477,
+      "5": 5.711025497883394,
+      "6": 7.1080060609337465,
+      "7": 7.993919772479612,
+      "8": 7.309269766615195,
+      "9": 5.215659108813848,
+      "10": 2.5280607378246582,
+      "11": 2.6606837559110486,
+      "12": 3.4855390642432105
+    }
+  },
+  "states_last_full_year": [
+    {
+      "state": "Uttar Pradesh",
+      "months": 12,
+      "gen_gwh": 172204.84,
+      "renewables_gwh": 8549.54,
+      "wind_solar_gwh": 4604.39,
+      "coal_gwh": 158770.84,
+      "emissions_kt": 131712.46,
+      "cap_mw": 6609.07,
+      "renewable_share_pct": 4.965,
+      "coal_share_pct": 92.199,
+      "co2_intensity": 764.859,
+      "share_of_national_pct": 9.543
+    },
+    {
+      "state": "Maharashtra",
+      "months": 12,
+      "gen_gwh": 170996.97,
+      "renewables_gwh": 24393.52,
+      "wind_solar_gwh": 14836.02,
+      "coal_gwh": 132133.31,
+      "emissions_kt": 112681.44,
+      "cap_mw": 22021.07,
+      "renewable_share_pct": 14.265,
+      "coal_share_pct": 77.272,
+      "co2_intensity": 658.967,
+      "share_of_national_pct": 9.477
+    },
+    {
+      "state": "Chhattisgarh",
+      "months": 12,
+      "gen_gwh": 167859.39,
+      "renewables_gwh": 3377.17,
+      "wind_solar_gwh": 1407.01,
+      "coal_gwh": 164482.22,
+      "emissions_kt": 135295.75,
+      "cap_mw": 1807.34,
+      "renewable_share_pct": 2.012,
+      "coal_share_pct": 97.988,
+      "co2_intensity": 806.006,
+      "share_of_national_pct": 9.303
+    },
+    {
+      "state": "Madhya Pradesh",
+      "months": 12,
+      "gen_gwh": 165155.83,
+      "renewables_gwh": 18848.16,
+      "wind_solar_gwh": 10737.05,
+      "coal_gwh": 146307.67,
+      "emissions_kt": 120549.05,
+      "cap_mw": 10311.94,
+      "renewable_share_pct": 11.412,
+      "coal_share_pct": 88.588,
+      "co2_intensity": 729.911,
+      "share_of_national_pct": 9.153
+    },
+    {
+      "state": "Gujarat",
+      "months": 12,
+      "gen_gwh": 153613.2,
+      "renewables_gwh": 48245.43,
+      "wind_solar_gwh": 42019.03,
+      "coal_gwh": 84615.28,
+      "emissions_kt": 75595.63,
+      "cap_mw": 33322.84,
+      "renewable_share_pct": 31.407,
+      "coal_share_pct": 55.083,
+      "co2_intensity": 492.117,
+      "share_of_national_pct": 8.513
+    },
+    {
+      "state": "Tamil Nadu",
+      "months": 12,
+      "gen_gwh": 129682.16,
+      "renewables_gwh": 36355.3,
+      "wind_solar_gwh": 31162.02,
+      "coal_gwh": 75321.83,
+      "emissions_kt": 63958.22,
+      "cap_mw": 26714.07,
+      "renewable_share_pct": 28.034,
+      "coal_share_pct": 58.082,
+      "co2_intensity": 493.192,
+      "share_of_national_pct": 7.187
+    },
+    {
+      "state": "Rajasthan",
+      "months": 12,
+      "gen_gwh": 127371.43,
+      "renewables_gwh": 54407.75,
+      "wind_solar_gwh": 53071.73,
+      "coal_gwh": 64464.09,
+      "emissions_kt": 55787.82,
+      "cap_mw": 33426.43,
+      "renewable_share_pct": 42.716,
+      "coal_share_pct": 50.611,
+      "co2_intensity": 437.993,
+      "share_of_national_pct": 7.059
+    },
+    {
+      "state": "West Bengal",
+      "months": 12,
+      "gen_gwh": 97154.38,
+      "renewables_gwh": 4556.8,
+      "wind_solar_gwh": 263.23,
+      "coal_gwh": 92597.58,
+      "emissions_kt": 76066.83,
+      "cap_mw": 2098.68,
+      "renewable_share_pct": 4.69,
+      "coal_share_pct": 95.31,
+      "co2_intensity": 782.948,
+      "share_of_national_pct": 5.384
+    },
+    {
+      "state": "Karnataka",
+      "months": 12,
+      "gen_gwh": 95775.13,
+      "renewables_gwh": 44346.16,
+      "wind_solar_gwh": 28161.45,
+      "coal_gwh": 43784.73,
+      "emissions_kt": 37774.47,
+      "cap_mw": 23446.12,
+      "renewable_share_pct": 46.302,
+      "coal_share_pct": 45.716,
+      "co2_intensity": 394.408,
+      "share_of_national_pct": 5.308
+    },
+    {
+      "state": "Andhra Pradesh",
+      "months": 12,
+      "gen_gwh": 90639.26,
+      "renewables_gwh": 18943.58,
+      "wind_solar_gwh": 15393.67,
+      "coal_gwh": 71659.23,
+      "emissions_kt": 59350.23,
+      "cap_mw": 11174.62,
+      "renewable_share_pct": 20.9,
+      "coal_share_pct": 79.06,
+      "co2_intensity": 654.796,
+      "share_of_national_pct": 5.023
+    },
+    {
+      "state": "Odisha",
+      "months": 12,
+      "gen_gwh": 75821.5,
+      "renewables_gwh": 7690.13,
+      "wind_solar_gwh": 779.87,
+      "coal_gwh": 68131.37,
+      "emissions_kt": 56085.88,
+      "cap_mw": 2945.32,
+      "renewable_share_pct": 10.142,
+      "coal_share_pct": 89.858,
+      "co2_intensity": 739.709,
+      "share_of_national_pct": 4.202
+    },
+    {
+      "state": "Telangana",
+      "months": 12,
+      "gen_gwh": 69769.87,
+      "renewables_gwh": 12513.12,
+      "wind_solar_gwh": 7134.4,
+      "coal_gwh": 57256.75,
+      "emissions_kt": 47434.95,
+      "cap_mw": 7688.34,
+      "renewable_share_pct": 17.935,
+      "coal_share_pct": 82.065,
+      "co2_intensity": 679.877,
+      "share_of_national_pct": 3.867
+    },
+    {
+      "state": "Bihar",
+      "months": 12,
+      "gen_gwh": 60983.7,
+      "renewables_gwh": 407.41,
+      "wind_solar_gwh": 293.15,
+      "coal_gwh": 60576.29,
+      "emissions_kt": 49710.37,
+      "cap_mw": 527.96,
+      "renewable_share_pct": 0.668,
+      "coal_share_pct": 99.332,
+      "co2_intensity": 815.142,
+      "share_of_national_pct": 3.38
+    },
+    {
+      "state": "Himachal Pradesh",
+      "months": 12,
+      "gen_gwh": 42841.77,
+      "renewables_gwh": 42841.77,
+      "wind_solar_gwh": 84.14,
+      "coal_gwh": 0.0,
+      "emissions_kt": 1030.24,
+      "cap_mw": 11454.44,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 24.048,
+      "share_of_national_pct": 2.374
+    },
+    {
+      "state": "Punjab",
+      "months": 12,
+      "gen_gwh": 41114.22,
+      "renewables_gwh": 7260.38,
+      "wind_solar_gwh": 1301.59,
+      "coal_gwh": 33853.84,
+      "emissions_kt": 28168.73,
+      "cap_mw": 3226.7,
+      "renewable_share_pct": 17.659,
+      "coal_share_pct": 82.341,
+      "co2_intensity": 685.134,
+      "share_of_national_pct": 2.279
+    },
+    {
+      "state": "Jharkhand",
+      "months": 12,
+      "gen_gwh": 39252.13,
+      "renewables_gwh": 267.8,
+      "wind_solar_gwh": 17.64,
+      "coal_gwh": 38984.33,
+      "emissions_kt": 31974.0,
+      "cap_mw": 434.06,
+      "renewable_share_pct": 0.682,
+      "coal_share_pct": 99.318,
+      "co2_intensity": 814.58,
+      "share_of_national_pct": 2.175
+    },
+    {
+      "state": "Haryana",
+      "months": 12,
+      "gen_gwh": 32456.58,
+      "renewables_gwh": 2103.09,
+      "wind_solar_gwh": 1394.65,
+      "coal_gwh": 30138.12,
+      "emissions_kt": 24987.79,
+      "cap_mw": 2353.08,
+      "renewable_share_pct": 6.48,
+      "coal_share_pct": 92.857,
+      "co2_intensity": 769.884,
+      "share_of_national_pct": 1.799
+    },
+    {
+      "state": "Uttarakhand",
+      "months": 12,
+      "gen_gwh": 16893.04,
+      "renewables_gwh": 15800.91,
+      "wind_solar_gwh": 331.8,
+      "coal_gwh": 0.0,
+      "emissions_kt": 973.5,
+      "cap_mw": 5004.48,
+      "renewable_share_pct": 93.535,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 57.627,
+      "share_of_national_pct": 0.936
+    },
+    {
+      "state": "Jammu and Kashmir",
+      "months": 12,
+      "gen_gwh": 15940.65,
+      "renewables_gwh": 15940.65,
+      "wind_solar_gwh": 0.0,
+      "coal_gwh": 0.0,
+      "emissions_kt": 382.57,
+      "cap_mw": 3624.29,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 24.0,
+      "share_of_national_pct": 0.883
+    },
+    {
+      "state": "Assam",
+      "months": 12,
+      "gen_gwh": 9628.88,
+      "renewables_gwh": 1428.17,
+      "wind_solar_gwh": 306.92,
+      "coal_gwh": 4811.53,
+      "emissions_kt": 5647.78,
+      "cap_mw": 571.55,
+      "renewable_share_pct": 14.832,
+      "coal_share_pct": 49.97,
+      "co2_intensity": 586.546,
+      "share_of_national_pct": 0.534
+    },
+    {
+      "state": "Kerala",
+      "months": 12,
+      "gen_gwh": 9253.42,
+      "renewables_gwh": 9251.89,
+      "wind_solar_gwh": 1677.69,
+      "coal_gwh": 0.0,
+      "emissions_kt": 267.54,
+      "cap_mw": 3560.33,
+      "renewable_share_pct": 99.983,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 28.913,
+      "share_of_national_pct": 0.513
+    },
+    {
+      "state": "Tripura",
+      "months": 12,
+      "gen_gwh": 5226.43,
+      "renewables_gwh": 5.89,
+      "wind_solar_gwh": 5.89,
+      "coal_gwh": 0.0,
+      "emissions_kt": 2558.34,
+      "cap_mw": 37.24,
+      "renewable_share_pct": 0.113,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 489.5,
+      "share_of_national_pct": 0.29
+    },
+    {
+      "state": "Delhi",
+      "months": 12,
+      "gen_gwh": 4983.42,
+      "renewables_gwh": 764.79,
+      "wind_solar_gwh": 206.52,
+      "coal_gwh": 0.0,
+      "emissions_kt": 2098.29,
+      "cap_mw": 378.9,
+      "renewable_share_pct": 15.347,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 421.054,
+      "share_of_national_pct": 0.276
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "months": 12,
+      "gen_gwh": 4297.16,
+      "renewables_gwh": 4297.16,
+      "wind_solar_gwh": 1.17,
+      "coal_gwh": 0.0,
+      "emissions_kt": 103.16,
+      "cap_mw": 1270.46,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 24.007,
+      "share_of_national_pct": 0.238
+    },
+    {
+      "state": "Sikkim",
+      "months": 12,
+      "gen_gwh": 1988.32,
+      "renewables_gwh": 1988.32,
+      "wind_solar_gwh": 0.0,
+      "coal_gwh": 0.0,
+      "emissions_kt": 47.72,
+      "cap_mw": 2344.67,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 24.0,
+      "share_of_national_pct": 0.11
+    },
+    {
+      "state": "Meghalaya",
+      "months": 12,
+      "gen_gwh": 1020.27,
+      "renewables_gwh": 1020.27,
+      "wind_solar_gwh": 0.0,
+      "coal_gwh": 0.0,
+      "emissions_kt": 24.49,
+      "cap_mw": 395.11,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 24.003,
+      "share_of_national_pct": 0.057
+    },
+    {
+      "state": "Manipur",
+      "months": 12,
+      "gen_gwh": 638.65,
+      "renewables_gwh": 638.65,
+      "wind_solar_gwh": 8.35,
+      "coal_gwh": 0.0,
+      "emissions_kt": 15.5,
+      "cap_mw": 124.24,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 24.27,
+      "share_of_national_pct": 0.035
+    },
+    {
+      "state": "Ladakh",
+      "months": 12,
+      "gen_gwh": 414.61,
+      "renewables_gwh": 414.61,
+      "wind_solar_gwh": 0.0,
+      "coal_gwh": 0.0,
+      "emissions_kt": 9.95,
+      "cap_mw": 142.59,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 23.998,
+      "share_of_national_pct": 0.023
+    },
+    {
+      "state": "Andaman and Nicobar",
+      "months": 12,
+      "gen_gwh": 404.43,
+      "renewables_gwh": 43.03,
+      "wind_solar_gwh": 27.53,
+      "coal_gwh": 0.0,
+      "emissions_kt": 254.67,
+      "cap_mw": 35.16,
+      "renewable_share_pct": 10.64,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 629.701,
+      "share_of_national_pct": 0.022
+    },
+    {
+      "state": "Mizoram",
+      "months": 12,
+      "gen_gwh": 340.91,
+      "renewables_gwh": 340.91,
+      "wind_solar_gwh": 17.51,
+      "coal_gwh": 0.0,
+      "emissions_kt": 8.58,
+      "cap_mw": 135.86,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 25.168,
+      "share_of_national_pct": 0.019
+    },
+    {
+      "state": "Nagaland",
+      "months": 12,
+      "gen_gwh": 314.28,
+      "renewables_gwh": 314.28,
+      "wind_solar_gwh": 0.0,
+      "coal_gwh": 0.0,
+      "emissions_kt": 7.53,
+      "cap_mw": 110.84,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 23.96,
+      "share_of_national_pct": 0.017
+    },
+    {
+      "state": "Puducherry",
+      "months": 12,
+      "gen_gwh": 216.74,
+      "renewables_gwh": 12.24,
+      "wind_solar_gwh": 12.24,
+      "coal_gwh": 0.0,
+      "emissions_kt": 100.81,
+      "cap_mw": 53.26,
+      "renewable_share_pct": 5.647,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 465.119,
+      "share_of_national_pct": 0.012
+    },
+    {
+      "state": "Lakshadweep",
+      "months": 12,
+      "gen_gwh": 66.82,
+      "renewables_gwh": 0.12,
+      "wind_solar_gwh": 0.12,
+      "coal_gwh": 66.7,
+      "emissions_kt": 54.69,
+      "cap_mw": 4.97,
+      "renewable_share_pct": 0.18,
+      "coal_share_pct": 99.82,
+      "co2_intensity": 818.468,
+      "share_of_national_pct": 0.004
+    },
+    {
+      "state": "Goa",
+      "months": 12,
+      "gen_gwh": 65.28,
+      "renewables_gwh": 65.28,
+      "wind_solar_gwh": 57.12,
+      "coal_gwh": 0.0,
+      "emissions_kt": 3.12,
+      "cap_mw": 54.55,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 47.794,
+      "share_of_national_pct": 0.004
+    },
+    {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "months": 12,
+      "gen_gwh": 28.75,
+      "renewables_gwh": 28.75,
+      "wind_solar_gwh": 15.98,
+      "coal_gwh": 0.0,
+      "emissions_kt": 3.71,
+      "cap_mw": 51.87,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 129.043,
+      "share_of_national_pct": 0.002
+    },
+    {
+      "state": "Chandigarh",
+      "months": 12,
+      "gen_gwh": 9.3,
+      "renewables_gwh": 9.3,
+      "wind_solar_gwh": 9.3,
+      "coal_gwh": 0.0,
+      "emissions_kt": 0.44,
+      "cap_mw": 77.05,
+      "renewable_share_pct": 100.0,
+      "coal_share_pct": 0.0,
+      "co2_intensity": 47.312,
+      "share_of_national_pct": 0.001
+    }
+  ],
+  "state_rankings": {
+    "top5_generation": [
+      {
+        "state": "Uttar Pradesh",
+        "gen_gwh": 172204.84,
+        "share_of_national_pct": 9.543481283874943
+      },
+      {
+        "state": "Maharashtra",
+        "gen_gwh": 170996.97,
+        "share_of_national_pct": 9.476541906686974
+      },
+      {
+        "state": "Chhattisgarh",
+        "gen_gwh": 167859.39,
+        "share_of_national_pct": 9.302659244581426
+      },
+      {
+        "state": "Madhya Pradesh",
+        "gen_gwh": 165155.83000000002,
+        "share_of_national_pct": 9.152829691243475
+      },
+      {
+        "state": "Gujarat",
+        "gen_gwh": 153613.2,
+        "share_of_national_pct": 8.513144573382133
+      }
+    ],
+    "top5_renewable_share_big": [
+      {
+        "state": "Himachal Pradesh",
+        "renewable_share_pct": 100.0,
+        "gen_gwh": 42841.77
+      },
+      {
+        "state": "Jammu and Kashmir",
+        "renewable_share_pct": 100.0,
+        "gen_gwh": 15940.65
+      },
+      {
+        "state": "Kerala",
+        "renewable_share_pct": 99.98346557272878,
+        "gen_gwh": 9253.42
+      },
+      {
+        "state": "Uttarakhand",
+        "renewable_share_pct": 93.53502981109379,
+        "gen_gwh": 16893.04
+      },
+      {
+        "state": "Karnataka",
+        "renewable_share_pct": 46.30237515730858,
+        "gen_gwh": 95775.13
+      }
+    ],
+    "lowest5_renewable_share_big": [
+      {
+        "state": "Tripura",
+        "renewable_share_pct": 0.11269642949393754,
+        "gen_gwh": 5226.43
+      },
+      {
+        "state": "Bihar",
+        "renewable_share_pct": 0.6680637613001508,
+        "gen_gwh": 60983.7
+      },
+      {
+        "state": "Jharkhand",
+        "renewable_share_pct": 0.6822559692938956,
+        "gen_gwh": 39252.13
+      },
+      {
+        "state": "Chhattisgarh",
+        "renewable_share_pct": 2.0119041299983276,
+        "gen_gwh": 167859.39
+      },
+      {
+        "state": "West Bengal",
+        "renewable_share_pct": 4.690267180954683,
+        "gen_gwh": 97154.38
+      }
+    ],
+    "highest5_coal_share_big": [
+      {
+        "state": "Bihar",
+        "coal_share_pct": 99.33193623869985
+      },
+      {
+        "state": "Jharkhand",
+        "coal_share_pct": 99.31774403070611
+      },
+      {
+        "state": "Chhattisgarh",
+        "coal_share_pct": 97.98809587000167
+      },
+      {
+        "state": "West Bengal",
+        "coal_share_pct": 95.30973281904531
+      },
+      {
+        "state": "Haryana",
+        "coal_share_pct": 92.85673351905838
+      }
+    ],
+    "n_states_generation_ge_5twh": 22,
+    "top5_share_of_national_pct": 45.98865669976895
+  },
+  "state_renewable_share_change_pp": {
+    "largest_gain": {
+      "Rajasthan": 22.87,
+      "Gujarat": 14.43,
+      "Tamil Nadu": 5.11,
+      "Uttarakhand": 4.18,
+      "Haryana": 2.93
+    },
+    "largest_loss": {
+      "Karnataka": -8.24,
+      "Punjab": -7.28,
+      "Odisha": -5.6,
+      "Assam": -3.47,
+      "Andhra Pradesh": -1.13
+    }
+  },
+  "state_generation_cagr_pct": {
+    "fastest": {
+      "Rajasthan": 12.58,
+      "Bihar": 11.46,
+      "Odisha": 10.09,
+      "Haryana": 10.07,
+      "Jharkhand": 8.3
+    },
+    "slowest": {
+      "Tripura": -4.86,
+      "Jammu and Kashmir": -2.94,
+      "Uttarakhand": -0.71,
+      "Himachal Pradesh": -0.04,
+      "Telangana": 3.17
+    }
+  },
+  "implied_capacity_factor_pct_national": {
+    "coal": 69.50117397878324,
+    "gas": 15.5237789372481,
+    "nuclear": 77.23472757789538,
+    "hydro": 34.14790508814168,
+    "solar": 17.649025385980647,
+    "wind": 19.86718263914809
+  },
+  "capacity_factor_gt_100_cases": 0,
+  "capacity_factor_unusual": [
+    {
+      "state": "Karnataka",
+      "fuel": "nuclear",
+      "cap": 880.0,
+      "gen": 7644.24,
+      "cf_pct": 98.89,
+      "robust_z": 5.28,
+      "reason": "far from peer states"
+    },
+    {
+      "state": "Assam",
+      "fuel": "gas",
+      "cap": 597.35,
+      "gen": 3389.18,
+      "cf_pct": 64.59,
+      "robust_z": 4.59,
+      "reason": "far from peer states"
+    },
+    {
+      "state": "Uttar Pradesh",
+      "fuel": "nuclear",
+      "cap": 440.0,
+      "gen": 3620.85,
+      "cf_pct": 93.68,
+      "robust_z": 4.15,
+      "reason": "far from peer states"
+    },
+    {
+      "state": "Tripura",
+      "fuel": "gas",
+      "cap": 1067.6,
+      "gen": 5220.54,
+      "cf_pct": 55.67,
+      "robust_z": 3.74,
+      "reason": "far from peer states"
+    },
+    {
+      "state": "Kerala",
+      "fuel": "gas",
+      "cap": 533.58,
+      "gen": 0.0,
+      "cf_pct": 0.0,
+      "robust_z": -1.61,
+      "reason": "capacity but zero generation"
+    }
+  ],
+  "capacity_vs_generation": {
+    "n_states": 36,
+    "log_pearson": 0.9740587459361233,
+    "spearman": 0.9763191763191764
+  },
+  "emissions_national": {
+    "yearly_mt": {
+      "2019": 853.3745200000001,
+      "2020": 813.94928,
+      "2021": 911.10227,
+      "2022": 981.4746,
+      "2023": 1066.11238,
+      "2024": 1120.72633
+    },
+    "intensity_yearly": {
+      "2019": 619.0558149233931,
+      "2020": 606.2354019622455,
+      "2021": 619.7462175831652,
+      "2022": 615.4085561421815,
+      "2023": 625.2934009021646,
+      "2024": 621.099273555925
+    }
+  },
+  "intensity_trend_per_year": {
+    "n": 83,
+    "slope_per_year": -1.3126840761887895,
+    "ci_low": -4.8437474603841615,
+    "ci_high": 2.2183793080065826,
+    "p_value": 0.4662323892352862,
+    "r2": 0.8453462618371896
+  },
+  "intensity_recompute_max_abs_diff": 0.005401925301043775,
+  "emissions_states": {
+    "n": 22,
+    "corr_coal_share_vs_intensity_pearson": 0.9399413372147197,
+    "corr_coal_share_vs_intensity_spearman": 0.9773013905176429,
+    "corr_generation_vs_emissions_spearman": 0.9311123658949747,
+    "top5_emitters_kt": {
+      "Chhattisgarh": 135296.0,
+      "Uttar Pradesh": 131712.0,
+      "Madhya Pradesh": 120549.0,
+      "Maharashtra": 112681.0,
+      "West Bengal": 76067.0
+    },
+    "highest_intensity": [
+      {
+        "state": "Bihar",
+        "intensity": 815.1
+      },
+      {
+        "state": "Jharkhand",
+        "intensity": 814.6
+      },
+      {
+        "state": "Chhattisgarh",
+        "intensity": 806.0
+      },
+      {
+        "state": "West Bengal",
+        "intensity": 782.9
+      },
+      {
+        "state": "Haryana",
+        "intensity": 769.9
+      }
+    ],
+    "lowest_intensity": [
+      {
+        "state": "Jammu and Kashmir",
+        "intensity": 24.0
+      },
+      {
+        "state": "Himachal Pradesh",
+        "intensity": 24.0
+      },
+      {
+        "state": "Kerala",
+        "intensity": 28.9
+      },
+      {
+        "state": "Uttarakhand",
+        "intensity": 57.6
+      },
+      {
+        "state": "Karnataka",
+        "intensity": 394.4
+      }
+    ]
+  },
+  "demand_coverage": {
+    "national_months_total": 135,
+    "national_months_adequate": 125,
+    "excluded_months": [
+      "2013-01",
+      "2013-03",
+      "2014-01",
+      "2017-02",
+      "2017-03",
+      "2018-08",
+      "2020-08",
+      "2020-09",
+      "2020-10",
+      "2020-11"
+    ],
+    "calendar_days_missing": 236
+  },
+  "demand_yearly": {
+    "2013": {
+      "mean_mu_per_day": 2644.5236284159223,
+      "months": 9,
+      "max_peak_met_mw": 135085.0
+    },
+    "2014": {
+      "mean_mu_per_day": 2863.2044588022286,
+      "months": 11,
+      "max_peak_met_mw": 145175.0
+    },
+    "2015": {
+      "mean_mu_per_day": 2969.86335076648,
+      "months": 12,
+      "max_peak_met_mw": 153413.0
+    },
+    "2016": {
+      "mean_mu_per_day": 3131.1461504478816,
+      "months": 12,
+      "max_peak_met_mw": 164683.0
+    },
+    "2017": {
+      "mean_mu_per_day": 3297.2979858573017,
+      "months": 10,
+      "max_peak_met_mw": 170259.0
+    },
+    "2018": {
+      "mean_mu_per_day": 3487.7849015741394,
+      "months": 11,
+      "max_peak_met_mw": 182528.0
+    },
+    "2019": {
+      "mean_mu_per_day": 3546.4958855518476,
+      "months": 12,
+      "max_peak_met_mw": 193066.0
+    },
+    "2020": {
+      "mean_mu_per_day": 3387.717834300016,
+      "months": 8,
+      "max_peak_met_mw": 191177.0
+    },
+    "2021": {
+      "mean_mu_per_day": 3779.6134909967573,
+      "months": 12,
+      "max_peak_met_mw": 211098.0
+    },
+    "2022": {
+      "mean_mu_per_day": 4083.598926364391,
+      "months": 12,
+      "max_peak_met_mw": 222462.0
+    },
+    "2023": {
+      "mean_mu_per_day": 4357.015163210445,
+      "months": 12,
+      "max_peak_met_mw": 249623.0
+    },
+    "2024": {
+      "mean_mu_per_day": 4500.683564079136,
+      "months": 4,
+      "max_peak_met_mw": 241633.0
+    }
+  },
+  "demand_trend": {
+    "n": 125,
+    "slope_per_year": 0.045791610192072986,
+    "ci_low": 0.04211979508401809,
+    "ci_high": 0.04946342530012788,
+    "p_value": 5.984097560608225e-132,
+    "r2": 0.9053545112099284,
+    "growth_pct_per_year": 4.68562340552634,
+    "growth_ci_pct": [
+      4.3019419865983455,
+      5.070716221293425
+    ]
+  },
+  "demand_trend_excl_2020": {
+    "n": 117,
+    "slope_per_year": 0.046751515985336826,
+    "ci_low": 0.043553733541592934,
+    "ci_high": 0.04994929842908072,
+    "p_value": 1.4034774782597425e-180,
+    "r2": 0.9468600009810136,
+    "growth_pct_per_year": 4.786159987008554,
+    "growth_ci_pct": [
+      4.451611835443092,
+      5.121779663117754
+    ]
+  },
+  "demand_theil_sen": {
+    "n": 125,
+    "slope_per_year": 156.22374654661598,
+    "ci_low": 147.23000716422604,
+    "ci_high": 166.50316284560117
+  },
+  "peak_top10": [
+    {
+      "date": "2023-09-01",
+      "peak_met_mw": 249623.0
+    },
+    {
+      "date": "2023-08-31",
+      "peak_met_mw": 248333.0
+    },
+    {
+      "date": "2023-09-02",
+      "peak_met_mw": 248198.0
+    },
+    {
+      "date": "2023-08-29",
+      "peak_met_mw": 244862.0
+    },
+    {
+      "date": "2023-08-17",
+      "peak_met_mw": 244839.0
+    },
+    {
+      "date": "2023-08-28",
+      "peak_met_mw": 243722.0
+    },
+    {
+      "date": "2023-08-30",
+      "peak_met_mw": 243499.0
+    },
+    {
+      "date": "2023-08-18",
+      "peak_met_mw": 242920.0
+    },
+    {
+      "date": "2023-08-22",
+      "peak_met_mw": 242372.0
+    },
+    {
+      "date": "2023-08-16",
+      "peak_met_mw": 241916.0
+    }
+  ],
+  "energy_top5": [
+    {
+      "date": "2023-09-02",
+      "energy_met_mu": 5224.299999999999
+    },
+    {
+      "date": "2023-09-01",
+      "energy_met_mu": 5219.200000000001
+    },
+    {
+      "date": "2023-08-31",
+      "energy_met_mu": 5125.3
+    },
+    {
+      "date": "2023-08-17",
+      "energy_met_mu": 5122.399999999999
+    },
+    {
+      "date": "2023-08-29",
+      "energy_met_mu": 5109.7
+    }
+  ],
+  "unmet_top10_national_sum": [
+    {
+      "date": "2013-04-09",
+      "peak_unmet_mw": 12251.0
+    },
+    {
+      "date": "2014-09-29",
+      "peak_unmet_mw": 12204.0
+    },
+    {
+      "date": "2014-10-01",
+      "peak_unmet_mw": 12201.0
+    },
+    {
+      "date": "2013-04-12",
+      "peak_unmet_mw": 11915.0
+    },
+    {
+      "date": "2014-09-30",
+      "peak_unmet_mw": 11497.0
+    },
+    {
+      "date": "2013-04-10",
+      "peak_unmet_mw": 11474.0
+    },
+    {
+      "date": "2014-08-27",
+      "peak_unmet_mw": 11038.0
+    },
+    {
+      "date": "2013-04-08",
+      "peak_unmet_mw": 10844.0
+    },
+    {
+      "date": "2013-04-26",
+      "peak_unmet_mw": 10842.0
+    },
+    {
+      "date": "2013-04-03",
+      "peak_unmet_mw": 10810.0
+    }
+  ],
+  "peak_by_month": {
+    "1": {
+      "mean": 172047.64896755162,
+      "max": 231255.0
+    },
+    "2": {
+      "mean": 175486.85521885523,
+      "max": 229886.0
+    },
+    "3": {
+      "mean": 172186.2745398773,
+      "max": 229929.0
+    },
+    "4": {
+      "mean": 169508.15616045846,
+      "max": 241633.0
+    },
+    "5": {
+      "mean": 166728.15953571428,
+      "max": 233635.0
+    },
+    "6": {
+      "mean": 169679.35782747605,
+      "max": 234419.0
+    },
+    "7": {
+      "mean": 166946.5512048193,
+      "max": 222837.0
+    },
+    "8": {
+      "mean": 169517.66875,
+      "max": 248333.0
+    },
+    "9": {
+      "mean": 169059.03267973856,
+      "max": 249623.0
+    },
+    "10": {
+      "mean": 162370.87911585366,
+      "max": 231265.0
+    },
+    "11": {
+      "mean": 158523.66112852664,
+      "max": 216229.0
+    },
+    "12": {
+      "mean": 165507.2447761194,
+      "max": 221753.0
+    }
+  },
+  "energy_by_season": {
+    "Monsoon": 3573.3,
+    "Post-monsoon": 3296.5,
+    "Summer": 3538.3,
+    "Winter": 3376.4
+  },
+  "weekday_weekend_energy": {
+    "weekday_rel": 1.0056555045279303,
+    "weekend_rel": 0.985652034585161,
+    "diff_pct": -1.989097643547344,
+    "n_weekday": 2723,
+    "n_weekend": 1096,
+    "mannwhitney_p": 8.004373654916662e-78,
+    "by_weekday": {
+      "0": 0.9955698020150372,
+      "1": 1.0066526048929734,
+      "2": 1.0086404549804457,
+      "3": 1.0083830129517921,
+      "4": 1.0090393293082165,
+      "5": 1.001682532334201,
+      "6": 0.9695040972921722
+    }
+  },
+  "load_factor": {
+    "median_pct": 86.81072427219604,
+    "p05": 80.2703430668226,
+    "p95": 90.09322592689348
+  },
+  "shortfall_by_year_pct": {
+    "2013": {
+      "mean": 4.328373552405377,
+      "median": 4.1264215034706835
+    },
+    "2014": {
+      "mean": 4.041542879437576,
+      "median": 3.91349638973715
+    },
+    "2015": {
+      "mean": 3.3598187321713104,
+      "median": 3.4619758251323156
+    },
+    "2016": {
+      "mean": 1.0406484943660879,
+      "median": 0.8802621166837792
+    },
+    "2017": {
+      "mean": 0.750362860025854,
+      "median": 0.5851227934956492
+    },
+    "2018": {
+      "mean": 0.5955125724338111,
+      "median": 0.4940152498148832
+    },
+    "2019": {
+      "mean": 0.5008746626772017,
+      "median": 0.4101806319475071
+    },
+    "2020": {
+      "mean": 0.3285322011284941,
+      "median": 0.35271600710409745
+    },
+    "2021": {
+      "mean": 0.27744678372737436,
+      "median": 0.206468622679022
+    },
+    "2022": {
+      "mean": 0.3041273668189472,
+      "median": 0.16795713733855122
+    },
+    "2023": {
+      "mean": 0.1710415969988627,
+      "median": 0.09426571089645147
+    },
+    "2024": {
+      "mean": 0.11043091844399955,
+      "median": 0.04150574089932018
+    }
+  },
+  "shortfall_days_positive_pct": 96.1025641025641,
+  "shortfall_states_all": [
+    {
+      "entity": "Jammu and Kashmir",
+      "mean_shortfall_pct": 12.357,
+      "mean_unmet_mw": 313.502,
+      "pct_days_positive": 80.745
+    },
+    {
+      "entity": "Uttar Pradesh",
+      "mean_shortfall_pct": 5.187,
+      "mean_unmet_mw": 719.838,
+      "pct_days_positive": 49.217
+    },
+    {
+      "entity": "Assam",
+      "mean_shortfall_pct": 4.907,
+      "mean_unmet_mw": 69.234,
+      "pct_days_positive": 72.788
+    },
+    {
+      "entity": "Bihar",
+      "mean_shortfall_pct": 2.347,
+      "mean_unmet_mw": 75.468,
+      "pct_days_positive": 29.43
+    },
+    {
+      "entity": "Mizoram",
+      "mean_shortfall_pct": 2.301,
+      "mean_unmet_mw": 1.822,
+      "pct_days_positive": 68.471
+    },
+    {
+      "entity": "Tripura",
+      "mean_shortfall_pct": 2.195,
+      "mean_unmet_mw": 4.976,
+      "pct_days_positive": 59.733
+    },
+    {
+      "entity": "Arunachal Pradesh",
+      "mean_shortfall_pct": 2.109,
+      "mean_unmet_mw": 2.323,
+      "pct_days_positive": 70.018
+    },
+    {
+      "entity": "Nagaland",
+      "mean_shortfall_pct": 2.041,
+      "mean_unmet_mw": 2.264,
+      "pct_days_positive": 71.172
+    }
+  ],
+  "shortfall_states_recent3y": [
+    {
+      "entity": "Jammu and Kashmir",
+      "mean_shortfall_pct": 3.486,
+      "mean_unmet_mw": 95.646,
+      "pct_days_positive": 46.068
+    },
+    {
+      "entity": "Jharkhand",
+      "mean_shortfall_pct": 2.446,
+      "mean_unmet_mw": 42.951,
+      "pct_days_positive": 25.069
+    },
+    {
+      "entity": "Meghalaya",
+      "mean_shortfall_pct": 1.577,
+      "mean_unmet_mw": 5.512,
+      "pct_days_positive": 18.409
+    },
+    {
+      "entity": "Bihar",
+      "mean_shortfall_pct": 1.271,
+      "mean_unmet_mw": 81.256,
+      "pct_days_positive": 23.219
+    },
+    {
+      "entity": "Manipur",
+      "mean_shortfall_pct": 0.497,
+      "mean_unmet_mw": 1.122,
+      "pct_days_positive": 11.933
+    },
+    {
+      "entity": "Uttarakhand",
+      "mean_shortfall_pct": 0.45,
+      "mean_unmet_mw": 9.898,
+      "pct_days_positive": 10.083
+    },
+    {
+      "entity": "Uttar Pradesh",
+      "mean_shortfall_pct": 0.32,
+      "mean_unmet_mw": 72.093,
+      "pct_days_positive": 16.929
+    },
+    {
+      "entity": "Haryana",
+      "mean_shortfall_pct": 0.313,
+      "mean_unmet_mw": 27.624,
+      "pct_days_positive": 11.101
+    }
+  ],
+  "state_energy_rank_last_year": {
+    "Maharashtra": 561.8,
+    "Uttar Pradesh": 408.4,
+    "Gujarat": 406.4,
+    "Tamil Nadu": 349.0,
+    "Rajasthan": 294.2,
+    "Madhya Pradesh": 268.7,
+    "Karnataka": 262.1,
+    "Telangana": 235.2
+  },
+  "anomaly_counts": {
+    "energy_spike": 33,
+    "energy_magnitude_typo": 9,
+    "peak_met_spike": 44,
+    "peak_met_magnitude_typo": 3,
+    "peak_unmet_spike": 713,
+    "energy_invalid_negative": 3,
+    "peak_unmet_invalid_negative": 100,
+    "load_factor_inconsistent": 1202
+  },
+  "largest_energy_spikes": [
+    {
+      "date": "2013-10-13",
+      "entity": "Odisha",
+      "energy_met_mu": 9.9,
+      "local_median_mu": 65.3,
+      "ratio_to_local_median": 0.15160796324655437
+    },
+    {
+      "date": "2013-10-14",
+      "entity": "Bihar",
+      "energy_met_mu": 9.6,
+      "local_median_mu": 41.2,
+      "ratio_to_local_median": 0.23300970873786406
+    },
+    {
+      "date": "2020-11-26",
+      "entity": "Puducherry",
+      "energy_met_mu": 2.3,
+      "local_median_mu": 6.7,
+      "ratio_to_local_median": 0.34328358208955223
+    },
+    {
+      "date": "2014-08-17",
+      "entity": "Jammu and Kashmir",
+      "energy_met_mu": 11.0,
+      "local_median_mu": 31.95,
+      "ratio_to_local_median": 0.34428794992175277
+    },
+    {
+      "date": "2018-11-04",
+      "entity": "Dadra and Nagar Haveli",
+      "energy_met_mu": 5.4,
+      "local_median_mu": 14.95,
+      "ratio_to_local_median": 0.36120401337792646
+    },
+    {
+      "date": "2018-11-08",
+      "entity": "Daman and Diu",
+      "energy_met_mu": 2.9,
+      "local_median_mu": 7.05,
+      "ratio_to_local_median": 0.41134751773049644
+    },
+    {
+      "date": "2019-11-08",
+      "entity": "Jammu and Kashmir",
+      "energy_met_mu": 18.9,
+      "local_median_mu": 42.7,
+      "ratio_to_local_median": 0.44262295081967207
+    },
+    {
+      "date": "2021-11-05",
+      "entity": "Daman and Diu",
+      "energy_met_mu": 3.4,
+      "local_median_mu": 7.5,
+      "ratio_to_local_median": 0.4533333333333333
+    }
+  ],
+  "energy_met_vs_generation_national": {
+    "months": 60,
+    "mean_ratio": 0.9358284973341723,
+    "min_ratio": 0.9211005489210459,
+    "max_ratio": 0.9494035087432701,
+    "corr": 0.9982431182770567
+  },
+  "weather": {
+    "n_entities": 34,
+    "n_rows": 122679,
+    "lag0_detrended_spearman_median": 0.462762504355967,
+    "lag0_detrended_spearman_min": -0.6790926366793357,
+    "lag0_detrended_spearman_max": 0.8698242554656734,
+    "raw_energy_spearman_median": 0.23814088253865573,
+    "top_positive": {
+      "West Bengal": 0.87,
+      "Delhi": 0.806,
+      "Assam": 0.8,
+      "Punjab": 0.779,
+      "Uttar Pradesh": 0.777
+    },
+    "top_negative": {
+      "Jammu and Kashmir": -0.679,
+      "Meghalaya": -0.569,
+      "Sikkim": -0.545,
+      "Manipur": -0.46,
+      "Madhya Pradesh": -0.45
+    },
+    "best_lag_by_entity_counts": {
+      "0": 18,
+      "1": 6,
+      "2": 3,
+      "3": 7
+    },
+    "median_corr_by_lag": {
+      "0": 0.463,
+      "1": 0.458,
+      "2": 0.437,
+      "3": 0.412
+    },
+    "median_corr_by_season": {
+      "Monsoon": 0.473,
+      "Post-monsoon": 0.364,
+      "Summer": 0.385,
+      "Winter": -0.015
+    },
+    "national_utci_vs_energy_detrended_spearman": 0.6565637731731285,
+    "national_utci_n": 2460,
+    "national_utci_range": [
+      "2013-08-06",
+      "2020-07-25"
+    ]
+  }
+}

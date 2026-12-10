@@ -1,0 +1,9 @@
+term,kind,conversion,how it is used
+MU (million units),Energy,"1 MU = 1 GWh = 1,000 MWh",Daily energy met / electricity supplied. May be summed over days.
+GWh,Energy,1 GWh = 1 MU,Ember generation. May be summed over months/states.
+MW,Power,"1 GW = 1,000 MW",Instantaneous demand (peak). NEVER summed over days; month = max or mean of daily peaks. The reported national total is a sum of state peaks (non-coincident).
+ktCO2,Mass,1 kt = 1e9 g,Ember power-sector emissions.
+gCO2/kWh,Intensity,= ktCO2 / GWh x 1000,Carbon intensity; recomputed as sum(emissions)/sum(generation) for any selection.
+K (kelvin),Temperature,degC = K - 273.15,Weather temperature and UTCI converted to degC.
+Peak demand met,MW,Maximum power supplied during the day,Inferred from file name/units; not documented in file.
+Peak unmet (shortfall),MW,Demand not served at peak,Must be >= 0; negative values flagged invalid.

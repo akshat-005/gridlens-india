@@ -1,0 +1,1099 @@
+file,line,column,original_value,new_value,change_type,note
+corrected_daily_energy_met_MU_synthetic.csv,1,Damodar Valley Corporation,Damodar Valley Corporation,Damodar Valley Cororation,header_typo,column name misspelt (one letter dropped)
+corrected_daily_energy_met_MU_synthetic.csv,3,Tripura,2.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,5,Uttar Pradesh,229.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,8,Assam,20.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,10,Damodar Valley Corporation,57.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,15,Damodar Valley Corporation,56.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,18,Assam,16.1,-16.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,18,Madhya Pradesh,136.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,32,Kerala,60.5,6050,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,36,Mizoram,1.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,37,Punjab,98.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,39,Kerala,59.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,39,Madhya Pradesh,145.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,44,Date,2013-05-09,2013-05-09,missing_rows,4 day(s) removed just above this row
+corrected_daily_energy_met_MU_synthetic.csv,52,Chhattisgarh,70.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,52,Madhya Pradesh,140.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,55,Puducherry,6.3,0.63,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,62,Goa,6.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,63,Nagaland,1.7,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,71,Uttarakhand,34.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,79,Kerala,42.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,82,Total,2579.1,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,85,Jammu and Kashmir,29.9,44.85,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,86,Jharkhand,18.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,93,Uttarakhand,31.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,99,(whole row),,,duplicate_row,exact copy of line 98
+corrected_daily_energy_met_MU_synthetic.csv,109,Date,2013-07-14,14/07/2013,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,110,Odisha,69.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,114,(whole row),,,duplicate_row,exact copy of line 113
+corrected_daily_energy_met_MU_synthetic.csv,118,Dadra and Nagar Haveli,12.2,36.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,121,Date,2013-07-25,25/07/2013,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,126,Bihar,41.7,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,126,Meghalaya,4.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,127,Daman and Diu,5.9,8.85,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,128,Meghalaya,4.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,131,Rajasthan,148.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,133,West Bengal,124.7,12.47,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,138,AMNSIL,8.7,-8.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,141,Chandigarh,5.1,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,146,Delhi,86.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,158,Chhattisgarh,64.4,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,158,Jharkhand,19.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,162,Kerala,50.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,168,Uttarakhand,30.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,169,Manipur,1.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,172,Mizoram,1.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,184,Kerala,57.3,-57.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,187,Total,2551.8000000000006,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,190,Chandigarh,4.7,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,190,Dadra and Nagar Haveli,14.9,1490,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,193,Meghalaya,4.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,194,Jharkhand,14.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,196,Chandigarh,4.0,0.4,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,197,Sikkim,1.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,199,Haryana,111.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,208,Daman and Diu,5.9,-5.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,214,Goa,6.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,225,Bihar,32.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,228,Jharkhand,20.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,239,Date,2013-12-01,2013-12-01,missing_rows,3 day(s) removed just above this row
+corrected_daily_energy_met_MU_synthetic.csv,245,Jharkhand,21.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,247,Odisha,65.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,250,West Bengal,102.4,-102.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,251,Manipur,1.7,0.17,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,254,Arunachal Pradesh,1.8,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,258,Total,2673.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,259,Jammu and Kashmir,39.0,78,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,259,Kerala,58.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,259,Madhya Pradesh,196.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,260,Jammu and Kashmir,34.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,262,Tamil Nadu,247.1,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,266,Rajasthan,195.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,267,Puducherry,5.4,27,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,273,Total,2788.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,288,Total,2652.1000000000004,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,292,Odisha,65.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,294,Madhya Pradesh,146.3,219.45,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,296,Assam,15.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,309,Delhi,62.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,309,Karnataka,191.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,314,Bihar,41.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,317,Andhra Pradesh,265.9,1329.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,325,AMNSIL,9.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,330,Uttarakhand,31.8,63.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,334,Goa,9.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,337,Madhya Pradesh,137.6,1376,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,347,Goa,8.7,-8.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,349,Mizoram,1.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,355,Maharashtra,404.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,358,West Bengal,141.0,1410,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,361,Karnataka,206.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,363,Meghalaya,3.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,366,Manipur,1.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,367,Maharashtra,400.5,4005,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,370,Total,2831.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,371,Punjab,98.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,372,Andhra Pradesh,264.3,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,372,Jammu and Kashmir,31.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,374,Tripura,2.7,5.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,377,Madhya Pradesh,138.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,382,Chhattisgarh,80.1,801,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,386,Gujarat,305.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,402,Bihar,45.9,4.59,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,402,Manipur,1.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,411,Date,2014-05-26,2014-05-26,missing_rows,2 day(s) removed just above this row
+corrected_daily_energy_met_MU_synthetic.csv,411,Tripura,3.0,300,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,412,Odisha,68.0,6800,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,425,Mizoram,1.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,432,Andhra Pradesh,122.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,432,Telangana,116.0,-116,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,433,Assam,23.7,237,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,435,Chhattisgarh,56.4,564,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,446,Gujarat,290.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,448,Goa,8.5,-8.5,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,452,West Bengal,132.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,453,Jharkhand,19.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,454,Manipur,1.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,459,Tamil Nadu,265.4,-265.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,465,Karnataka,155.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,473,Daman and Diu,6.2,0.62,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,473,Jammu and Kashmir,30.9,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,481,Telangana,122.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,485,Assam,24.1,241,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,485,Maharashtra,343.8,687.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,485,Manipur,1.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,486,Damodar Valley Corporation,54.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,487,Gujarat,222.8,22.28,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,490,Punjab,198.8,596.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,494,Madhya Pradesh,134.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,500,Telangana,138.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,503,(whole row),,,duplicate_row,exact copy of line 502
+corrected_daily_energy_met_MU_synthetic.csv,508,West Bengal,140.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,510,Punjab,209.0,261.25,conflicting_duplicate,copy of line 509: copy differs from the original row
+corrected_daily_energy_met_MU_synthetic.csv,514,Punjab,169.5,16950,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,515,Uttar Pradesh,252.0,756,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,518,Himachal Pradesh,23.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,521,Bihar,50.5,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,523,Meghalaya,4.2,-4.2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,524,Jharkhand,18.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,524,Rajasthan,153.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,529,Odisha,74.9,7.49,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,536,West Bengal,136.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,539,Rajasthan,202.7,20270,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,544,Mizoram,1.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,547,Andhra Pradesh,140.4,210.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,548,Puducherry,6.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,553,Goa,7.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,554,Haryana,134.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,555,Daman and Diu,6.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,555,Nagaland,2.0,-2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,559,Total,2824.0000000000005,3342.884679,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,560,Goa,7.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,566,Tamil Nadu,203.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,566,West Bengal,121.9,243.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,569,Himachal Pradesh,23.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,579,Assam,21.7,2170,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,580,Himachal Pradesh,24.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,582,Total,2835.3,3030.844193,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,584,Rajasthan,203.8,1019,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,585,Goa,8.1,-8.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,590,Meghalaya,4.5,0.45,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,592,Bihar,48.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,602,Chhattisgarh,63.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,605,Sikkim,1.6,3.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,607,Dadra and Nagar Haveli,15.4,-15.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,608,Delhi,55.9,-55.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,609,Jammu and Kashmir,42.1,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,609,Tamil Nadu,238.2,2382,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,610,Jammu and Kashmir,41.8,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,611,Jammu and Kashmir,42.0,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,612,Jammu and Kashmir,42.2,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,613,Jammu and Kashmir,42.0,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,614,Jammu and Kashmir,41.9,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,615,Jammu and Kashmir,41.9,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,616,Jammu and Kashmir,41.9,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,617,Jammu and Kashmir,42.7,41.1,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,618,West Bengal,106.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,619,Kerala,61.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,635,Bihar,53.5,160.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,639,Uttar Pradesh,223.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,640,Chhattisgarh,61.8,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,642,Assam,21.3,2.13,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,643,Mizoram,1.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,645,Assam,21.4,64.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,650,Uttar Pradesh,238.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,652,Kerala,58.4,584,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,655,Haryana,110.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,656,Tripura,2.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,657,Dadra and Nagar Haveli,15.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,659,Uttarakhand,34.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,660,Arunachal Pradesh,1.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,660,Delhi,66.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,666,Jharkhand,20.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,668,Gujarat,252.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,670,Rajasthan,201.0,1005,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,687,Delhi,57.5,287.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,690,Uttarakhand,33.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,691,Rajasthan,214.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,694,Chandigarh,3.4,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,702,Himachal Pradesh,23.7,2370,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,713,Telangana,143.8,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,717,Mizoram,1.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,721,Mizoram,1.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,722,Odisha,80.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,731,Uttarakhand,32.0,-32,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,732,Arunachal Pradesh,1.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,739,Maharashtra,402.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,740,Mizoram,1.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,743,Puducherry,6.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,745,Meghalaya,4.7,4.6,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,747,Meghalaya,4.0,4.6,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,748,Meghalaya,3.9,4.6,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,749,Meghalaya,4.7,4.6,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,754,Delhi,85.3,8530,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,769,Total,3063.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,773,Chhattisgarh,73.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,775,Chhattisgarh,72.6,145.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,779,Madhya Pradesh,139.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,780,Bihar,57.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,785,Himachal Pradesh,26.0,130,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,791,Daman and Diu,6.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,791,Mizoram,1.2,3.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,791,West Bengal,148.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,795,Mizoram,1.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,799,Rajasthan,180.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,802,Andhra Pradesh,130.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,803,Uttarakhand,40.5,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,804,Jharkhand,22.7,34.05,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,805,Andhra Pradesh,123.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,806,West Bengal,141.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,807,Andhra Pradesh,123.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,811,Haryana,151.0,15100,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,816,Gujarat,261.5,2615,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,816,Rajasthan,173.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,824,Bihar,57.8,5780,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,827,Manipur,1.8,0.18,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,831,(whole row),,,duplicate_row,exact copy of line 830
+corrected_daily_energy_met_MU_synthetic.csv,834,Andhra Pradesh,142.8,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,838,Chandigarh,5.9,29.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,844,Chandigarh,6.3,-6.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,849,Puducherry,6.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,852,Odisha,70.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,856,Damodar Valley Corporation,56.2,5620,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,857,Tamil Nadu,288.7,2887,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,866,Damodar Valley Corporation,59.0,590,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,866,Meghalaya,4.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,866,Odisha,74.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,867,Jammu and Kashmir,33.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,868,Damodar Valley Corporation,60.5,6050,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,873,Total,3289.7000000000003,3638.798955,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,880,Date,2015-09-03,03/09/2015,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,882,Karnataka,132.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,882,Uttarakhand,37.3,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,883,Tripura,3.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,886,Tripura,3.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,889,Arunachal Pradesh,1.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,890,Andhra Pradesh,125.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,894,West Bengal,144.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,899,Nagaland,1.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,907,Daman and Diu,6.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,918,Maharashtra,446.0,4460,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,923,Puducherry,6.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,929,Total,3043.3,3413.613151,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,935,Odisha,73.4,7340,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,937,Goa,8.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,937,Kerala,61.3,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,945,Assam,22.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,945,Nagaland,1.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,949,Kerala,53.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,950,Andhra Pradesh,113.7,11370,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,950,Tripura,3.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,952,Himachal Pradesh,23.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,958,Damodar Valley Corporation,56.7,5670,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,960,Haryana,108.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,967,Sikkim,1.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,968,Telangana,128.1,640.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,970,Jharkhand,23.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,973,Tripura,-0.3,-30,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,974,Puducherry,5.1,-5.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,974,Rajasthan,211.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,975,Total,2878.9000000000005,3207.731968,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,976,Kerala,63.2,6320,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,985,Chhattisgarh,70.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,994,Uttarakhand,34.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,997,Kerala,59.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,998,Daman and Diu,5.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1002,Bihar,66.7,200.1,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1004,Mizoram,1.5,3,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1018,Odisha,60.8,182.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1018,Puducherry,6.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1018,Tamil Nadu,276.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1020,Arunachal Pradesh,2.0,20,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1020,Bihar,64.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1023,Gujarat,271.4,27140,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1025,Meghalaya,5.0,500,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1025,Total,3022.3,3496.56904,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,1029,Tamil Nadu,278.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1044,Total,3074.2,-3074.2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1052,Damodar Valley Corporation,59.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1052,Rajasthan,211.8,-211.8,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1059,Meghalaya,5.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1060,Nagaland,1.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1077,Damodar Valley Corporation,61.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1082,Sikkim,0.5,-0.5,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1084,Total,3168.0000000000005,3354.481209,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,1088,Kerala,70.8,-70.8,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1089,Tamil Nadu,314.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1090,Damodar Valley Corporation,63.4,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1091,Uttar Pradesh,283.0,566,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1094,Dadra and Nagar Haveli,16.5,195.0,swapped_value,holds the value of Karnataka
+corrected_daily_energy_met_MU_synthetic.csv,1094,Karnataka,195.0,16.5,swapped_value,holds the value of Dadra and Nagar Haveli
+corrected_daily_energy_met_MU_synthetic.csv,1094,Mizoram,1.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1097,Madhya Pradesh,179.5,269.25,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1097,Manipur,1.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1103,Manipur,1.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1105,Manipur,1.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1105,Puducherry,7.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1109,Chandigarh,4.6,6.9,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1111,Punjab,124.2,1242,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1113,Delhi,92.7,185.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1128,Himachal Pradesh,25.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1131,Andhra Pradesh,155.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1144,(whole row),,,duplicate_row,exact copy of line 1143
+corrected_daily_energy_met_MU_synthetic.csv,1145,Punjab,149.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1146,Karnataka,166.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1147,Damodar Valley Corporation,60.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1152,Jammu and Kashmir,35.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1153,Jharkhand,22.8,2.28,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1154,Assam,26.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1155,West Bengal,154.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1159,Meghalaya,4.0,8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1164,Uttarakhand,38.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1168,Chhattisgarh,73.0,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1168,Goa,9.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1172,Total,3370.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1176,Jammu and Kashmir,33.1,3.31,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1180,Goa,8.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1183,Goa,8.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1183,Punjab,234.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1185,Haryana,143.0,214.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1187,Madhya Pradesh,127.9,12790,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1192,Assam,27.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1192,Tripura,4.1,8.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1196,Damodar Valley Corporation,60.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1204,Date,2016-07-25,2016-07-25,missing_rows,2 day(s) removed just above this row
+corrected_daily_energy_met_MU_synthetic.csv,1206,Daman and Diu,6.0,9,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1211,Haryana,165.4,827,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1221,Nagaland,1.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1223,Bihar,71.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1231,Haryana,161.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1233,Maharashtra,411.3,41.13,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1237,Delhi,102.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1239,Goa,8.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1240,Haryana,136.4,1364,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1244,Puducherry,6.9,-6.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1245,Date,2016-09-07,2016-09-07,missing_rows,3 day(s) removed just above this row
+corrected_daily_energy_met_MU_synthetic.csv,1257,Daman and Diu,7.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1261,West Bengal,144.7,14.47,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1262,Gujarat,307.7,30.77,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1262,Puducherry,7.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1267,Tripura,4.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1268,Puducherry,6.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1275,Haryana,147.9,295.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1275,Kerala,67.3,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1281,Total,3013.6,4520.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1281,Tripura,3.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1284,Haryana,139.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1298,Mizoram,1.3,13,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1308,AMNSIL,7.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1308,Tripura,4.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1333,Odisha,66.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1336,Meghalaya,4.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1342,Chhattisgarh,65.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1343,Dadra and Nagar Haveli,15.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1350,Rajasthan,210.2,2102,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1351,Mizoram,1.6,160,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1351,Punjab,104.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1372,Manipur,2.3,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1377,Damodar Valley Corporation,65.9,6.59,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1382,Maharashtra,427.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1388,West Bengal,104.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1389,Jharkhand,23.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1396,Delhi,64.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1396,Goa,9.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1397,Himachal Pradesh,27.9,2790,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1397,Odisha,66.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1401,Uttar Pradesh,276.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1403,Himachal Pradesh,24.7,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1404,Goa,10.1,1.01,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1408,Dadra and Nagar Haveli,16.6,-16.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1409,Mizoram,1.3,-1.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1411,Andhra Pradesh,160.6,16.06,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1419,Gujarat,307.1,-307.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1423,Andhra Pradesh,161.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1425,Uttarakhand,32.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1428,Odisha,80.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1433,Jammu and Kashmir,40.9,122.7,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1435,Karnataka,214.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1436,Andhra Pradesh,162.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1448,Uttarakhand,36.4,364,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1451,Nagaland,2.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1452,Chandigarh,5.5,55,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1457,Chandigarh,4.9,490,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1461,Kerala,76.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1462,Chhattisgarh,92.3,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1462,Karnataka,192.6,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1463,Sikkim,0.9,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1472,Delhi,116.0,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1475,Goa,10.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1480,Tripura,2.6,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1489,Meghalaya,3.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1491,Jammu and Kashmir,38.9,194.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1496,Assam,24.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1504,Uttar Pradesh,357.1,35710,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1506,Arunachal Pradesh,1.9,-1.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1508,Chandigarh,6.2,-6.2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1514,Chhattisgarh,76.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1515,Mizoram,1.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1517,AMNSIL,3.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1534,Karnataka,185.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1537,Jammu and Kashmir,42.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1542,Chhattisgarh,70.0,105,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1544,Andhra Pradesh,139.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1548,Maharashtra,369.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1548,Nagaland,2.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1549,Sikkim,1.3,-1.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1550,Tamil Nadu,331.0,3310,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1554,Tripura,3.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1557,Daman and Diu,7.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1559,Andhra Pradesh,165.0,16500,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1559,Telangana,194.0,19400,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1560,Daman and Diu,7.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1560,Delhi,107.4,10.74,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1578,Tripura,3.1,-3.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1582,Arunachal Pradesh,2.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1586,Uttar Pradesh,348.7,697.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1587,Dadra and Nagar Haveli,16.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1588,Uttar Pradesh,340.8,511.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1591,Madhya Pradesh,176.1,373.0,swapped_value,holds the value of Uttar Pradesh
+corrected_daily_energy_met_MU_synthetic.csv,1591,Uttar Pradesh,373.0,176.1,swapped_value,holds the value of Madhya Pradesh
+corrected_daily_energy_met_MU_synthetic.csv,1592,Meghalaya,5.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1595,Mizoram,1.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1595,Total,3486.9,3845.375054,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,1600,Goa,9.8,980,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1605,Karnataka,130.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1608,Delhi,109.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1615,Himachal Pradesh,25.9,38.85,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1616,Himachal Pradesh,26.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1621,Chhattisgarh,84.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1624,Jammu and Kashmir,41.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1627,Uttar Pradesh,370.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1629,AMNSIL,5.9,59,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1630,Meghalaya,4.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1634,Damodar Valley Corporation,67.6,65.7,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,1635,Damodar Valley Corporation,68.3,65.7,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,1636,Damodar Valley Corporation,66.2,65.7,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,1637,Dadra and Nagar Haveli,11.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1637,Damodar Valley Corporation,62.1,65.7,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,1637,Nagaland,2.5,12.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1638,Damodar Valley Corporation,62.8,65.7,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,1640,Andhra Pradesh,162.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1643,Arunachal Pradesh,2.2,0.22,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1643,Manipur,2.3,4.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1655,Karnataka,163.0,1630,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1657,Dadra and Nagar Haveli,17.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1663,Damodar Valley Corporation,61.4,6.14,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1668,Rajasthan,190.0,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1669,Sikkim,1.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1671,Bihar,60.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1676,Odisha,67.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1680,Jammu and Kashmir,42.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1686,Chhattisgarh,68.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1689,Odisha,66.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1689,Uttar Pradesh,268.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1699,Damodar Valley Corporation,67.8,678,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1699,Manipur,2.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1700,West Bengal,90.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1701,Bihar,67.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1711,Telangana,182.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1718,Chandigarh,3.8,0.38,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1719,Uttarakhand,39.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1721,Assam,22.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1726,Andhra Pradesh,166.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1727,Karnataka,210.6,-210.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1735,Himachal Pradesh,26.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1737,Uttar Pradesh,295.9,-295.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1741,Madhya Pradesh,215.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1741,Nagaland,1.9,-1.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1741,Total,3291.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1743,Haryana,118.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1744,Jammu and Kashmir,43.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1745,Total,3308.0999999999995,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1746,Telangana,183.0,549,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1756,Andhra Pradesh,173.4,-173.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1759,Delhi,61.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1759,Jharkhand,22.3,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1765,Nagaland,2.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1778,Tamil Nadu,288.9,1444.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1784,Arunachal Pradesh,2.1,-2.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1788,Haryana,117.7,176.55,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1788,Telangana,222.2,333.3,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1791,(whole row),,,duplicate_row,exact copy of line 1790
+corrected_daily_energy_met_MU_synthetic.csv,1797,Mizoram,1.5,0.15,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1811,Sikkim,1.5,1.875,conflicting_duplicate,copy of line 1810: copy differs from the original row
+corrected_daily_energy_met_MU_synthetic.csv,1812,Karnataka,228.8,457.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1820,Puducherry,7.9,23.7,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1823,Mizoram,1.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1827,Mizoram,1.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1830,Assam,20.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1831,Madhya Pradesh,177.4,-177.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1833,Bihar,77.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1842,Jammu and Kashmir,43.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1845,Karnataka,169.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1846,Sikkim,1.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1852,Jammu and Kashmir,39.6,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1852,Punjab,172.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1853,Andhra Pradesh,180.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1854,Telangana,156.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1858,Nagaland,2.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1859,Haryana,167.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1862,Andhra Pradesh,179.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1862,Chandigarh,6.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1863,Tamil Nadu,332.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1864,Tamil Nadu,312.8,1564,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1865,Goa,8.6,0.86,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1867,Jammu and Kashmir,38.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1870,Total,3700.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1881,Gujarat,366.1,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1883,Haryana,193.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1889,Tamil Nadu,323.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1892,Manipur,2.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1892,Punjab,206.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1897,Telangana,163.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1899,Chandigarh,5.9,59,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,1900,Sikkim,0.9,1.35,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1903,Uttar Pradesh,428.4,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1904,Chandigarh,6.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1909,Rajasthan,189.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1909,Uttarakhand,39.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1910,Nagaland,2.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1912,Assam,34.7,52.05,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1917,Uttar Pradesh,384.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1919,Kerala,63.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1921,(whole row),,,duplicate_row,exact copy of line 1920
+corrected_daily_energy_met_MU_synthetic.csv,1936,Chandigarh,5.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1937,Andhra Pradesh,154.7,-154.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1941,Assam,31.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1942,Uttarakhand,42.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1950,Puducherry,6.4,9.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1959,Jharkhand,22.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1963,AMNSIL,10.4,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1969,Bihar,97.9,-97.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,1977,(whole row),,,duplicate_row,exact copy of line 1976
+corrected_daily_energy_met_MU_synthetic.csv,1985,Mizoram,1.4,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,1986,Goa,13.2,19.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1987,Bihar,93.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1988,Bihar,97.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1990,Rajasthan,216.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1993,Maharashtra,513.0,2565,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,1999,Jharkhand,24.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,1999,Maharashtra,511.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2000,Delhi,80.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2010,Arunachal Pradesh,2.1,21,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2012,Gujarat,360.7,-360.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2014,Bihar,81.0,243,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2021,Goa,9.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2021,Gujarat,258.4,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2025,Gujarat,268.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2029,Telangana,177.3,354.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2033,Assam,22.8,228,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2036,Total,3350.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2037,Bihar,68.8,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2044,Dadra and Nagar Haveli,15.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2048,Himachal Pradesh,28.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2049,Rajasthan,234.5,1172.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2054,Gujarat,324.4,405.5,conflicting_duplicate,copy of line 2053: copy differs from the original row
+corrected_daily_energy_met_MU_synthetic.csv,2058,Maharashtra,413.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2060,Jharkhand,21.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2067,Assam,22.3,111.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2072,Sikkim,1.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2073,Dadra and Nagar Haveli,17.3,-17.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2076,AMNSIL,10.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2077,AMNSIL,10.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2079,AMNSIL,9.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2081,Chandigarh,3.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2089,Jharkhand,24.8,49.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2091,Himachal Pradesh,30.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2094,Arunachal Pradesh,2.3,2.2,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2094,Total,3399.3,3788.005267,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,2095,Arunachal Pradesh,2.3,2.2,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2096,Karnataka,211.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2097,Arunachal Pradesh,2.1,2.2,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2098,Dadra and Nagar Haveli,18.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2102,Delhi,63.7,191.1,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2108,(whole row),,,duplicate_row,exact copy of line 2107
+corrected_daily_energy_met_MU_synthetic.csv,2110,Madhya Pradesh,235.3,-235.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2110,Manipur,2.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2112,Telangana,180.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2113,Himachal Pradesh,29.7,-29.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2119,Haryana,123.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2122,Rajasthan,230.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2124,Tripura,3.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2127,Maharashtra,436.2,1308.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2128,Goa,11.2,22.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2128,Madhya Pradesh,222.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2129,Goa,10.9,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2130,Tripura,3.9,5.85,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2131,Total,3376.6,3793.075776,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,2132,Chhattisgarh,82.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2134,Punjab,101.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2143,Damodar Valley Corporation,65.3,65.6,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2144,Damodar Valley Corporation,66.1,65.6,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2145,Damodar Valley Corporation,66.0,65.6,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2145,Karnataka,231.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2147,Arunachal Pradesh,2.3,0.23,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2150,Delhi,64.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2151,Rajasthan,220.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2154,Uttarakhand,34.8,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2158,Tamil Nadu,349.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2159,West Bengal,137.4,274.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2161,West Bengal,145.2,726,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2162,Assam,22.7,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2163,Daman and Diu,7.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2164,Delhi,71.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2165,Puducherry,8.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2165,Tamil Nadu,349.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2170,Puducherry,8.5,-8.5,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2177,Haryana,131.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2182,Dadra and Nagar Haveli,18.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2182,Puducherry,8.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2183,Bihar,69.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2185,Assam,26.1,2.61,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2185,Tripura,4.4,-4.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2187,Jharkhand,21.1,2110,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2187,Maharashtra,468.5,-468.5,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2188,Gujarat,381.2,-381.2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2190,Nagaland,2.0,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2192,Uttar Pradesh,387.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2193,Bihar,99.6,298.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2200,Assam,18.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2200,Dadra and Nagar Haveli,18.3,1.83,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2202,Uttarakhand,48.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2203,Arunachal Pradesh,1.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2203,Uttarakhand,43.0,430,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2206,Puducherry,8.7,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2206,Rajasthan,241.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2206,Tamil Nadu,342.2,1711,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2206,Telangana,175.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2211,Karnataka,225.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2226,Chhattisgarh,88.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2226,Delhi,128.1,640.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2231,Uttar Pradesh,444.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2235,Delhi,129.0,193.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2237,Manipur,2.6,-2.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2243,Haryana,169.4,254.1,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2252,AMNSIL,6.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2252,Telangana,162.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2255,Madhya Pradesh,187.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2261,Daman and Diu,7.6,-7.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2262,AMNSIL,5.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2262,Daman and Diu,7.5,37.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2263,Goa,10.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2264,Damodar Valley Corporation,65.3,-65.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2275,Sikkim,1.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2286,Date,2019-07-31,2019-07-31,missing_rows,1 day(s) removed just above this row
+corrected_daily_energy_met_MU_synthetic.csv,2288,Karnataka,184.7,923.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2293,Andhra Pradesh,153.5,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2293,Uttar Pradesh,348.7,697.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2305,Total,3494.6,-3494.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2308,Maharashtra,426.7,640.05,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2308,Manipur,2.9,29,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2316,Tamil Nadu,310.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2321,Maharashtra,395.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2326,Tripura,4.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2335,Punjab,239.6,23960,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2336,Assam,33.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2336,West Bengal,164.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2337,Total,3632.9,-3632.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2337,Tripura,5.8,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2340,Uttar Pradesh,316.7,31670,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2346,Nagaland,2.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2352,Sikkim,1.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2355,Daman and Diu,7.0,-7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2359,Uttar Pradesh,329.4,3294,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2361,Nagaland,2.1,4.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2363,Madhya Pradesh,184.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2364,Telangana,180.8,904,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2374,Goa,8.9,-8.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2374,Odisha,76.1,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2381,Assam,24.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2383,Chhattisgarh,75.0,750,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2384,Arunachal Pradesh,2.2,0.22,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2389,Delhi,63.2,-63.2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2390,Tamil Nadu,293.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2405,Kerala,73.5,7350,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2409,Gujarat,318.3,-318.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2415,Assam,21.5,32.25,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2422,Rajasthan,211.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2430,Madhya Pradesh,240.9,2409,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2446,Tripura,3.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2447,Chandigarh,4.7,23.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2452,Chandigarh,4.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2453,Uttarakhand,38.9,-38.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2454,Tamil Nadu,238.5,357.75,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2459,Uttar Pradesh,281.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2461,Damodar Valley Corporation,63.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2468,Delhi,71.8,718,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2470,Gujarat,330.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2476,Odisha,71.0,710,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2478,Andhra Pradesh,187.4,562.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2483,Mizoram,1.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2497,Madhya Pradesh,250.6,-250.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2507,Odisha,71.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2508,Karnataka,253.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2516,Rajasthan,213.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2516,Uttar Pradesh,240.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2522,Andhra Pradesh,181.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2531,Haryana,66.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2538,Nagaland,2.1,210,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2539,Tripura,3.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2540,Karnataka,184.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2557,Tamil Nadu,236.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2557,Tripura,3.4,5.1,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2560,AMNSIL,2.4,-2.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2568,Andhra Pradesh,177.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2575,Total,3349.3,16746.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2583,Gujarat,319.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2588,Delhi,81.8,409,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2592,Madhya Pradesh,182.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2600,Manipur,2.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2602,Karnataka,169.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2604,Meghalaya,5.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2605,Tamil Nadu,321.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2608,Uttarakhand,40.9,-40.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2627,Andhra Pradesh,150.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2629,Arunachal Pradesh,2.1,1.9,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2632,Arunachal Pradesh,2.0,1.9,stuck_sensor,value repeats an earlier day
+corrected_daily_energy_met_MU_synthetic.csv,2632,Chandigarh,6.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2634,Tripura,5.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2636,Arunachal Pradesh,1.9,2.85,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2637,Tripura,4.0,12,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2647,Gujarat,322.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2652,Date,2020-08-08,08/08/2020,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,2653,Mizoram,1.5,150,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2658,Puducherry,7.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2660,Damodar Valley Corporation,64.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2661,Jammu and Kashmir,42.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2663,Nagaland,2.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2671,Arunachal Pradesh,2.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2673,Assam,35.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2676,Rajasthan,266.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2679,Mizoram,1.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2681,Kerala,67.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2685,Daman and Diu,7.4,37,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2687,Chandigarh,4.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2689,Assam,34.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2692,Delhi,84.1,126.15,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2698,Bihar,91.5,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2698,Punjab,112.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2700,Delhi,68.2,682,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2702,Karnataka,179.3,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2703,Uttarakhand,34.9,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2710,Tripura,4.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2711,Chandigarh,3.2,0.32,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2716,Haryana,84.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2722,Andhra Pradesh,166.8,16.68,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2725,Jammu and Kashmir,51.6,-51.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2748,Karnataka,213.0,21.3,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2750,Tripura,3.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2752,Daman and Diu,7.0,35,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2756,Himachal Pradesh,34.2,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2761,Himachal Pradesh,33.5,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2764,Assam,24.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2764,Gujarat,344.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2764,Uttar Pradesh,281.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2765,Odisha,72.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2768,Madhya Pradesh,270.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2770,Date,2021-01-14,14/01/2021,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,2770,Himachal Pradesh,33.4,3340,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2776,Nagaland,2.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2787,Telangana,245.7,2457,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2797,Dadra and Nagar Haveli,19.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2806,Madhya Pradesh,249.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2808,Andhra Pradesh,176.1,17610,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2810,Tamil Nadu,310.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2815,Odisha,86.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2817,Daman and Diu,7.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2818,Jharkhand,27.9,83.7,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2818,Tripura,4.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2821,Bihar,88.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2822,Haryana,131.1,655.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2834,Sikkim,1.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2838,Delhi,70.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2841,Karnataka,259.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2844,Jharkhand,28.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2846,Date,2021-04-02,02/04/2021,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,2849,Punjab,118.4,-118.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2857,Chhattisgarh,111.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2857,Delhi,85.8,429,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2857,Jammu and Kashmir,52.7,527,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2858,Rajasthan,223.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2859,Andhra Pradesh,201.0,20.1,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2864,Himachal Pradesh,27.2,-27.2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2867,Sikkim,0.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2871,Haryana,146.9,-146.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2872,Bihar,104.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2872,Total,3778.8,4457.939247,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,2874,Himachal Pradesh,27.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2874,Puducherry,8.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2875,Maharashtra,516.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2876,Tripura,4.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2877,Mizoram,1.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2877,Uttar Pradesh,357.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2878,Delhi,72.8,7.28,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2887,Damodar Valley Corporation,64.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2891,Chhattisgarh,83.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2896,Bihar,102.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2899,Rajasthan,238.4,23.84,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2900,Meghalaya,5.4,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,2905,AMNSIL,16.6,33.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2905,Jammu and Kashmir,49.9,4.99,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2908,Andhra Pradesh,182.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2910,Himachal Pradesh,28.7,287,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2915,Jharkhand,24.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2920,(whole row),,,duplicate_row,exact copy of line 2919
+corrected_daily_energy_met_MU_synthetic.csv,2924,Madhya Pradesh,181.5,363,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2930,Manipur,2.6,3.9,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,2931,Assam,30.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2932,Assam,31.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2935,Assam,36.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2935,Total,4470.4,-4470.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,2940,Sikkim,1.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2941,Gujarat,331.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2959,AMNSIL,19.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2966,Arunachal Pradesh,2.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2969,Total,4325.799999999999,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2977,Tripura,4.6,460,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,2979,Puducherry,8.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2982,Madhya Pradesh,211.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2986,Dadra and Nagar Haveli,19.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,2995,Nagaland,2.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3001,Meghalaya,5.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3002,Maharashtra,427.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3002,Puducherry,8.6,860,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3009,Jharkhand,28.4,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3019,Total,3820.7,19103.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3021,Mizoram,1.3,130,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3031,Gujarat,360.4,36.04,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3032,Karnataka,162.8,-162.8,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3033,Chhattisgarh,97.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3033,Uttar Pradesh,389.7,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3035,Manipur,2.5,250,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3039,Maharashtra,475.5,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3045,Uttar Pradesh,261.9,-261.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3050,Assam,28.2,84.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3056,Himachal Pradesh,30.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3058,Uttar Pradesh,267.8,26780,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3060,Chhattisgarh,76.3,7.63,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3064,Puducherry,7.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3065,Delhi,63.5,-63.5,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3067,Chhattisgarh,79.0,395,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3069,Jammu and Kashmir,53.8,161.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3073,Rajasthan,243.6,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3076,Punjab,117.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3086,Maharashtra,468.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3096,AMNSIL,16.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3099,Mizoram,1.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3100,Uttarakhand,42.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3106,Assam,24.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3115,Assam,25.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3121,Bihar,77.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3123,Kerala,75.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3123,Manipur,3.2,32,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3124,Uttar Pradesh,313.4,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3130,Dadra and Nagar Haveli,19.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3131,Tripura,3.6,360,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3140,Manipur,3.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3147,Tamil Nadu,316.5,-316.5,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3148,AMNSIL,17.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3150,Nagaland,2.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3150,Rajasthan,272.8,-272.8,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3163,Damodar Valley Corporation,70.7,7.07,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3166,Uttar Pradesh,283.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3168,Total,4002.6,40026,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3171,West Bengal,126.2,157.75,conflicting_duplicate,copy of line 3170: copy differs from the original row
+corrected_daily_energy_met_MU_synthetic.csv,3177,Damodar Valley Corporation,76.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3180,Date,2022-03-11,11/03/2022,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,3203,Madhya Pradesh,255.0,25.5,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3208,Arunachal Pradesh,2.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3208,Dadra and Nagar Haveli,20.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3208,Mizoram,1.8,2.7,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3215,Mizoram,1.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3218,Karnataka,209.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3220,Karnataka,209.7,20970,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3221,Arunachal Pradesh,2.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3227,Gujarat,445.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3228,Sikkim,1.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3236,Bihar,115.2,576,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3236,Delhi,110.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3239,Tamil Nadu,310.7,-310.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3243,Kerala,72.0,108,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3245,Himachal Pradesh,31.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3245,Telangana,181.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3251,Daman and Diu,7.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3255,Tamil Nadu,356.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3263,Arunachal Pradesh,2.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3264,Arunachal Pradesh,2.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3268,Chandigarh,7.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3271,Total,4654.599999999999,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3275,Puducherry,9.7,-9.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3276,Haryana,193.0,19300,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3293,Karnataka,194.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3297,Jammu and Kashmir,52.8,528,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3307,Meghalaya,6.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3307,Mizoram,1.6,160,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3308,Arunachal Pradesh,2.6,0.26,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3310,Jammu and Kashmir,45.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3316,Gujarat,313.2,31.32,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3316,Uttarakhand,46.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3323,Sikkim,1.6,4.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3333,Tripura,5.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3336,Rajasthan,206.9,20690,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3337,Meghalaya,6.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3342,Mizoram,1.8,-1.8,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3343,Damodar Valley Corporation,75.0,375,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3343,Telangana,232.1,348.15,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3344,Haryana,234.7,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3348,(whole row),,,duplicate_row,exact copy of line 3347
+corrected_daily_energy_met_MU_synthetic.csv,3360,Uttar Pradesh,532.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3361,Gujarat,395.7,1187.1,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3364,Rajasthan,302.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3376,Madhya Pradesh,195.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3378,Maharashtra,473.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3379,Puducherry,9.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3382,Arunachal Pradesh,1.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3386,Damodar Valley Corporation,66.8,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3390,Telangana,168.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3391,Damodar Valley Corporation,71.5,214.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3397,Jammu and Kashmir,48.3,-48.3,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3400,Uttar Pradesh,320.5,961.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3401,Chandigarh,3.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3401,Maharashtra,474.0,711,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3402,Mizoram,1.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3404,Delhi,76.2,-76.2,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3405,Tripura,5.2,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3412,AMNSIL,15.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3412,Madhya Pradesh,233.6,1168,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3419,Meghalaya,6.6,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3420,Puducherry,8.6,86,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3423,Nagaland,2.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3426,Assam,26.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3430,Goa,12.5,125,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3432,Uttarakhand,36.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3436,Jharkhand,27.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3457,Maharashtra,552.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3459,Uttarakhand,37.9,113.7,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3460,Chhattisgarh,98.6,-98.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3464,Assam,25.8,129,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3464,Jharkhand,28.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3470,Jammu and Kashmir,62.5,312.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3472,Meghalaya,7.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3474,Puducherry,7.8,15.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3474,Tripura,3.7,-3.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3476,Haryana,147.6,-147.6,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3476,Mizoram,2.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3478,Sikkim,2.1,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3481,Bihar,101.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3482,Mizoram,2.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3482,Rajasthan,299.9,1499.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3486,West Bengal,133.9,200.85,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3487,Uttar Pradesh,355.2,1776,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3490,Goa,14.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3490,Haryana,150.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3493,Andhra Pradesh,202.2,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3497,Total,4082.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3501,Bihar,86.4,172.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3509,West Bengal,133.7,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3510,Delhi,67.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3526,Total,4330.1,5041.280298,total_not_sum,Total no longer equals the sum of the states
+corrected_daily_energy_met_MU_synthetic.csv,3532,Maharashtra,577.9,1733.7,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3534,Uttar Pradesh,354.5,1772.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3535,Uttarakhand,38.6,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3543,Maharashtra,574.1,-574.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3546,Tamil Nadu,365.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3557,Kerala,89.2,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3558,AMNSIL,18.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3560,West Bengal,178.0,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3561,AMNSIL,18.3,27.45,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3561,Assam,27.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3566,Chhattisgarh,119.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3568,Karnataka,294.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3568,Kerala,89.1,-89.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3568,Madhya Pradesh,240.4,2404,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3570,Punjab,130.4,-130.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3578,Odisha,133.7,13.37,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3578,Telangana,235.3,470.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3582,Chandigarh,4.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3595,Maharashtra,512.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3597,Jharkhand,31.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3597,Punjab,148.7,14870,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3599,Chandigarh,4.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3599,Gujarat,403.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3600,Goa,15.2,22.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3607,Chhattisgarh,107.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3612,Damodar Valley Corporation,78.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3612,Jammu and Kashmir,56.0,-56,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3615,Chandigarh,6.9,13.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3615,Haryana,205.4,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3619,Meghalaya,5.3,0.53,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3623,Chhattisgarh,109.7,-109.7,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3623,Punjab,139.5,-139.5,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3628,Manipur,2.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3629,West Bengal,237.6,712.8,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3646,Andhra Pradesh,211.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3646,Goa,14.4,-14.4,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3647,Haryana,251.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3647,Uttar Pradesh,498.1,747.15,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3649,Punjab,260.7,26.07,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3654,Chhattisgarh,105.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3654,Jammu and Kashmir,52.4,157.2,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3655,Tamil Nadu,337.2,1011.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3660,Bihar,128.5,n.a.,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3661,Mizoram,1.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3670,Uttar Pradesh,502.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3677,Uttarakhand,47.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3682,Jammu and Kashmir,49.4,494,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3689,Rajasthan,301.1,1505.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3695,Maharashtra,548.0,822,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3698,Goa,13.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3700,Odisha,116.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3709,Puducherry,10.7,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3715,Damodar Valley Corporation,78.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3716,Gujarat,500.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3724,Sikkim,1.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3738,Total,4403.2,44032,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3743,Jammu and Kashmir,46.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3750,Puducherry,10.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3752,(whole row),,,duplicate_row,exact copy of line 3751
+corrected_daily_energy_met_MU_synthetic.csv,3753,Sikkim,0.9,0.09,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3763,Tripura,6.0,9,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3769,Haryana,150.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3770,Puducherry,9.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3772,Meghalaya,5.9,8.85,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3775,Odisha,97.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3775,West Bengal,148.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3776,Uttar Pradesh,339.7,33970,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3777,Uttarakhand,39.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3778,Karnataka,253.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3780,Rajasthan,313.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3783,Punjab,135.2,13520,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3798,Goa,14.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3802,Uttar Pradesh,300.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3803,Odisha,95.0,-95,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3804,Total,3642.6,"3,642.6",text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3806,Maharashtra,484.4,N/A,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3806,Rajasthan,262.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3809,Bihar,83.6,125.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3813,Andhra Pradesh,143.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3813,Mizoram,2.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3814,Jharkhand,25.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3817,Haryana,129.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3826,Bihar,85.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3828,Tamil Nadu,301.2,602.4,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3835,Date,2023-12-28,28/12/2023,date_format,day-first date or two-digit year
+corrected_daily_energy_met_MU_synthetic.csv,3835,Himachal Pradesh,37.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3837,Madhya Pradesh,327.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3837,Uttar Pradesh,346.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3838,Arunachal Pradesh,2.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3843,Puducherry,8.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3855,Jammu and Kashmir,62.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3859,Tamil Nadu,302.2,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3865,Jammu and Kashmir,63.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3866,Chhattisgarh,103.5,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3868,Damodar Valley Corporation,74.6,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3870,Jammu and Kashmir,45.1,-45.1,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3873,Odisha,94.7,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3876,Goa,13.2,66,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3876,Uttarakhand,44.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3878,Gujarat,409.6,40960,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3883,Bihar,84.9,8.49,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3886,Sikkim,1.9,-1.9,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3893,Uttarakhand,42.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3895,West Bengal,145.2,1452,decimal_slip,decimal point in the wrong place
+corrected_daily_energy_met_MU_synthetic.csv,3897,Puducherry,9.7,48.5,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3900,Karnataka,317.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3908,AMNSIL,19.0,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3909,Goa,15.0,-15,negative_value,negative where it is impossible
+corrected_daily_energy_met_MU_synthetic.csv,3909,Uttar Pradesh,316.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3912,Assam,29.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3914,Nagaland,2.4,3.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3915,AMNSIL,19.2,-,text_in_number,text written into a number cell
+corrected_daily_energy_met_MU_synthetic.csv,3915,Maharashtra,587.8,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3920,Uttarakhand,42.3,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3923,Manipur,3.1,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3925,Goa,15.8,31.6,spike,value multiplied (spike)
+corrected_daily_energy_met_MU_synthetic.csv,3936,Madhya Pradesh,264.4,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3945,Tamil Nadu,419.9,,missing_value,value left blank
+corrected_daily_energy_met_MU_synthetic.csv,3952,Chhattisgarh,130.0,260,spike,value multiplied (spike)

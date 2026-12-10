@@ -1,0 +1,37 @@
+state,type,ember_label,demand_labels,weather_files,cea_label,region
+Andaman and Nicobar,Union territory,Andaman and Nicobar,Andaman and Nicobar Islands,Andaman_and_Nicobar,ANDAMAN & NICOBAR ISLANDS,Eastern
+Andhra Pradesh,State,Andhra Pradesh,Andhra Pradesh,Andhra_Pradesh,ANDHRA PRADESH,Southern
+Arunachal Pradesh,State,Arunachal Pradesh,Arunachal Pradesh,Arunachal_Pradesh,ARUNACHAL PRADESH,North Eastern
+Assam,State,Assam,Assam,Assam,ASSAM,North Eastern
+Bihar,State,Bihar,Bihar,Bihar,BIHAR,Eastern
+Chandigarh,Union territory,Chandigarh,Chandigarh,Chandigarh,CHANDIGARH,Northern
+Chhattisgarh,State,Chhattisgarh,Chhattisgarh,Chhattisgarh,CHHATISGARH,Western
+Dadra and Nagar Haveli and Daman and Diu,Union territory,Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli; Daman and Diu,Dadra_and_Nagar_Haveli; Daman_and_Diu,DADRA AND NAGAR HAVELI AND DAMAN AND DIU,Western
+Delhi,Union territory,Delhi,Delhi,NCT_of_Delhi,DELHI,Northern
+Goa,State,Goa,Goa,Goa,GOA,Western
+Gujarat,State,Gujarat,Gujarat,Gujarat,GUJARAT,Western
+Haryana,State,Haryana,Haryana,Haryana,HARYANA,Northern
+Himachal Pradesh,State,Himachal Pradesh,Himachal Pradesh,Himachal_Pradesh,HIMACHAL PRADESH,Northern
+Jammu and Kashmir,Union territory,Jammu and Kashmir,Jammu and Kashmir,Jammu_and_Kashmir,JAMMU AND KASHMIR,Northern
+Jharkhand,State,Jharkhand,Jharkhand,Jharkhand,JHARKHAND,Eastern
+Karnataka,State,Karnataka,Karnataka,Karnataka,KARNATAKA,Southern
+Kerala,State,Kerala,Kerala,Kerala,KERALA,Southern
+Ladakh,Union territory,Ladakh,,,LADAKH,Northern
+Lakshadweep,Union territory,Lakshadweep,Lakshadweep,Lakshadweep,LAKSHADWEEP,Southern
+Madhya Pradesh,State,Madhya Pradesh,Madhya Pradesh,Madhya_Pradesh,MADHYA PRADESH,Western
+Maharashtra,State,Maharashtra,Maharashtra,Maharashtra,MAHARASHTRA,Western
+Manipur,State,Manipur,Manipur,Manipur,MANIPUR,North Eastern
+Meghalaya,State,Meghalaya,Meghalaya,Meghalaya,MEGHALAYA,North Eastern
+Mizoram,State,Mizoram,Mizoram,Mizoram,MIZORAM,North Eastern
+Nagaland,State,Nagaland,Nagaland,Nagaland,NAGALAND,North Eastern
+Odisha,State,Odisha,Odisha,Odisha,ODISHA,Eastern
+Puducherry,Union territory,Puducherry,Puducherry,Puducherry,PUDUCHERRY,Southern
+Punjab,State,Punjab,Punjab,Punjab,PUNJAB,Northern
+Rajasthan,State,Rajasthan,Rajasthan,Rajasthan,RAJASTHAN,Northern
+Sikkim,State,Sikkim,Sikkim,Sikkim,SIKKIM,Eastern
+Tamil Nadu,State,Tamil Nadu,Tamil Nadu,Tamil_Nadu,TAMIL NADU,Southern
+Telangana,State,Telangana,Telangana,Telangana,TELANGANA,Southern
+Tripura,State,Tripura,Tripura,Tripura,TRIPURA,North Eastern
+Uttar Pradesh,State,Uttar Pradesh,Uttar Pradesh,Uttar_Pradesh,UTTAR PRADESH,Northern
+Uttarakhand,State,Uttarakhand,Uttarakhand,Uttarakhand,UTTARAKHAND,Northern
+West Bengal,State,West Bengal,West Bengal,West_Bengal,WEST BENGAL,Eastern

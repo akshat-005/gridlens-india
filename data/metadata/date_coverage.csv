@@ -1,0 +1,12 @@
+dataset,date_min,date_max,frequency,rows
+Ember monthly (long),2019-01-01,2025-11-01,Monthly,238200
+Ember yearly (long),2019,2024,Yearly,17214
+Daily energy met (supplied) - corrected,2013-01-01,2024-04-28,Daily,3955
+Daily peak power demand met - corrected,2013-01-01,2024-04-28,Daily,3955
+Daily peak unmet demand (shortfall),2013-01-01,2024-04-28,Daily,3955
+Uncorrected originals,2013-01-01,2024-04-28,Daily,3955
+State weather (36 files),1979-01-01,2024-04-27,Daily,595944
+National weighted UTCI,1979-01-01,2020-12-31,Daily,15341
+CEA DGR-2 station report,2026-10-26,2026-10-26,Snapshot (1 day + FY-to-date),542
+CEA DGR-3 capacity availability,2026-10-26,2026-10-26,Snapshot,6
+CEA DGR-17 fuel-wise generation,2026-10-26,2026-10-26,Snapshot,11

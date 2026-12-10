@@ -1,0 +1,6 @@
+join,left,right,key,left_rows,right_rows,matched_rows,left_unmatched,match_rate_pct,note
+demand metrics (peak_met_mw),demand (accumulated),peak_met_mw,"date, entity",144300,144300,144300,0,100.0,outer join; expect 100 % match since all three files share the same calendar
+demand metrics (peak_unmet_mw),demand (accumulated),peak_unmet_mw,"date, entity",144300,144300,144300,0,100.0,outer join; expect 100 % match since all three files share the same calendar
+demand x weather,demand daily (state/UT entities with data),weather daily,"date, entity",132600,148824,132532,68,99.95,"weather ends 2024-04-26 (last row all-NaN, dropped); demand ends 2024-04-28"
+India monthly: Ember x demand Total,Ember India Total (monthly),demand Total (monthly),period,83,135,64,19,77.11,overlap window only (2019-01 .. 2024-04)
+state monthly: Ember x demand (proxy),Ember state generation,demand energy met,"state, period",2905,4455,2112,793,72.7,J&K compared with J&K+Ladakh; DNH & DD summed; context only (imports/exports unobserved)

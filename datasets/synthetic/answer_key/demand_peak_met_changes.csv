@@ -1,0 +1,1100 @@
+file,line,column,original_value,new_value,change_type,note
+corrected_peak_met_MW_synthetic.csv,1,Jammu and Kashmir,Jammu and Kashmir,Jammu ad Kashmir,header_typo,column name misspelt (one letter dropped)
+corrected_peak_met_MW_synthetic.csv,2,Kerala,3220.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3,Andhra Pradesh,10987.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,10,Arunachal Pradesh,87.0,8.7,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,19,Daman and Diu,267.0,400.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,21,Chhattisgarh,3303.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,23,Kerala,2760.0,276,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,26,Himachal Pradesh,1241.0,124.1,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,30,Goa,340.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,34,Chhattisgarh,3158.0,31580,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,36,Odisha,3645.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,37,Mizoram,48.0,4.8,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,48,Tripura,147.0,735,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,53,Uttar Pradesh,10907.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,54,Dadra and Nagar Haveli,570.0,1710,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,56,Andhra Pradesh,10300.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,56,Meghalaya,212.0,1060,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,56,Mizoram,60.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,64,Total,131386.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,65,West Bengal,6236.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,66,Jharkhand,1059.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,66,Puducherry,315.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,67,Arunachal Pradesh,96.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,69,Nagaland,87.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,72,Mizoram,48.0,144,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,73,Mizoram,46.0,-46,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,74,Assam,937.0,93700,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,75,Uttar Pradesh,11147.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,76,Uttarakhand,1600.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,84,(whole row),,,duplicate_row,exact copy of line 83
+corrected_peak_met_MW_synthetic.csv,85,Rajasthan,6279.0,-6279,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,91,Puducherry,299.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,97,West Bengal,6074.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,108,Puducherry,304.0,30400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,113,Mizoram,58.0,72.5,conflicting_duplicate,copy of line 112: copy differs from the original row
+corrected_peak_met_MW_synthetic.csv,115,Maharashtra,13666.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,116,Bihar,2060.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,117,Damodar Valley Corporation,2678.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,118,Punjab,8598.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,128,Jharkhand,999.0,1998,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,133,Total,124752.0,623760,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,135,Kerala,2708.0,27080,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,135,Tamil Nadu,10970.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,148,Puducherry,283.0,28.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,155,Gujarat,10374.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,156,Assam,1115.0,-1115,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,156,Nagaland,97.0,-97,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,162,Gujarat,11703.0,1170300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,164,Himachal Pradesh,1219.0,3657,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,165,Damodar Valley Corporation,2604.0,-2604,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,170,Himachal Pradesh,1221.0,3663,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,170,Odisha,3646.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,178,Goa,350.0,-350,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,180,Madhya Pradesh,6600.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,182,Damodar Valley Corporation,2474.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,182,Himachal Pradesh,1206.0,6030,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,185,Jammu and Kashmir,1516.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,186,Arunachal Pradesh,92.0,-92,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,186,Tripura,183.0,-183,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,190,Total,122774.0,12277400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,193,Tripura,202.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,194,Odisha,3666.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,197,Bihar,2206.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,207,AMNSIL,233.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,208,Date,2013-10-24,24/10/2013,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,216,Jammu and Kashmir,1609.0,160.9,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,217,Total,123266.0,145316.533079,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,219,AMNSIL,279.0,837,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,221,Haryana,4979.0,7468.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,222,AMNSIL,176.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,225,Nagaland,91.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,227,AMNSIL,202.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,227,Dadra and Nagar Haveli,633.0,-633,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,233,Andhra Pradesh,10143.0,50715,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,233,Mizoram,59.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,239,Madhya Pradesh,9641.0,964.1,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,239,Puducherry,260.0,2600,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,240,Rajasthan,8463.0,42315,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,244,Daman and Diu,244.0,366,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,254,Punjab,5358.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,260,Tamil Nadu,10070.0,-10070,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,269,Total,131534.0,142112.7188,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,270,Himachal Pradesh,1346.0,2019,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,270,Puducherry,284.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,274,Madhya Pradesh,9206.0,92060,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,276,Jammu and Kashmir,1629.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,279,Chhattisgarh,2969.0,296.9,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,279,Delhi,3812.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,280,Sikkim,103.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,285,(whole row),,,duplicate_row,exact copy of line 284
+corrected_peak_met_MW_synthetic.csv,286,Jharkhand,1019.0,2038,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,288,Karnataka,8877.0,887700,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,289,Jharkhand,1062.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,289,Mizoram,79.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,298,Madhya Pradesh,6386.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,299,Daman and Diu,254.0,2540,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,299,Goa,406.0,-406,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,299,Tripura,201.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,306,Himachal Pradesh,1319.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,307,Jharkhand,1023.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,308,Assam,1065.0,10650,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,309,Gujarat,11297.0,56485,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,315,Uttarakhand,1826.0,9130,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,319,Punjab,5001.0,-5001,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,327,Gujarat,10980.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,330,Kerala,3467.0,10401,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,333,Tamil Nadu,11383.0,-11383,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,336,Goa,389.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,339,West Bengal,6265.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,343,Total,130107.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,348,Jammu and Kashmir,1630.0,4890,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,349,Himachal Pradesh,1209.0,3627,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,349,Manipur,108.0,540,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,349,Sikkim,70.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,356,Uttar Pradesh,10671.0,1067100,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,356,West Bengal,6841.0,13682,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,358,Kerala,3557.0,-3557,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,359,Chhattisgarh,3417.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,362,Delhi,3107.0,-3107,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,371,Delhi,3184.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,372,Date,2014-04-09,09/04/2014,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,373,Jharkhand,832.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,376,Chandigarh,185.0,370,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,387,Damodar Valley Corporation,2547.0,12735,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,391,Delhi,3727.0,7454,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,415,Punjab,6088.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,433,Jharkhand,1057.0,-1057,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,435,Arunachal Pradesh,110.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,435,Goa,416.0,1248,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,444,Punjab,9896.0,98960,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,445,Himachal Pradesh,1188.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,450,Madhya Pradesh,6870.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,451,Madhya Pradesh,6493.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,453,Goa,475.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,454,Haryana,8003.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,454,Mizoram,74.0,7.4,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,455,Tamil Nadu,12091.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,456,Jammu and Kashmir,1420.0,7100,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,465,Chandigarh,357.0,35700,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,469,Bihar,2243.0,224.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,470,Puducherry,288.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,480,Punjab,8237.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,482,Puducherry,330.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,485,Daman and Diu,261.6666666666667,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,486,Date,2014-07-30,2014-07-30,missing_rows,1 day(s) removed just above this row
+corrected_peak_met_MW_synthetic.csv,488,Tripura,209.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,491,Assam,1141.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,492,Punjab,8735.0,87350,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,497,Maharashtra,15499.0,77495,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,518,Dadra and Nagar Haveli,643.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,522,Madhya Pradesh,6336.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,524,Mizoram,71.0,142,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,524,Nagaland,92.0,276,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,526,Telangana,5906.0,29530,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,527,Jharkhand,971.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,529,Andhra Pradesh,6380.0,-6380,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,531,Jammu and Kashmir,1166.0,-1166,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,532,Maharashtra,15559.0,1555900,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,542,Daman and Diu,275.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,544,Total,142372.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,550,Maharashtra,18670.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,552,Tripura,260.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,560,Haryana,6416.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,565,Maharashtra,19531.0,1953100,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,567,Tripura,206.0,-206,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,567,Uttarakhand,1578.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,571,Jharkhand,1026.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,571,Punjab,5075.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,572,Uttarakhand,1545.0,3090,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,573,Daman and Diu,142.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,573,Damodar Valley Corporation,2546.0,-2546,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,576,Bihar,2715.0,-2715,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,578,Puducherry,280.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,580,Tripura,205.0,-205,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,586,Tamil Nadu,11076.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,595,Bihar,2641.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,596,Haryana,5912.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,600,Sikkim,125.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,602,Jharkhand,1042.0,104.2,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,607,Delhi,3228.0,4842,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,619,Daman and Diu,262.0,-262,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,619,Uttar Pradesh,13404.5,1340.45,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,623,Gujarat,12172.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,625,Jammu and Kashmir,1984.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,628,Arunachal Pradesh,114.0,570,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,629,Punjab,5040.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,632,Kerala,3390.0,-3390,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,633,Sikkim,98.0,980,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,636,Chandigarh,252.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,638,Jharkhand,1070.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,638,Tamil Nadu,10821.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,645,Arunachal Pradesh,113.0,169.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,645,Uttarakhand,1659.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,646,Chhattisgarh,2797.0,27970,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,648,Karnataka,8493.0,849.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,652,Telangana,6399.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,653,Uttarakhand,1789.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,661,Odisha,3347.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,669,Assam,1178.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,669,Jharkhand,964.0,96.4,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,673,Tamil Nadu,11808.0,-11808,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,676,Tamil Nadu,11376.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,680,Haryana,6040.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,680,Madhya Pradesh,8891.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,682,Kerala,3414.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,683,Kerala,3345.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,684,Kerala,3127.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,685,Kerala,3489.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,686,Kerala,3300.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,686,West Bengal,6816.0,10224,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,687,Kerala,3403.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,688,Kerala,3447.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,689,Kerala,3391.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,690,Kerala,3316.0,3399.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,696,West Bengal,6313.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,697,Gujarat,12256.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,699,Odisha,3461.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,700,Kerala,3329.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,703,Andhra Pradesh,6283.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,707,Jharkhand,1098.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,709,Total,132316.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,726,Goa,435.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,727,West Bengal,7346.0,734.6,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,729,Karnataka,9221.0,922.1,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,732,Chandigarh,188.0,376,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,732,Total,141393.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,739,Daman and Diu,261.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,740,Assam,1137.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,740,Chandigarh,183.0,-183,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,741,Manipur,62.0,93,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,744,Total,135584.0,147546.019738,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,745,Chhattisgarh,3437.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,749,Punjab,4722.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,752,Puducherry,322.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,758,Assam,1180.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,763,Uttarakhand,1761.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,765,Odisha,3607.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,765,Sikkim,96.0,960,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,768,Madhya Pradesh,7094.0,-7094,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,770,Sikkim,101.0,10.1,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,771,Rajasthan,8146.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,776,Sikkim,73.0,-73,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,777,Maharashtra,19803.0,1980300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,782,Dadra and Nagar Haveli,671.0,2013,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,784,Himachal Pradesh,1215.0,121.5,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,785,Jharkhand,1023.0,102300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,791,Andhra Pradesh,6600.0,33000,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,791,Total,148185.0,170109.117724,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,793,Sikkim,73.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,793,Total,150593.0,301186,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,799,Haryana,5691.0,-5691,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,803,Chandigarh,313.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,803,Rajasthan,8917.0,44585,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,804,Meghalaya,237.0,355.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,810,Arunachal Pradesh,95.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,815,Tamil Nadu,10618.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,818,Kerala,3190.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,819,Date,2015-06-29,2015-06-29,missing_rows,4 day(s) removed just above this row
+corrected_peak_met_MW_synthetic.csv,819,Rajasthan,7716.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,826,Rajasthan,8570.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,830,Manipur,112.0,336,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,832,Uttar Pradesh,11815.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,833,Mizoram,74.0,370,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,842,Rajasthan,7238.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,843,Uttarakhand,1749.0,174.9,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,846,Punjab,9981.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,848,Mizoram,62.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,849,Total,137546.0,275092,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,853,Himachal Pradesh,1206.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,857,Jharkhand,925.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,857,Mizoram,70.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,864,Maharashtra,16225.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,867,Total,146097.0,153445.857222,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,886,AMNSIL,232.0,23.2,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,888,Gujarat,14976.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,890,Andhra Pradesh,5565.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,899,Jammu and Kashmir,1828.0,5484,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,899,Maharashtra,17759.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,902,Punjab,6121.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,905,Andhra Pradesh,6023.0,30115,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,908,Mizoram,66.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,908,Tripura,254.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,909,Total,145081.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,910,Mizoram,71.0,710,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,911,Meghalaya,292.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,914,Dadra and Nagar Haveli,729.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,916,Gujarat,14394.0,1439400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,917,Assam,1288.0,2576,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,925,Delhi,4062.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,936,Jharkhand,980.0,9800,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,937,Punjab,4341.0,434100,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,938,Himachal Pradesh,1296.0,129600,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,940,Gujarat,13465.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,941,Damodar Valley Corporation,2474.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,941,Sikkim,98.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,952,Nagaland,111.0,-111,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,959,Nagaland,106.0,-106,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,961,AMNSIL,469.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,965,Chandigarh,179.0,223.75,conflicting_duplicate,copy of line 964: copy differs from the original row
+corrected_peak_met_MW_synthetic.csv,970,Puducherry,244.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,973,Maharashtra,17497.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,977,Sikkim,112.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,994,Sikkim,90.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1006,Uttar Pradesh,11047.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1018,Andhra Pradesh,6560.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1022,Haryana,6383.0,638300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1027,Uttar Pradesh,10496.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1041,Chhattisgarh,3428.0,"3,428.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1048,Gujarat,12751.0,19126.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1052,Madhya Pradesh,9553.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1055,Maharashtra,18537.0,55611,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1062,(whole row),,,duplicate_row,exact copy of line 1061
+corrected_peak_met_MW_synthetic.csv,1063,Karnataka,9026.0,45130,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1065,Tripura,233.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1067,Punjab,3944.0,12966.0,swapped_value,holds the value of Tamil Nadu
+corrected_peak_met_MW_synthetic.csv,1067,Tamil Nadu,12966.0,3944.0,swapped_value,holds the value of Punjab
+corrected_peak_met_MW_synthetic.csv,1068,Jammu and Kashmir,1973.0,9865,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1069,Karnataka,9435.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1080,Karnataka,8677.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1086,Dadra and Nagar Haveli,705.0,881.25,conflicting_duplicate,copy of line 1085: copy differs from the original row
+corrected_peak_met_MW_synthetic.csv,1087,Chhattisgarh,3517.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1089,West Bengal,6925.0,"6,925.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1092,Mizoram,84.0,-84,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1094,Goa,477.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1105,Chandigarh,225.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1115,Bihar,3318.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1115,Punjab,5931.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1120,Punjab,5814.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1121,AMNSIL,550.0,2750,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1123,Mizoram,67.0,100.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1126,Daman and Diu,316.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1126,Odisha,3924.0,19620,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1130,Damodar Valley Corporation,2729.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1136,Jammu and Kashmir,2137.0,21370,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1137,Dadra and Nagar Haveli,742.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1143,AMNSIL,537.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1153,Andhra Pradesh,7000.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1153,Goa,457.0,45.7,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1154,Karnataka,8102.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1158,AMNSIL,482.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1158,Gujarat,15137.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1159,AMNSIL,489.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1162,Uttar Pradesh,14899.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1170,Maharashtra,18568.0,185680,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1175,Damodar Valley Corporation,2540.0,25400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1181,Rajasthan,9278.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1188,Punjab,10230.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1195,Assam,1436.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1196,Jharkhand,1102.0,5510,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1198,Odisha,4001.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1200,Rajasthan,7823.0,-7823,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1203,Delhi,4813.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1210,Karnataka,7559.0,"7,559.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1217,Assam,1482.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1219,Maharashtra,15194.0,-15194,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1226,Chandigarh,259.0,25.9,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1226,Maharashtra,16135.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1230,Goa,379.0,37.9,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1235,Madhya Pradesh,4754.0,-4754,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1246,Total,149887.0,-149887,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1258,Karnataka,9074.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1264,Himachal Pradesh,1254.0,125.4,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1271,Goa,409.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1271,Madhya Pradesh,7027.0,702.7,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1286,AMNSIL,566.0,56600,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1292,Rajasthan,8137.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1295,Puducherry,293.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1296,Total,151568.0,227352,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1302,Assam,1478.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1304,Odisha,3843.0,5764.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1309,Chhattisgarh,2912.0,4368,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1314,Total,149865.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1323,Gujarat,12384.0,-12384,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1325,Nagaland,100.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1327,Himachal Pradesh,1369.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1330,Punjab,4778.0,-4778,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1332,Chandigarh,179.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1337,Gujarat,12724.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1339,Manipur,154.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1341,Maharashtra,19281.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1345,Total,150257.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1350,Maharashtra,20043.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1356,Chandigarh,195.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1359,Andhra Pradesh,6625.0,662500,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1360,Jammu and Kashmir,1687.0,2530.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1366,Damodar Valley Corporation,2690.0,269,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1375,Daman and Diu,292.0,29200,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1376,Goa,420.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1384,Tripura,192.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1388,Himachal Pradesh,1210.0,-1210,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1390,Bihar,3516.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1391,Telangana,8329.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1395,Uttarakhand,1933.0,2899.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1399,Total,152185.0,1521850,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1402,Gujarat,12912.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1405,Assam,1370.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1405,Damodar Valley Corporation,2872.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1405,Mizoram,89.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1413,Chhattisgarh,3453.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1416,Gujarat,13147.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1418,Daman and Diu,294.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1422,Telangana,8565.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1423,Delhi,3121.0,-3121,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1424,Kerala,3361.0,33610,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1425,Puducherry,331.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1432,Maharashtra,17878.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1435,Gujarat,14225.0,21337.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1435,Jharkhand,1130.0,1695,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1442,Date,2017-04-01,01/04/2017,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,1445,Assam,1194.0,1294.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1446,Assam,1215.0,1294.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1447,Assam,1362.0,1294.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1448,Assam,1375.0,1294.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1449,Assam,1370.0,1294.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1450,Assam,1404.0,1294.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1450,Delhi,3519.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1450,Uttarakhand,1743.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1457,Jammu and Kashmir,1893.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1462,Tripura,200.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1463,Karnataka,9258.0,27774,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1468,Date,2017-04-28,2017-04-28,missing_rows,2 day(s) removed just above this row
+corrected_peak_met_MW_synthetic.csv,1469,Odisha,4084.0,"4,084.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1471,Uttar Pradesh,17051.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1473,Mizoram,81.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1474,AMNSIL,428.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1476,Puducherry,357.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1480,Himachal Pradesh,1272.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1485,Goa,440.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1486,Himachal Pradesh,1253.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1495,Jharkhand,1094.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1500,AMNSIL,497.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1504,Andhra Pradesh,8000.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1510,Chhattisgarh,3237.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1520,Punjab,10000.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1523,Manipur,132.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1527,Maharashtra,16628.0,166280,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1533,Karnataka,7440.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1534,Mizoram,68.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1537,Punjab,10246.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1540,Haryana,8759.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1541,Himachal Pradesh,1259.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1543,Goa,411.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1544,Delhi,5420.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1558,Andhra Pradesh,7933.0,39665,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1562,Chandigarh,286.0,572,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1566,Gujarat,12225.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1573,Karnataka,8634.0,-8634,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1577,Himachal Pradesh,1136.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1577,Karnataka,7562.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1580,Gujarat,14803.0,148030,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1583,Damodar Valley Corporation,2689.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1583,Gujarat,12374.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1583,Puducherry,342.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1589,Delhi,5105.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1605,Arunachal Pradesh,110.0,330,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1606,Puducherry,326.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1607,Karnataka,7390.0,14780,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1608,Date,2017-09-15,15/09/2017,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,1609,Puducherry,332.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1610,Tamil Nadu,12609.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1612,Sikkim,91.0,455,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1620,Manipur,155.0,15500,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1623,Uttarakhand,1865.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1636,Himachal Pradesh,1336.0,13360,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1641,Tamil Nadu,11654.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1644,Jammu and Kashmir,1897.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1645,AMNSIL,466.0,-466,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1645,Kerala,3345.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1653,Damodar Valley Corporation,3059.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1655,Madhya Pradesh,10599.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1660,Dadra and Nagar Haveli,731.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1667,Nagaland,105.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1667,Tamil Nadu,11340.0,-11340,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1675,Gujarat,14564.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1678,Uttar Pradesh,11967.0,17950.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1681,Nagaland,95.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1682,West Bengal,6275.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1685,Chandigarh,187.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1686,AMNSIL,440.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1689,Assam,1425.0,2850,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1690,Rajasthan,9845.0,98450,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1693,Chhattisgarh,3187.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1693,Tamil Nadu,11979.0,119790,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1699,Karnataka,9372.0,937.2,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1703,Madhya Pradesh,12447.0,-12447,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1707,Damodar Valley Corporation,2837.0,5674,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1710,Karnataka,9639.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1715,Daman and Diu,246.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1719,Punjab,5533.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1730,Telangana,8477.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1736,Madhya Pradesh,11737.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1747,Dadra and Nagar Haveli,733.0,73.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1751,Mizoram,92.0,9.2,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1758,Damodar Valley Corporation,2914.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1763,Odisha,4001.0,-4001,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1768,Mizoram,87.0,-87,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1771,Delhi,3314.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1775,Bihar,4078.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1776,Tamil Nadu,14151.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1792,Telangana,9280.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1794,Goa,484.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1798,Karnataka,10294.0,102940,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1801,Kerala,3846.0,19230,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1806,Madhya Pradesh,8462.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1807,Andhra Pradesh,8268.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1811,AMNSIL,400.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1815,Goa,537.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1823,Jammu and Kashmir,2025.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1825,Haryana,6559.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1834,Madhya Pradesh,8360.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1836,Goa,500.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1838,Kerala,3894.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1840,Dadra and Nagar Haveli,724.0,1086,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1840,Uttar Pradesh,15840.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1841,Himachal Pradesh,1265.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1841,Madhya Pradesh,8709.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1842,Punjab,6145.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1843,Himachal Pradesh,1284.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1850,Himachal Pradesh,1111.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1853,Dadra and Nagar Haveli,740.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1855,Arunachal Pradesh,106.0,10600,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1859,Chhattisgarh,3725.0,5587.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1861,Telangana,7254.0,10881,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1863,Chhattisgarh,3611.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1866,Punjab,8726.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1869,Sikkim,80.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1876,Dadra and Nagar Haveli,772.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1877,Dadra and Nagar Haveli,762.0,2286,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1877,West Bengal,8271.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1880,Madhya Pradesh,7842.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1880,Tamil Nadu,14795.0,44385,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1882,Arunachal Pradesh,89.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1886,AMNSIL,554.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1887,Total,178983.0,201808.051106,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,1894,Total,167306.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1900,Delhi,5968.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1903,Odisha,3828.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1905,Assam,1642.0,"1,642.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1906,Uttarakhand,2039.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1908,Daman and Diu,337.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1908,Manipur,159.0,1590,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1912,Madhya Pradesh,7348.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1922,Goa,440.0,44,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1923,Dadra and Nagar Haveli,730.0,-730,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1924,Karnataka,9083.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1926,Sikkim,90.0,-90,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,1930,Total,175387.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1931,Madhya Pradesh,8194.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1933,AMNSIL,479.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1934,Arunachal Pradesh,115.0,575,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1935,Nagaland,116.0,348,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1935,Rajasthan,10861.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1936,Punjab,9115.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1939,Daman and Diu,341.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,1942,Uttarakhand,1782.0,2227.5,conflicting_duplicate,copy of line 1941: copy differs from the original row
+corrected_peak_met_MW_synthetic.csv,1944,Assam,1760.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1945,Chhattisgarh,3561.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1953,Himachal Pradesh,1404.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1956,Damodar Valley Corporation,2924.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1958,Karnataka,8167.0,816.7,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1959,Chandigarh,207.0,20700,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1963,Puducherry,348.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1969,Delhi,5113.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1969,Madhya Pradesh,8547.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1972,Delhi,4823.0,482300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,1974,Andhra Pradesh,7170.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1974,Telangana,9013.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1978,Mizoram,79.0,395,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,1979,Chandigarh,170.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,1994,Arunachal Pradesh,116.0,125.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1995,Arunachal Pradesh,114.0,125.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1996,Arunachal Pradesh,118.0,125.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1997,Arunachal Pradesh,121.0,125.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,1998,Haryana,7189.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2004,Total,166030.0,-166030,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2008,Karnataka,9085.0,45425,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2016,Mizoram,83.0,830,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2020,Punjab,5479.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2023,Jharkhand,1043.0,1564.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2024,Damodar Valley Corporation,3038.0,303800,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2026,Karnataka,10046.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2033,Damodar Valley Corporation,2984.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2044,Total,164977.0,-164977,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2046,Haryana,6207.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2047,Bihar,4026.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2047,Daman and Diu,317.0,-317,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2052,Uttar Pradesh,12734.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2053,Puducherry,333.0,666,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2059,Himachal Pradesh,1539.0,2308.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2062,Odisha,4140.0,41400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2081,AMNSIL,502.0,-502,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2089,Telangana,9247.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2091,Tamil Nadu,12786.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2092,Delhi,4222.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2093,Goa,458.0,1374,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2097,Manipur,183.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2098,Jharkhand,999.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2100,Punjab,4985.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2102,Bihar,4003.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2111,Meghalaya,371.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2116,Tripura,221.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2118,Goa,498.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2119,Rajasthan,11801.0,23602,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2122,Dadra and Nagar Haveli,754.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2124,Kerala,3738.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2126,Odisha,3871.0,38710,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2129,Arunachal Pradesh,113.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2132,Jammu and Kashmir,2219.0,-2219,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2135,West Bengal,6172.0,18516,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2142,Himachal Pradesh,1505.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2142,Odisha,4137.0,-4137,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2148,Total,173159.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2153,Damodar Valley Corporation,3100.0,310,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2153,Haryana,6022.0,602200,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2154,Chandigarh,170.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2155,Chandigarh,175.0,262.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2157,Puducherry,396.0,-396,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2160,Meghalaya,341.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2171,Telangana,10184.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2172,Damodar Valley Corporation,3133.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2175,Total,168104.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2178,Uttarakhand,1791.0,179100,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2182,Total,174655.0,186047.807161,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,2184,Telangana,8820.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2184,Total,173267.0,-173267,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2189,Himachal Pradesh,1183.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2191,Odisha,4268.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2194,Daman and Diu,340.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2201,Tamil Nadu,15428.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2204,Nagaland,122.0,-122,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2210,Madhya Pradesh,9238.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2213,Daman and Diu,330.0,660,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2214,Maharashtra,21964.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2216,Meghalaya,279.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2221,Odisha,4343.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2225,Tripura,242.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2229,Kerala,3856.0,385.6,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2240,Delhi,6795.0,13590,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2245,Haryana,8229.0,-8229,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2246,Andhra Pradesh,9729.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2250,Andhra Pradesh,8778.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2250,Jammu and Kashmir,2068.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2252,Himachal Pradesh,1397.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2257,Puducherry,411.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2261,Chhattisgarh,3313.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2272,Tamil Nadu,12825.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2274,Goa,541.0,1623,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2274,Punjab,6250.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2275,Himachal Pradesh,1413.0,2119.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2275,Kerala,3459.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2278,Delhi,5508.0,16524,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2292,Date,2019-08-06,2019-08-06,missing_rows,3 day(s) removed just above this row
+corrected_peak_met_MW_synthetic.csv,2292,Tripura,298.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2293,Daman and Diu,350.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2293,Karnataka,7991.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2295,Goa,541.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2298,Assam,1701.0,-1701,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2298,Dadra and Nagar Haveli,797.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2301,Total,160426.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2306,Meghalaya,322.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2307,Andhra Pradesh,7029.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2308,Assam,1858.0,3716,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2311,Karnataka,7893.0,39465,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2312,Jammu and Kashmir,2162.0,6486,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2318,Damodar Valley Corporation,3041.0,9123,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2325,Chhattisgarh,3649.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2329,Jharkhand,1194.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2336,Bihar,5039.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2338,Total,174883.0,196312.727106,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,2339,Kerala,3472.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2340,Jammu and Kashmir,2163.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2341,Daman and Diu,319.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2349,AMNSIL,355.0,710,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2353,Madhya Pradesh,8222.0,-8222,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2364,Chhattisgarh,3905.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2365,Puducherry,371.0,-371,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2366,Kerala,3362.0,336.2,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2366,Tripura,292.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2367,Puducherry,366.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2369,Chandigarh,201.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2373,Total,145936.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2378,Goa,541.0,-541,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2378,Tamil Nadu,11138.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2393,Mizoram,95.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2398,Assam,1412.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2404,Bihar,4029.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2412,Haryana,6053.0,605300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2412,Mizoram,107.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2430,Puducherry,314.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2431,Delhi,4486.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2431,Madhya Pradesh,13714.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2435,Meghalaya,354.0,35.4,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2446,Himachal Pradesh,1688.0,168.8,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2448,Meghalaya,382.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2450,Uttar Pradesh,16528.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2451,Daman and Diu,298.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2460,Karnataka,12176.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2461,Tamil Nadu,14461.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2473,Arunachal Pradesh,121.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2475,Uttarakhand,2183.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2479,Bihar,4227.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2491,Mizoram,91.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2492,Jammu and Kashmir,2414.0,241400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2493,Goa,443.0,4430,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2496,Jharkhand,1204.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2499,Jharkhand,1346.0,13460,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2499,Telangana,13013.0,1301.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2500,Total,172040.0,-172040,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2502,Nagaland,118.0,11.8,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2504,Himachal Pradesh,1601.0,16010,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2513,(whole row),,,duplicate_row,exact copy of line 2512
+corrected_peak_met_MW_synthetic.csv,2514,Mizoram,97.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2520,(whole row),,,duplicate_row,exact copy of line 2519
+corrected_peak_met_MW_synthetic.csv,2522,Uttar Pradesh,15116.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2523,West Bengal,5587.0,558700,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2527,Mizoram,93.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2528,Goa,343.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2530,Odisha,3576.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2535,Andhra Pradesh,8424.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2538,Punjab,3628.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2540,West Bengal,6736.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2549,Puducherry,273.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2550,West Bengal,6348.0,63480,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2560,Delhi,3174.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2560,Meghalaya,221.0,331.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2562,(whole row),,,duplicate_row,exact copy of line 2561
+corrected_peak_met_MW_synthetic.csv,2568,Maharashtra,19553.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2570,Puducherry,354.0,708,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2572,Damodar Valley Corporation,2167.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2579,Jammu and Kashmir,2189.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2581,AMNSIL,721.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2581,Madhya Pradesh,9317.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2586,Chhattisgarh,3670.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2587,Goa,492.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2593,Mizoram,97.0,291,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2596,Daman and Diu,228.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2597,Assam,1492.0,4476,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2601,Madhya Pradesh,8291.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2602,Jammu and Kashmir,2162.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2602,Uttar Pradesh,21070.0,105350,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2605,Tripura,257.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2611,Goa,521.0,52100,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2613,Bihar,5115.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2617,Chhattisgarh,3612.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2618,Kerala,3134.0,313400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2620,Meghalaya,296.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2627,Damodar Valley Corporation,2811.0,8433,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2629,Goa,415.0,4150,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2632,West Bengal,6992.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2637,Total,177981.0,17798.1,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2639,Dadra and Nagar Haveli,600.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2641,(whole row),,,duplicate_row,exact copy of line 2640
+corrected_peak_met_MW_synthetic.csv,2646,Dadra and Nagar Haveli,630.0,6300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2646,Uttar Pradesh,21827.0,65481,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2661,Uttarakhand,1608.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2667,Chhattisgarh,3387.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2667,Dadra and Nagar Haveli,661.0,66.1,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2673,Bihar,5643.0,564300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2673,Haryana,7789.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2682,Maharashtra,17622.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2685,Telangana,7732.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2689,Jharkhand,1478.0,4434,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2693,Nagaland,135.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2694,Mizoram,97.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2695,Gujarat,17124.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2697,Meghalaya,308.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2704,Sikkim,71.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2704,West Bengal,6415.0,641500,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2709,Chhattisgarh,3415.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2714,Arunachal Pradesh,123.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2714,Himachal Pradesh,1543.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2717,Punjab,5520.0,-5520,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2720,Bihar,4380.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2727,Daman and Diu,346.0,1038,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2727,Date,2020-11-25,25/11/2020,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,2727,Total,168386.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2728,Punjab,5722.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2734,Madhya Pradesh,14386.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2737,Jharkhand,1397.0,-1397,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2741,Manipur,215.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2743,Mizoram,107.0,10.7,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2752,Andhra Pradesh,8610.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2752,Sikkim,139.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2755,Dadra and Nagar Haveli,791.0,2373,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2756,Puducherry,300.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2758,(whole row),,,duplicate_row,exact copy of line 2757
+corrected_peak_met_MW_synthetic.csv,2759,Goa,458.0,4580,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2766,Odisha,4038.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2771,Jammu and Kashmir,2713.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2774,Daman and Diu,344.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2775,Daman and Diu,310.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2775,Karnataka,10500.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2779,Nagaland,127.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2788,Puducherry,388.0,-388,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2791,Dadra and Nagar Haveli,844.0,84400,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2795,Maharashtra,23854.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2796,Sikkim,109.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2797,Haryana,6399.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2802,Daman and Diu,343.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2804,(whole row),,,duplicate_row,exact copy of line 2803
+corrected_peak_met_MW_synthetic.csv,2814,Andhra Pradesh,8779.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2820,Delhi,3257.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2822,Chhattisgarh,4606.0,-4606,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2826,Dadra and Nagar Haveli,873.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2826,Karnataka,13188.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2829,Assam,1469.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2833,Damodar Valley Corporation,3132.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2835,Jharkhand,1378.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2844,AMNSIL,803.0,80.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2847,Kerala,3707.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2848,Odisha,4491.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2849,Punjab,5653.0,-5653,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2851,Sikkim,77.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2852,Arunachal Pradesh,120.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2852,Kerala,3955.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2854,Jharkhand,1502.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2854,Mizoram,86.0,860,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2861,Uttarakhand,1740.0,-1740,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2863,Madhya Pradesh,11050.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2870,Rajasthan,10853.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2874,Rajasthan,10938.0,109380,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2877,(whole row),,,duplicate_row,exact copy of line 2876
+corrected_peak_met_MW_synthetic.csv,2878,Goa,516.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2882,Jammu and Kashmir,2463.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2885,Chandigarh,170.0,255,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2888,Delhi,3826.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2888,Odisha,4706.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2891,Tripura,221.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2893,Assam,1348.0,"1,348.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2894,Mizoram,94.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2898,Total,155761.0,171857.100968,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,2899,Andhra Pradesh,8637.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2907,Date,2021-06-06,2021-06-06,missing_rows,4 day(s) removed just above this row
+corrected_peak_met_MW_synthetic.csv,2907,West Bengal,8015.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2917,Goa,469.0,-469,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,2917,Haryana,8566.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2932,Bihar,5946.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2944,Kerala,2897.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2947,Dadra and Nagar Haveli,835.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,2953,Uttarakhand,1993.0,9965,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2956,Assam,2001.0,4002,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,2957,Uttarakhand,1551.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2968,Jammu and Kashmir,2302.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2976,Mizoram,92.0,920,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2980,Manipur,191.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2981,Andhra Pradesh,9632.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,2992,Chandigarh,303.0,30300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,2992,Tamil Nadu,14687.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3000,Mizoram,101.0,151.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3007,AMNSIL,810.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3010,Andhra Pradesh,10338.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3013,Tripura,293.0,29300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3015,Mizoram,95.0,950,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3022,Dadra and Nagar Haveli,796.0,-796,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3028,Uttar Pradesh,16557.0,1655700,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3042,Puducherry,397.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3048,Uttar Pradesh,15106.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3059,Kerala,3523.0,7046,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3061,Karnataka,9356.0,-9356,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3074,Jharkhand,1472.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3077,Daman and Diu,347.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3079,Meghalaya,376.0,1128,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3085,Daman and Diu,301.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3086,Sikkim,100.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3092,Date,2021-12-12,12/12/2021,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,3094,Meghalaya,373.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3097,Chhattisgarh,3756.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3100,Meghalaya,383.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3101,Chandigarh,250.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3104,Dadra and Nagar Haveli,838.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3106,Maharashtra,23703.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3108,Jharkhand,1593.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3115,Assam,1456.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3116,Uttarakhand,2298.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3122,Uttarakhand,2248.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3123,Uttarakhand,2160.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3124,Sikkim,116.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3125,Nagaland,141.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3129,West Bengal,6360.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3133,Telangana,11308.0,1130.8,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3136,Puducherry,370.0,1850,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3144,Andhra Pradesh,10335.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3147,Himachal Pradesh,1895.0,189500,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3166,Damodar Valley Corporation,3240.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3168,Goa,598.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3168,Uttar Pradesh,16772.0,1677200,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3169,Odisha,5380.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3184,Jharkhand,1551.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3188,Damodar Valley Corporation,3260.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3190,AMNSIL,767.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3190,Rajasthan,13072.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3199,(whole row),,,duplicate_row,exact copy of line 3198
+corrected_peak_met_MW_synthetic.csv,3202,Delhi,4588.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3203,Madhya Pradesh,12451.0,-12451,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3203,Tripura,271.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3211,Damodar Valley Corporation,3469.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3215,Karnataka,14219.0,-14219,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3219,Daman and Diu,325.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3223,Arunachal Pradesh,137.0,13.7,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3242,Arunachal Pradesh,132.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3244,Meghalaya,313.0,3130,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3247,Madhya Pradesh,11899.0,1189.9,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3248,Gujarat,20117.0,-20117,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3249,Bihar,6057.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3252,(whole row),,,duplicate_row,exact copy of line 3251
+corrected_peak_met_MW_synthetic.csv,3256,Goa,669.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3261,Madhya Pradesh,11069.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3263,Gujarat,20062.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3264,Odisha,5765.0,57650,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3264,Total,213570.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3264,Tripura,279.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3266,Date,2022-06-03,03/06/2022,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,3270,Uttar Pradesh,25755.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3271,Gujarat,20951.0,31426.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3271,Tamil Nadu,15969.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3293,Puducherry,441.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3295,Tripura,294.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3299,Mizoram,100.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3304,Arunachal Pradesh,143.0,715,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3310,Odisha,5768.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3311,Meghalaya,326.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3311,Puducherry,441.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3314,Bihar,6195.0,-6195,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3315,Telangana,8245.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3321,Maharashtra,20873.0,"20,873.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3323,Sikkim,67.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3336,Andhra Pradesh,9165.0,27495,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3337,Kerala,3267.0,-3267,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3341,Rajasthan,9535.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3343,Himachal Pradesh,1543.0,15430,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3345,Uttarakhand,2306.0,230600,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3347,Chhattisgarh,4626.0,6939,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3355,Mizoram,112.0,224,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3361,Chhattisgarh,4753.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3368,Madhya Pradesh,9216.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3372,Andhra Pradesh,10391.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3376,Assam,2201.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3393,Arunachal Pradesh,118.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3394,Maharashtra,21557.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3396,AMNSIL,631.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3401,Tamil Nadu,14558.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3409,Punjab,4748.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3410,Manipur,192.0,19200,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3412,Date,2022-10-28,28/10/2022,date_format,day-first date or two-digit year
+corrected_peak_met_MW_synthetic.csv,3414,Maharashtra,20173.0,2017300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3419,Chandigarh,191.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3435,Uttar Pradesh,15769.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3447,Meghalaya,341.0,682,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3448,Odisha,5335.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3450,Total,201658.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3455,Gujarat,19094.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3456,Uttar Pradesh,16897.0,"16,897.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3467,Assam,1509.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3469,Andhra Pradesh,9082.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3469,Tamil Nadu,13876.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3470,Himachal Pradesh,1988.0,3976,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3475,Odisha,4753.0,475.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3477,Karnataka,12943.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3477,Telangana,13779.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3478,Uttar Pradesh,19556.0,97780,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3479,Total,216357.0,238158.100135,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,3484,Bihar,5088.0,15264,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3495,Puducherry,386.0,1158,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3498,Telangana,13657.0,20485.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3499,Date,2023-01-25,2023-01-25,missing_rows,1 day(s) removed just above this row
+corrected_peak_met_MW_synthetic.csv,3505,Kerala,3993.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3513,Meghalaya,394.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3515,Total,216720.0,2167200,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3522,Madhya Pradesh,15499.0,30998,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3523,West Bengal,6921.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3527,Chandigarh,210.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3527,Total,215230.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3531,Arunachal Pradesh,151.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3531,Damodar Valley Corporation,3541.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3531,Maharashtra,26825.0,268250,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3534,Meghalaya,372.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3534,Sikkim,113.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3543,Jammu and Kashmir,2688.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3552,Mizoram,109.0,163.5,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3557,Telangana,14165.0,1416.5,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3563,Jammu and Kashmir,2859.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3573,Sikkim,91.0,182,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3576,Manipur,196.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3576,Nagaland,134.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3576,Punjab,7020.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3579,AMNSIL,871.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3579,Meghalaya,284.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3583,Andhra Pradesh,12318.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3586,Jammu and Kashmir,2629.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3589,Jharkhand,1668.0,-1668,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3597,Arunachal Pradesh,149.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3597,Nagaland,139.0,-139,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3598,Total,194937.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3600,Arunachal Pradesh,155.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3600,Bihar,6088.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3602,Chandigarh,225.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3604,Andhra Pradesh,10496.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3604,Sikkim,95.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3606,Puducherry,472.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3612,Uttar Pradesh,24302.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3615,Andhra Pradesh,11591.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3617,Damodar Valley Corporation,3621.0,362100,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3627,Kerala,4536.0,453600,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3631,Uttarakhand,2216.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3651,Uttarakhand,2116.0,-2116,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3654,Total,208295.0,238925.152877,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,3657,Tamil Nadu,16258.0,"16,258.0",text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3658,Assam,2110.0,-2110,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3663,Jammu and Kashmir,2120.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3666,Puducherry,463.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3671,Odisha,6272.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3674,Sikkim,89.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3675,Puducherry,452.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3682,Rajasthan,11235.0,-11235,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3682,Total,209632.0,-209632,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3683,Karnataka,9568.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3684,Jharkhand,1634.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3688,Sikkim,81.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3690,Andhra Pradesh,11625.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3690,Chandigarh,345.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3691,West Bengal,9323.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3692,Odisha,6778.0,67780,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3693,Jammu and Kashmir,2483.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3698,Karnataka,13600.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3702,Telangana,13262.0,-13262,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3704,Haryana,11824.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3708,Total,233386.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3708,Uttarakhand,1987.0,19870,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3712,Goa,588.0,5880,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3716,Kerala,4006.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3719,Delhi,6533.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3725,Chhattisgarh,4883.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3727,Uttar Pradesh,21274.0,2127.4,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3730,Haryana,12257.0,24514,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3731,Chandigarh,299.0,29.9,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3736,Tripura,270.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3740,Sikkim,65.0,325,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3743,Puducherry,441.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3749,Mizoram,121.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3750,Himachal Pradesh,1671.0,167.1,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3750,Meghalaya,328.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3757,Haryana,9155.0,45775,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3760,Goa,731.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3768,Goa,662.0,993,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3769,Manipur,190.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3777,Jharkhand,1584.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3779,Jammu and Kashmir,2433.0,4866,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3780,Tamil Nadu,15615.0,46845,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3782,Jharkhand,1501.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3786,Karnataka,10321.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3795,Odisha,4978.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3796,Puducherry,359.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3799,Punjab,7193.0,719300,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3800,Himachal Pradesh,1963.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3800,West Bengal,6983.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3808,Himachal Pradesh,1928.0,n.a.,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3808,Uttar Pradesh,16019.0,-16019,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3810,Andhra Pradesh,8804.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3814,Damodar Valley Corporation,3069.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3817,Bihar,4191.0,8382,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3819,Total,202856.0,238898.1681,total_not_sum,Total no longer equals the sum of the states
+corrected_peak_met_MW_synthetic.csv,3823,Chandigarh,225.0,149.0,swapped_value,holds the value of Mizoram
+corrected_peak_met_MW_synthetic.csv,3823,Mizoram,149.0,225.0,swapped_value,holds the value of Chandigarh
+corrected_peak_met_MW_synthetic.csv,3826,Uttarakhand,2417.0,-2417,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3829,Gujarat,21382.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3835,Uttarakhand,2252.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3836,Arunachal Pradesh,165.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3844,Nagaland,155.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3848,Damodar Valley Corporation,3258.0,16290,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3848,Haryana,9315.0,18630,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3850,Uttar Pradesh,21511.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3868,Manipur,217.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3871,Rajasthan,17321.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3872,Uttar Pradesh,18952.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3878,Odisha,4586.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3882,Total,227495.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3890,Karnataka,16345.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3892,Tamil Nadu,18299.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3898,Chhattisgarh,5732.0,28660,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3905,Bihar,4681.0,N/A,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3912,Goa,718.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3914,Andhra Pradesh,12762.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3916,Madhya Pradesh,13142.0,-,text_in_number,text written into a number cell
+corrected_peak_met_MW_synthetic.csv,3919,Andhra Pradesh,11984.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3920,Andhra Pradesh,12350.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3921,Andhra Pradesh,12515.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3922,Andhra Pradesh,12124.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3923,Andhra Pradesh,12274.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3924,Andhra Pradesh,12588.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3925,Andhra Pradesh,12476.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3926,Andhra Pradesh,12597.0,12443.0,stuck_sensor,value repeats an earlier day
+corrected_peak_met_MW_synthetic.csv,3928,Uttar Pradesh,20763.0,2076.3,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3929,AMNSIL,885.0,-885,negative_value,negative where it is impossible
+corrected_peak_met_MW_synthetic.csv,3934,Maharashtra,27844.0,278440,decimal_slip,decimal point in the wrong place
+corrected_peak_met_MW_synthetic.csv,3936,Tamil Nadu,18112.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3940,Assam,1831.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3954,Delhi,5074.0,10148,spike,value multiplied (spike)
+corrected_peak_met_MW_synthetic.csv,3956,AMNSIL,879.0,,missing_value,value left blank
+corrected_peak_met_MW_synthetic.csv,3956,Chhattisgarh,6062.0,60620,decimal_slip,decimal point in the wrong place

@@ -1,0 +1,1047 @@
+date,entity,src_row,value,kept,metric
+2013-06-26,Rajasthan,91,201.8,False,energy_met_mu
+2013-06-26,Rajasthan,92,158.6,True,energy_met_mu
+2013-06-26,Total,91,2733.2000000000003,False,energy_met_mu
+2013-06-26,Total,92,2689.9999999999995,True,energy_met_mu
+2013-07-04,Andhra Pradesh,99,223.9,False,energy_met_mu
+2013-07-04,Andhra Pradesh,100,226.9,True,energy_met_mu
+2013-07-04,Tamil Nadu,99,259.8,False,energy_met_mu
+2013-07-04,Tamil Nadu,100,262.0,True,energy_met_mu
+2013-07-04,Total,99,2697.9,False,energy_met_mu
+2013-07-04,Total,100,2703.0999999999995,True,energy_met_mu
+2014-04-21,Goa,380,9.066666666666666,False,energy_met_mu
+2014-04-21,Goa,381,9.2,True,energy_met_mu
+2014-04-28,Andhra Pradesh,388,255.7,False,energy_met_mu
+2014-04-28,Andhra Pradesh,389,260.6,True,energy_met_mu
+2014-04-28,Assam,388,18.9,False,energy_met_mu
+2014-04-28,Assam,389,20.5,True,energy_met_mu
+2014-04-28,Bihar,388,46.6,False,energy_met_mu
+2014-04-28,Bihar,389,48.4,True,energy_met_mu
+2014-04-28,Chandigarh,388,4.0,False,energy_met_mu
+2014-04-28,Chandigarh,389,4.7,True,energy_met_mu
+2014-04-28,Chhattisgarh,388,78.6,False,energy_met_mu
+2014-04-28,Chhattisgarh,389,78.0,True,energy_met_mu
+2014-04-28,Dadra and Nagar Haveli,388,15.7,False,energy_met_mu
+2014-04-28,Dadra and Nagar Haveli,389,15.6,True,energy_met_mu
+2014-04-28,Daman and Diu,388,6.5,False,energy_met_mu
+2014-04-28,Daman and Diu,389,6.3,True,energy_met_mu
+2014-04-28,Delhi,388,84.4,False,energy_met_mu
+2014-04-28,Delhi,389,87.3,True,energy_met_mu
+2014-04-28,Goa,388,8.6,False,energy_met_mu
+2014-04-28,Goa,389,9.4,True,energy_met_mu
+2014-04-28,Gujarat,388,297.0,False,energy_met_mu
+2014-04-28,Gujarat,389,305.0,True,energy_met_mu
+2014-04-28,Haryana,388,110.7,False,energy_met_mu
+2014-04-28,Haryana,389,114.5,True,energy_met_mu
+2014-04-28,Himachal Pradesh,388,23.7,False,energy_met_mu
+2014-04-28,Himachal Pradesh,389,24.3,True,energy_met_mu
+2014-04-28,Jammu and Kashmir,388,25.8,False,energy_met_mu
+2014-04-28,Jammu and Kashmir,389,27.9,True,energy_met_mu
+2014-04-28,Jharkhand,388,19.4,False,energy_met_mu
+2014-04-28,Jharkhand,389,20.7,True,energy_met_mu
+2014-04-28,Karnataka,388,181.8,False,energy_met_mu
+2014-04-28,Karnataka,389,179.9,True,energy_met_mu
+2014-04-28,Kerala,388,63.7,False,energy_met_mu
+2014-04-28,Kerala,389,66.2,True,energy_met_mu
+2014-04-28,Madhya Pradesh,388,155.6,False,energy_met_mu
+2014-04-28,Madhya Pradesh,389,154.0,True,energy_met_mu
+2014-04-28,Maharashtra,388,423.3,False,energy_met_mu
+2014-04-28,Maharashtra,389,424.0,True,energy_met_mu
+2014-04-28,Meghalaya,388,2.8,False,energy_met_mu
+2014-04-28,Meghalaya,389,2.9,True,energy_met_mu
+2014-04-28,Nagaland,388,1.5,False,energy_met_mu
+2014-04-28,Nagaland,389,1.4,True,energy_met_mu
+2014-04-28,Odisha,388,74.6,False,energy_met_mu
+2014-04-28,Odisha,389,74.8,True,energy_met_mu
+2014-04-28,Puducherry,388,7.2,False,energy_met_mu
+2014-04-28,Puducherry,389,7.3,True,energy_met_mu
+2014-04-28,Punjab,388,115.9,False,energy_met_mu
+2014-04-28,Punjab,389,119.2,True,energy_met_mu
+2014-04-28,Rajasthan,388,166.8,False,energy_met_mu
+2014-04-28,Rajasthan,389,167.7,True,energy_met_mu
+2014-04-28,Tamil Nadu,388,279.1,False,energy_met_mu
+2014-04-28,Tamil Nadu,389,279.5,True,energy_met_mu
+2014-04-28,Tripura,388,2.0,False,energy_met_mu
+2014-04-28,Tripura,389,2.2,True,energy_met_mu
+2014-04-28,Uttar Pradesh,388,261.3,False,energy_met_mu
+2014-04-28,Uttar Pradesh,389,268.0,True,energy_met_mu
+2014-04-28,Uttarakhand,388,34.0,False,energy_met_mu
+2014-04-28,Uttarakhand,389,34.1,True,energy_met_mu
+2014-04-28,West Bengal,388,145.9,False,energy_met_mu
+2014-04-28,West Bengal,389,147.9,True,energy_met_mu
+2014-04-28,AMNSIL,388,8.5,False,energy_met_mu
+2014-04-28,AMNSIL,389,9.0,True,energy_met_mu
+2014-04-28,Damodar Valley Corporation,388,60.2,False,energy_met_mu
+2014-04-28,Damodar Valley Corporation,389,57.7,True,energy_met_mu
+2014-04-28,Total,388,2984.6,False,energy_met_mu
+2014-04-28,Total,389,3023.8,True,energy_met_mu
+2014-12-10,Chandigarh,615,3.5,False,energy_met_mu
+2014-12-10,Chandigarh,616,3.4,True,energy_met_mu
+2014-12-10,Delhi,615,59.0,False,energy_met_mu
+2014-12-10,Delhi,616,59.3,True,energy_met_mu
+2014-12-10,Haryana,615,115.4,False,energy_met_mu
+2014-12-10,Haryana,616,116.5,True,energy_met_mu
+2014-12-10,Himachal Pradesh,615,25.7,False,energy_met_mu
+2014-12-10,Himachal Pradesh,616,24.7,True,energy_met_mu
+2014-12-10,Jammu and Kashmir,615,42.2,False,energy_met_mu
+2014-12-10,Jammu and Kashmir,616,42.0,True,energy_met_mu
+2014-12-10,Punjab,615,104.8,False,energy_met_mu
+2014-12-10,Punjab,616,110.5,True,energy_met_mu
+2014-12-10,Rajasthan,615,207.4,False,energy_met_mu
+2014-12-10,Rajasthan,616,206.2,True,energy_met_mu
+2014-12-10,Uttar Pradesh,615,223.7,False,energy_met_mu
+2014-12-10,Uttar Pradesh,616,225.4,True,energy_met_mu
+2014-12-10,Uttarakhand,615,33.2,False,energy_met_mu
+2014-12-10,Uttarakhand,616,31.4,True,energy_met_mu
+2014-12-10,Total,615,2867.8,False,energy_met_mu
+2014-12-10,Total,616,2872.3,True,energy_met_mu
+2014-12-27,Uttar Pradesh,633,252.4,False,energy_met_mu
+2014-12-27,Uttar Pradesh,634,274.4,True,energy_met_mu
+2014-12-27,Total,633,2835.6000000000004,False,energy_met_mu
+2014-12-27,Total,634,2857.6000000000004,True,energy_met_mu
+2015-01-27,Dadra and Nagar Haveli,666,14.466666666666669,False,energy_met_mu
+2015-01-27,Dadra and Nagar Haveli,667,14.1,True,energy_met_mu
+2015-04-05,Arunachal Pradesh,736,1.2,False,energy_met_mu
+2015-04-05,Arunachal Pradesh,737,1.0,True,energy_met_mu
+2015-04-05,Assam,736,17.5,False,energy_met_mu
+2015-04-05,Assam,737,13.0,True,energy_met_mu
+2015-04-05,Bihar,736,46.0,False,energy_met_mu
+2015-04-05,Bihar,737,48.1,True,energy_met_mu
+2015-04-05,Chandigarh,736,3.5,False,energy_met_mu
+2015-04-05,Chandigarh,737,3.1,True,energy_met_mu
+2015-04-05,Delhi,736,69.2,False,energy_met_mu
+2015-04-05,Delhi,737,57.8,True,energy_met_mu
+2015-04-05,Haryana,736,91.1,False,energy_met_mu
+2015-04-05,Haryana,737,83.1,True,energy_met_mu
+2015-04-05,Himachal Pradesh,736,24.0,False,energy_met_mu
+2015-04-05,Himachal Pradesh,737,22.1,True,energy_met_mu
+2015-04-05,Jammu and Kashmir,736,37.0,False,energy_met_mu
+2015-04-05,Jammu and Kashmir,737,37.4,True,energy_met_mu
+2015-04-05,Jharkhand,736,21.4,False,energy_met_mu
+2015-04-05,Jharkhand,737,21.1,True,energy_met_mu
+2015-04-05,Karnataka,736,201.5,False,energy_met_mu
+2015-04-05,Karnataka,737,190.4,True,energy_met_mu
+2015-04-05,Kerala,736,68.7,False,energy_met_mu
+2015-04-05,Kerala,737,65.0,True,energy_met_mu
+2015-04-05,Meghalaya,736,4.2,False,energy_met_mu
+2015-04-05,Meghalaya,737,3.3,True,energy_met_mu
+2015-04-05,Mizoram,736,1.0,False,energy_met_mu
+2015-04-05,Mizoram,737,0.7,True,energy_met_mu
+2015-04-05,Nagaland,736,1.4,False,energy_met_mu
+2015-04-05,Nagaland,737,1.0,True,energy_met_mu
+2015-04-05,Odisha,736,73.7,False,energy_met_mu
+2015-04-05,Odisha,737,76.0,True,energy_met_mu
+2015-04-05,Punjab,736,84.3,False,energy_met_mu
+2015-04-05,Punjab,737,80.6,True,energy_met_mu
+2015-04-05,Rajasthan,736,144.8,False,energy_met_mu
+2015-04-05,Rajasthan,737,138.5,True,energy_met_mu
+2015-04-05,Sikkim,736,1.1,False,energy_met_mu
+2015-04-05,Sikkim,737,0.7,True,energy_met_mu
+2015-04-05,Tamil Nadu,736,290.4,False,energy_met_mu
+2015-04-05,Tamil Nadu,737,280.2,True,energy_met_mu
+2015-04-05,Telangana,736,150.5,False,energy_met_mu
+2015-04-05,Telangana,737,145.6,True,energy_met_mu
+2015-04-05,Tripura,736,2.3,False,energy_met_mu
+2015-04-05,Tripura,737,1.4,True,energy_met_mu
+2015-04-05,Uttar Pradesh,736,214.4,False,energy_met_mu
+2015-04-05,Uttar Pradesh,737,209.8,True,energy_met_mu
+2015-04-05,Uttarakhand,736,28.3,False,energy_met_mu
+2015-04-05,Uttarakhand,737,29.7,True,energy_met_mu
+2015-04-05,West Bengal,736,128.3,False,energy_met_mu
+2015-04-05,West Bengal,737,121.7,True,energy_met_mu
+2015-04-05,Damodar Valley Corporation,736,55.4,False,energy_met_mu
+2015-04-05,Damodar Valley Corporation,737,54.5,True,energy_met_mu
+2015-04-05,Total,736,2862.3,False,energy_met_mu
+2015-04-05,Total,737,2786.9,True,energy_met_mu
+2016-05-26,Andhra Pradesh,1143,152.9,True,energy_met_mu
+2016-05-26,Andhra Pradesh,1144,125.2,False,energy_met_mu
+2016-05-26,Arunachal Pradesh,1143,1.8,True,energy_met_mu
+2016-05-26,Arunachal Pradesh,1144,1.9,False,energy_met_mu
+2016-05-26,Assam,1143,25.3,True,energy_met_mu
+2016-05-26,Assam,1144,28.4,False,energy_met_mu
+2016-05-26,Bihar,1143,61.5,True,energy_met_mu
+2016-05-26,Bihar,1144,66.1,False,energy_met_mu
+2016-05-26,Chandigarh,1143,5.7,True,energy_met_mu
+2016-05-26,Chandigarh,1144,5.8,False,energy_met_mu
+2016-05-26,Chhattisgarh,1143,70.8,True,energy_met_mu
+2016-05-26,Chhattisgarh,1144,73.6,False,energy_met_mu
+2016-05-26,Dadra and Nagar Haveli,1143,16.9,True,energy_met_mu
+2016-05-26,Dadra and Nagar Haveli,1144,16.8,False,energy_met_mu
+2016-05-26,Delhi,1143,107.5,True,energy_met_mu
+2016-05-26,Delhi,1144,116.0,False,energy_met_mu
+2016-05-26,Goa,1143,10.1,True,energy_met_mu
+2016-05-26,Goa,1144,7.5,False,energy_met_mu
+2016-05-26,Gujarat,1143,317.7,True,energy_met_mu
+2016-05-26,Gujarat,1144,283.9,False,energy_met_mu
+2016-05-26,Haryana,1143,129.4,True,energy_met_mu
+2016-05-26,Haryana,1144,177.8,False,energy_met_mu
+2016-05-26,Himachal Pradesh,1143,25.5,True,energy_met_mu
+2016-05-26,Himachal Pradesh,1144,26.0,False,energy_met_mu
+2016-05-26,Jammu and Kashmir,1143,38.2,True,energy_met_mu
+2016-05-26,Jammu and Kashmir,1144,32.2,False,energy_met_mu
+2016-05-26,Jharkhand,1143,21.6,True,energy_met_mu
+2016-05-26,Jharkhand,1144,21.0,False,energy_met_mu
+2016-05-26,Karnataka,1143,189.4,True,energy_met_mu
+2016-05-26,Karnataka,1144,141.4,False,energy_met_mu
+2016-05-26,Kerala,1143,69.2,True,energy_met_mu
+2016-05-26,Kerala,1144,54.2,False,energy_met_mu
+2016-05-26,Madhya Pradesh,1143,146.4,True,energy_met_mu
+2016-05-26,Madhya Pradesh,1144,141.1,False,energy_met_mu
+2016-05-26,Maharashtra,1143,434.3,True,energy_met_mu
+2016-05-26,Maharashtra,1144,350.8,False,energy_met_mu
+2016-05-26,Manipur,1143,1.8,True,energy_met_mu
+2016-05-26,Manipur,1144,1.6,False,energy_met_mu
+2016-05-26,Meghalaya,1143,4.9,True,energy_met_mu
+2016-05-26,Meghalaya,1144,4.5,False,energy_met_mu
+2016-05-26,Nagaland,1143,1.4,True,energy_met_mu
+2016-05-26,Nagaland,1144,1.7,False,energy_met_mu
+2016-05-26,Odisha,1143,72.1,True,energy_met_mu
+2016-05-26,Odisha,1144,80.8,False,energy_met_mu
+2016-05-26,Puducherry,1143,7.7,True,energy_met_mu
+2016-05-26,Puducherry,1144,6.1,False,energy_met_mu
+2016-05-26,Punjab,1143,147.5,True,energy_met_mu
+2016-05-26,Punjab,1144,148.1,False,energy_met_mu
+2016-05-26,Rajasthan,1143,196.8,True,energy_met_mu
+2016-05-26,Rajasthan,1144,191.7,False,energy_met_mu
+2016-05-26,Tamil Nadu,1143,315.1,True,energy_met_mu
+2016-05-26,Tamil Nadu,1144,261.1,False,energy_met_mu
+2016-05-26,Telangana,1143,141.8,True,energy_met_mu
+2016-05-26,Telangana,1144,111.9,False,energy_met_mu
+2016-05-26,Tripura,1143,3.4,True,energy_met_mu
+2016-05-26,Tripura,1144,4.2,False,energy_met_mu
+2016-05-26,Uttar Pradesh,1143,253.9,True,energy_met_mu
+2016-05-26,Uttar Pradesh,1144,314.7,False,energy_met_mu
+2016-05-26,Uttarakhand,1143,39.2,True,energy_met_mu
+2016-05-26,Uttarakhand,1144,39.7,False,energy_met_mu
+2016-05-26,West Bengal,1143,141.0,True,energy_met_mu
+2016-05-26,West Bengal,1144,154.7,False,energy_met_mu
+2016-05-26,AMNSIL,1143,10.6,True,energy_met_mu
+2016-05-26,AMNSIL,1144,10.2,False,energy_met_mu
+2016-05-26,Damodar Valley Corporation,1143,61.6,True,energy_met_mu
+2016-05-26,Damodar Valley Corporation,1144,61.5,False,energy_met_mu
+2016-05-26,Total,1143,3231.9,True,energy_met_mu
+2016-05-26,Total,1144,3158.9999999999995,False,energy_met_mu
+2016-10-01,Andhra Pradesh,1275,155.1,False,energy_met_mu
+2016-10-01,Andhra Pradesh,1276,135.2,True,energy_met_mu
+2016-10-01,Assam,1275,25.9,False,energy_met_mu
+2016-10-01,Assam,1276,29.1,True,energy_met_mu
+2016-10-01,Bihar,1275,66.4,False,energy_met_mu
+2016-10-01,Bihar,1276,73.2,True,energy_met_mu
+2016-10-01,Chandigarh,1275,3.1,False,energy_met_mu
+2016-10-01,Chandigarh,1276,5.3,True,energy_met_mu
+2016-10-01,Chhattisgarh,1275,66.7,False,energy_met_mu
+2016-10-01,Chhattisgarh,1276,72.1,True,energy_met_mu
+2016-10-01,Dadra and Nagar Haveli,1275,13.5,False,energy_met_mu
+2016-10-01,Dadra and Nagar Haveli,1276,17.5,True,energy_met_mu
+2016-10-01,Daman and Diu,1275,3.8,False,energy_met_mu
+2016-10-01,Daman and Diu,1276,6.7,True,energy_met_mu
+2016-10-01,Delhi,1275,106.2,False,energy_met_mu
+2016-10-01,Delhi,1276,102.7,True,energy_met_mu
+2016-10-01,Goa,1275,9.2,False,energy_met_mu
+2016-10-01,Goa,1276,8.6,True,energy_met_mu
+2016-10-01,Gujarat,1275,315.8,False,energy_met_mu
+2016-10-01,Gujarat,1276,302.2,True,energy_met_mu
+2016-10-01,Haryana,1275,99.1,False,energy_met_mu
+2016-10-01,Haryana,1276,165.5,True,energy_met_mu
+2016-10-01,Himachal Pradesh,1275,22.5,False,energy_met_mu
+2016-10-01,Himachal Pradesh,1276,25.9,True,energy_met_mu
+2016-10-01,Jammu and Kashmir,1275,35.9,False,energy_met_mu
+2016-10-01,Jammu and Kashmir,1276,34.8,True,energy_met_mu
+2016-10-01,Jharkhand,1275,22.0,False,energy_met_mu
+2016-10-01,Jharkhand,1276,23.3,True,energy_met_mu
+2016-10-01,Karnataka,1275,181.8,False,energy_met_mu
+2016-10-01,Karnataka,1276,182.2,True,energy_met_mu
+2016-10-01,Kerala,1275,64.2,False,energy_met_mu
+2016-10-01,Kerala,1276,65.0,True,energy_met_mu
+2016-10-01,Madhya Pradesh,1275,192.7,False,energy_met_mu
+2016-10-01,Madhya Pradesh,1276,151.0,True,energy_met_mu
+2016-10-01,Maharashtra,1275,380.6,False,energy_met_mu
+2016-10-01,Maharashtra,1276,349.7,True,energy_met_mu
+2016-10-01,Manipur,1275,1.9,False,energy_met_mu
+2016-10-01,Manipur,1276,2.0,True,energy_met_mu
+2016-10-01,Meghalaya,1275,4.9,False,energy_met_mu
+2016-10-01,Meghalaya,1276,4.2,True,energy_met_mu
+2016-10-01,Mizoram,1275,1.4,False,energy_met_mu
+2016-10-01,Mizoram,1276,1.2,True,energy_met_mu
+2016-10-01,Odisha,1275,78.2,False,energy_met_mu
+2016-10-01,Odisha,1276,71.5,True,energy_met_mu
+2016-10-01,Puducherry,1275,6.6,False,energy_met_mu
+2016-10-01,Puducherry,1276,6.7,True,energy_met_mu
+2016-10-01,Punjab,1275,183.23333333333332,False,energy_met_mu
+2016-10-01,Punjab,1276,177.0666666666667,True,energy_met_mu
+2016-10-01,Rajasthan,1275,187.1,False,energy_met_mu
+2016-10-01,Rajasthan,1276,207.5,True,energy_met_mu
+2016-10-01,Sikkim,1275,1.2,False,energy_met_mu
+2016-10-01,Sikkim,1276,1.1,True,energy_met_mu
+2016-10-01,Tamil Nadu,1275,265.7,False,energy_met_mu
+2016-10-01,Tamil Nadu,1276,294.7,True,energy_met_mu
+2016-10-01,Telangana,1275,150.4,False,energy_met_mu
+2016-10-01,Telangana,1276,126.6,True,energy_met_mu
+2016-10-01,Tripura,1275,3.6,False,energy_met_mu
+2016-10-01,Tripura,1276,5.2,True,energy_met_mu
+2016-10-01,Uttar Pradesh,1275,265.3,False,energy_met_mu
+2016-10-01,Uttar Pradesh,1276,289.4,True,energy_met_mu
+2016-10-01,Uttarakhand,1275,28.2,False,energy_met_mu
+2016-10-01,Uttarakhand,1276,39.1,True,energy_met_mu
+2016-10-01,West Bengal,1275,132.8,False,energy_met_mu
+2016-10-01,West Bengal,1276,156.7,True,energy_met_mu
+2016-10-01,AMNSIL,1275,6.7,False,energy_met_mu
+2016-10-01,AMNSIL,1276,9.7,True,energy_met_mu
+2016-10-01,Damodar Valley Corporation,1275,61.8,False,energy_met_mu
+2016-10-01,Damodar Valley Corporation,1276,64.1,True,energy_met_mu
+2016-10-01,Total,1275,2902.5000000000005,False,energy_met_mu
+2016-10-01,Total,1276,3235.7,True,energy_met_mu
+2017-04-14,Andhra Pradesh,1453,163.3,False,energy_met_mu
+2017-04-14,Andhra Pradesh,1454,164.9,True,energy_met_mu
+2017-04-14,Arunachal Pradesh,1453,2.1,False,energy_met_mu
+2017-04-14,Arunachal Pradesh,1454,2.0,True,energy_met_mu
+2017-04-14,Assam,1453,24.0,False,energy_met_mu
+2017-04-14,Assam,1454,21.3,True,energy_met_mu
+2017-04-14,Bihar,1453,72.0,False,energy_met_mu
+2017-04-14,Bihar,1454,60.3,True,energy_met_mu
+2017-04-14,Chandigarh,1453,4.1,False,energy_met_mu
+2017-04-14,Chandigarh,1454,4.3,True,energy_met_mu
+2017-04-14,Chhattisgarh,1453,94.6,False,energy_met_mu
+2017-04-14,Chhattisgarh,1454,94.3,True,energy_met_mu
+2017-04-14,Dadra and Nagar Haveli,1453,17.0,False,energy_met_mu
+2017-04-14,Dadra and Nagar Haveli,1454,17.3,True,energy_met_mu
+2017-04-14,Daman and Diu,1453,7.0,False,energy_met_mu
+2017-04-14,Daman and Diu,1454,5.5,True,energy_met_mu
+2017-04-14,Delhi,1453,88.0,False,energy_met_mu
+2017-04-14,Delhi,1454,89.7,True,energy_met_mu
+2017-04-14,Goa,1453,10.2,False,energy_met_mu
+2017-04-14,Goa,1454,10.7,True,energy_met_mu
+2017-04-14,Gujarat,1453,343.9,False,energy_met_mu
+2017-04-14,Gujarat,1454,348.6,True,energy_met_mu
+2017-04-14,Haryana,1453,120.2,False,energy_met_mu
+2017-04-14,Haryana,1454,121.5,True,energy_met_mu
+2017-04-14,Himachal Pradesh,1453,24.9,False,energy_met_mu
+2017-04-14,Himachal Pradesh,1454,22.8,True,energy_met_mu
+2017-04-14,Jammu and Kashmir,1453,39.2,False,energy_met_mu
+2017-04-14,Jammu and Kashmir,1454,36.5,True,energy_met_mu
+2017-04-14,Jharkhand,1453,25.4,False,energy_met_mu
+2017-04-14,Jharkhand,1454,24.6,True,energy_met_mu
+2017-04-14,Karnataka,1453,214.8,False,energy_met_mu
+2017-04-14,Karnataka,1454,215.9,True,energy_met_mu
+2017-04-14,Kerala,1453,64.7,False,energy_met_mu
+2017-04-14,Kerala,1454,72.0,True,energy_met_mu
+2017-04-14,Madhya Pradesh,1453,184.3,False,energy_met_mu
+2017-04-14,Madhya Pradesh,1454,183.6,True,energy_met_mu
+2017-04-14,Maharashtra,1453,497.4,False,energy_met_mu
+2017-04-14,Maharashtra,1454,495.4,True,energy_met_mu
+2017-04-14,Manipur,1453,3.1,False,energy_met_mu
+2017-04-14,Manipur,1454,2.5,True,energy_met_mu
+2017-04-14,Meghalaya,1453,4.3,False,energy_met_mu
+2017-04-14,Meghalaya,1454,3.8,True,energy_met_mu
+2017-04-14,Mizoram,1453,1.3,False,energy_met_mu
+2017-04-14,Mizoram,1454,1.4,True,energy_met_mu
+2017-04-14,Nagaland,1453,1.7,False,energy_met_mu
+2017-04-14,Nagaland,1454,1.9,True,energy_met_mu
+2017-04-14,Odisha,1453,83.6,False,energy_met_mu
+2017-04-14,Odisha,1454,85.7,True,energy_met_mu
+2017-04-14,Punjab,1453,120.4,False,energy_met_mu
+2017-04-14,Punjab,1454,120.5,True,energy_met_mu
+2017-04-14,Rajasthan,1453,186.9,False,energy_met_mu
+2017-04-14,Rajasthan,1454,188.1,True,energy_met_mu
+2017-04-14,Sikkim,1453,1.3,False,energy_met_mu
+2017-04-14,Sikkim,1454,1.2,True,energy_met_mu
+2017-04-14,Tamil Nadu,1453,310.5,False,energy_met_mu
+2017-04-14,Tamil Nadu,1454,313.4,True,energy_met_mu
+2017-04-14,Telangana,1453,174.2,False,energy_met_mu
+2017-04-14,Telangana,1454,171.9,True,energy_met_mu
+2017-04-14,Tripura,1453,4.4,False,energy_met_mu
+2017-04-14,Tripura,1454,3.0,True,energy_met_mu
+2017-04-14,Uttar Pradesh,1453,322.2,False,energy_met_mu
+2017-04-14,Uttar Pradesh,1454,323.3,True,energy_met_mu
+2017-04-14,Uttarakhand,1453,36.1,False,energy_met_mu
+2017-04-14,Uttarakhand,1454,36.4,True,energy_met_mu
+2017-04-14,West Bengal,1453,159.3,False,energy_met_mu
+2017-04-14,West Bengal,1454,154.3,True,energy_met_mu
+2017-04-14,AMNSIL,1453,9.2,False,energy_met_mu
+2017-04-14,AMNSIL,1454,9.9,True,energy_met_mu
+2017-04-14,Damodar Valley Corporation,1453,66.5,False,energy_met_mu
+2017-04-14,Damodar Valley Corporation,1454,64.0,True,energy_met_mu
+2017-04-14,Total,1453,3489.6000000000004,False,energy_met_mu
+2017-04-14,Total,1454,3480.000000000001,True,energy_met_mu
+2019-02-25,Andhra Pradesh,2132,190.1,False,energy_met_mu
+2019-02-25,Andhra Pradesh,2133,194.2,True,energy_met_mu
+2019-02-25,Arunachal Pradesh,2132,1.9,False,energy_met_mu
+2019-02-25,Arunachal Pradesh,2133,2.2,True,energy_met_mu
+2019-02-25,Assam,2132,23.7,False,energy_met_mu
+2019-02-25,Assam,2133,22.8,True,energy_met_mu
+2019-02-25,Bihar,2132,72.5,False,energy_met_mu
+2019-02-25,Bihar,2133,73.0,True,energy_met_mu
+2019-02-25,Chhattisgarh,2132,82.4,False,energy_met_mu
+2019-02-25,Chhattisgarh,2133,89.8,True,energy_met_mu
+2019-02-25,Dadra and Nagar Haveli,2132,18.2,False,energy_met_mu
+2019-02-25,Dadra and Nagar Haveli,2133,18.4,True,energy_met_mu
+2019-02-25,Daman and Diu,2132,6.7,False,energy_met_mu
+2019-02-25,Daman and Diu,2133,6.9,True,energy_met_mu
+2019-02-25,Delhi,2132,61.4,False,energy_met_mu
+2019-02-25,Delhi,2133,64.1,True,energy_met_mu
+2019-02-25,Gujarat,2132,326.2,False,energy_met_mu
+2019-02-25,Gujarat,2133,319.2,True,energy_met_mu
+2019-02-25,Himachal Pradesh,2132,28.6,False,energy_met_mu
+2019-02-25,Himachal Pradesh,2133,29.8,True,energy_met_mu
+2019-02-25,Jammu and Kashmir,2132,46.7,False,energy_met_mu
+2019-02-25,Jammu and Kashmir,2133,47.3,True,energy_met_mu
+2019-02-25,Jharkhand,2132,17.4,False,energy_met_mu
+2019-02-25,Jharkhand,2133,21.1,True,energy_met_mu
+2019-02-25,Karnataka,2132,235.1,False,energy_met_mu
+2019-02-25,Karnataka,2133,234.5,True,energy_met_mu
+2019-02-25,Kerala,2132,75.2,False,energy_met_mu
+2019-02-25,Kerala,2133,77.1,True,energy_met_mu
+2019-02-25,Madhya Pradesh,2132,226.5,False,energy_met_mu
+2019-02-25,Madhya Pradesh,2133,223.9,True,energy_met_mu
+2019-02-25,Maharashtra,2132,439.4,False,energy_met_mu
+2019-02-25,Maharashtra,2133,433.9,True,energy_met_mu
+2019-02-25,Manipur,2132,2.7,False,energy_met_mu
+2019-02-25,Manipur,2133,2.1,True,energy_met_mu
+2019-02-25,Meghalaya,2132,6.5,False,energy_met_mu
+2019-02-25,Meghalaya,2133,6.6,True,energy_met_mu
+2019-02-25,Mizoram,2132,1.9,False,energy_met_mu
+2019-02-25,Mizoram,2133,1.7,True,energy_met_mu
+2019-02-25,Odisha,2132,76.4,False,energy_met_mu
+2019-02-25,Odisha,2133,75.0,True,energy_met_mu
+2019-02-25,Puducherry,2132,7.6,False,energy_met_mu
+2019-02-25,Puducherry,2133,7.7,True,energy_met_mu
+2019-02-25,Punjab,2132,101.8,False,energy_met_mu
+2019-02-25,Punjab,2133,100.3,True,energy_met_mu
+2019-02-25,Rajasthan,2132,232.4,False,energy_met_mu
+2019-02-25,Rajasthan,2133,228.8,True,energy_met_mu
+2019-02-25,Sikkim,2132,1.2,False,energy_met_mu
+2019-02-25,Sikkim,2133,1.3,True,energy_met_mu
+2019-02-25,Tamil Nadu,2132,318.5,False,energy_met_mu
+2019-02-25,Tamil Nadu,2133,327.6,True,energy_met_mu
+2019-02-25,Telangana,2132,217.3,False,energy_met_mu
+2019-02-25,Telangana,2133,218.5,True,energy_met_mu
+2019-02-25,Tripura,2132,3.7,False,energy_met_mu
+2019-02-25,Tripura,2133,2.9,True,energy_met_mu
+2019-02-25,Uttar Pradesh,2132,261.4,False,energy_met_mu
+2019-02-25,Uttar Pradesh,2133,259.6,True,energy_met_mu
+2019-02-25,Uttarakhand,2132,35.9,False,energy_met_mu
+2019-02-25,Uttarakhand,2133,36.2,True,energy_met_mu
+2019-02-25,West Bengal,2132,111.8,False,energy_met_mu
+2019-02-25,West Bengal,2133,112.5,True,energy_met_mu
+2019-02-25,AMNSIL,2132,13.9,False,energy_met_mu
+2019-02-25,AMNSIL,2133,14.3,True,energy_met_mu
+2019-02-25,Total,2132,3440.0,False,energy_met_mu
+2019-02-25,Total,2133,3448.3,True,energy_met_mu
+2013-07-04,Tamil Nadu,99,11624.0,False,peak_met_mw
+2013-07-04,Tamil Nadu,100,11660.0,True,peak_met_mw
+2013-07-04,Total,99,125080.0,False,peak_met_mw
+2013-07-04,Total,100,125116.0,True,peak_met_mw
+2014-04-08,Madhya Pradesh,365,6992.333333333333,False,peak_met_mw
+2014-04-08,Madhya Pradesh,366,6948.0,True,peak_met_mw
+2014-04-28,Andhra Pradesh,388,10957.0,False,peak_met_mw
+2014-04-28,Andhra Pradesh,389,11176.0,True,peak_met_mw
+2014-04-28,Assam,388,1090.0,False,peak_met_mw
+2014-04-28,Assam,389,1001.0,True,peak_met_mw
+2014-04-28,Bihar,388,2499.0,False,peak_met_mw
+2014-04-28,Bihar,389,2391.0,True,peak_met_mw
+2014-04-28,Chandigarh,388,205.0,False,peak_met_mw
+2014-04-28,Chandigarh,389,243.0,True,peak_met_mw
+2014-04-28,Chhattisgarh,388,3368.0,False,peak_met_mw
+2014-04-28,Chhattisgarh,389,3335.0,True,peak_met_mw
+2014-04-28,Dadra and Nagar Haveli,388,684.0,False,peak_met_mw
+2014-04-28,Dadra and Nagar Haveli,389,682.0,True,peak_met_mw
+2014-04-28,Daman and Diu,388,290.0,False,peak_met_mw
+2014-04-28,Daman and Diu,389,289.0,True,peak_met_mw
+2014-04-28,Delhi,388,4037.0,False,peak_met_mw
+2014-04-28,Delhi,389,4115.0,True,peak_met_mw
+2014-04-28,Goa,388,426.0,False,peak_met_mw
+2014-04-28,Goa,389,425.0,True,peak_met_mw
+2014-04-28,Gujarat,388,13413.0,False,peak_met_mw
+2014-04-28,Gujarat,389,13740.0,True,peak_met_mw
+2014-04-28,Haryana,388,5883.0,False,peak_met_mw
+2014-04-28,Haryana,389,6034.0,True,peak_met_mw
+2014-04-28,Himachal Pradesh,388,1180.0,False,peak_met_mw
+2014-04-28,Himachal Pradesh,389,1204.0,True,peak_met_mw
+2014-04-28,Jammu and Kashmir,388,1411.0,False,peak_met_mw
+2014-04-28,Jammu and Kashmir,389,1462.0,True,peak_met_mw
+2014-04-28,Jharkhand,388,993.0,False,peak_met_mw
+2014-04-28,Jharkhand,389,953.0,True,peak_met_mw
+2014-04-28,Karnataka,388,8418.0,False,peak_met_mw
+2014-04-28,Karnataka,389,8307.0,True,peak_met_mw
+2014-04-28,Kerala,388,3319.0,False,peak_met_mw
+2014-04-28,Kerala,389,3279.0,True,peak_met_mw
+2014-04-28,Madhya Pradesh,388,7102.0,False,peak_met_mw
+2014-04-28,Madhya Pradesh,389,6979.0,True,peak_met_mw
+2014-04-28,Maharashtra,388,19370.0,False,peak_met_mw
+2014-04-28,Maharashtra,389,19222.0,True,peak_met_mw
+2014-04-28,Manipur,388,83.0,False,peak_met_mw
+2014-04-28,Manipur,389,81.0,True,peak_met_mw
+2014-04-28,Meghalaya,388,225.0,False,peak_met_mw
+2014-04-28,Meghalaya,389,210.0,True,peak_met_mw
+2014-04-28,Nagaland,388,92.0,False,peak_met_mw
+2014-04-28,Nagaland,389,90.0,True,peak_met_mw
+2014-04-28,Odisha,388,3503.0,False,peak_met_mw
+2014-04-28,Odisha,389,3767.0,True,peak_met_mw
+2014-04-28,Puducherry,388,336.0,False,peak_met_mw
+2014-04-28,Puducherry,389,348.0,True,peak_met_mw
+2014-04-28,Punjab,388,5589.0,False,peak_met_mw
+2014-04-28,Punjab,389,6002.0,True,peak_met_mw
+2014-04-28,Rajasthan,388,7492.0,False,peak_met_mw
+2014-04-28,Rajasthan,389,7729.0,True,peak_met_mw
+2014-04-28,Sikkim,388,88.0,False,peak_met_mw
+2014-04-28,Sikkim,389,80.0,True,peak_met_mw
+2014-04-28,Tamil Nadu,388,12398.0,False,peak_met_mw
+2014-04-28,Tamil Nadu,389,12237.0,True,peak_met_mw
+2014-04-28,Tripura,388,210.0,False,peak_met_mw
+2014-04-28,Tripura,389,190.0,True,peak_met_mw
+2014-04-28,Uttar Pradesh,388,11533.0,False,peak_met_mw
+2014-04-28,Uttar Pradesh,389,11764.0,True,peak_met_mw
+2014-04-28,Uttarakhand,388,1618.0,False,peak_met_mw
+2014-04-28,Uttarakhand,389,1617.0,True,peak_met_mw
+2014-04-28,West Bengal,388,7116.0,False,peak_met_mw
+2014-04-28,West Bengal,389,7269.0,True,peak_met_mw
+2014-04-28,AMNSIL,388,402.0,False,peak_met_mw
+2014-04-28,AMNSIL,389,445.0,True,peak_met_mw
+2014-04-28,Damodar Valley Corporation,388,2626.0,False,peak_met_mw
+2014-04-28,Damodar Valley Corporation,389,2460.0,True,peak_met_mw
+2014-04-28,Total,388,138124.0,False,peak_met_mw
+2014-04-28,Total,389,139294.0,True,peak_met_mw
+2014-12-10,Uttar Pradesh,615,13404.5,False,peak_met_mw
+2014-12-10,Uttar Pradesh,616,16313.0,True,peak_met_mw
+2014-12-12,Chandigarh,618,201.0,False,peak_met_mw
+2014-12-12,Chandigarh,619,188.0,True,peak_met_mw
+2014-12-12,Delhi,618,3161.0,False,peak_met_mw
+2014-12-12,Delhi,619,3074.0,True,peak_met_mw
+2014-12-12,Haryana,618,6200.0,False,peak_met_mw
+2014-12-12,Haryana,619,5785.0,True,peak_met_mw
+2014-12-12,Himachal Pradesh,618,1359.0,False,peak_met_mw
+2014-12-12,Himachal Pradesh,619,1346.0,True,peak_met_mw
+2014-12-12,Jammu and Kashmir,618,1959.0,False,peak_met_mw
+2014-12-12,Jammu and Kashmir,619,2046.0,True,peak_met_mw
+2014-12-12,Punjab,618,5645.0,False,peak_met_mw
+2014-12-12,Punjab,619,5434.0,True,peak_met_mw
+2014-12-12,Rajasthan,618,9951.0,False,peak_met_mw
+2014-12-12,Rajasthan,619,9536.0,True,peak_met_mw
+2014-12-12,Uttar Pradesh,618,10196.0,False,peak_met_mw
+2014-12-12,Uttar Pradesh,619,10496.0,True,peak_met_mw
+2014-12-12,Uttarakhand,618,1707.0,False,peak_met_mw
+2014-12-12,Uttarakhand,619,1735.0,True,peak_met_mw
+2014-12-12,Total,618,138607.0,False,peak_met_mw
+2014-12-12,Total,619,137868.0,True,peak_met_mw
+2014-12-27,Uttar Pradesh,633,10986.0,False,peak_met_mw
+2014-12-27,Uttar Pradesh,634,12562.0,True,peak_met_mw
+2014-12-27,Total,633,137758.0,False,peak_met_mw
+2014-12-27,Total,634,139334.0,True,peak_met_mw
+2015-03-22,Puducherry,721,327.6666666666667,False,peak_met_mw
+2015-03-22,Puducherry,722,346.3333333333333,True,peak_met_mw
+2015-03-22,Total,721,132411.0,False,peak_met_mw
+2015-03-22,Total,722,132720.0,True,peak_met_mw
+2015-04-05,Andhra Pradesh,736,6552.0,False,peak_met_mw
+2015-04-05,Andhra Pradesh,737,6555.0,True,peak_met_mw
+2015-04-05,Arunachal Pradesh,736,108.0,False,peak_met_mw
+2015-04-05,Arunachal Pradesh,737,106.0,True,peak_met_mw
+2015-04-05,Assam,736,1137.0,False,peak_met_mw
+2015-04-05,Assam,737,877.0,True,peak_met_mw
+2015-04-05,Bihar,736,2606.0,False,peak_met_mw
+2015-04-05,Bihar,737,2534.0,True,peak_met_mw
+2015-04-05,Chandigarh,736,183.0,False,peak_met_mw
+2015-04-05,Chandigarh,737,163.0,True,peak_met_mw
+2015-04-05,Delhi,736,3270.0,False,peak_met_mw
+2015-04-05,Delhi,737,2917.0,True,peak_met_mw
+2015-04-05,Haryana,736,5338.0,False,peak_met_mw
+2015-04-05,Haryana,737,4885.0,True,peak_met_mw
+2015-04-05,Himachal Pradesh,736,1252.0,False,peak_met_mw
+2015-04-05,Himachal Pradesh,737,1141.0,True,peak_met_mw
+2015-04-05,Jammu and Kashmir,736,1771.0,False,peak_met_mw
+2015-04-05,Jammu and Kashmir,737,1773.0,True,peak_met_mw
+2015-04-05,Jharkhand,736,858.0,False,peak_met_mw
+2015-04-05,Jharkhand,737,1007.0,True,peak_met_mw
+2015-04-05,Karnataka,736,9119.0,False,peak_met_mw
+2015-04-05,Karnataka,737,8481.0,True,peak_met_mw
+2015-04-05,Kerala,736,3517.0,False,peak_met_mw
+2015-04-05,Kerala,737,3287.0,True,peak_met_mw
+2015-04-05,Manipur,736,60.0,False,peak_met_mw
+2015-04-05,Manipur,737,62.0,True,peak_met_mw
+2015-04-05,Meghalaya,736,302.0,False,peak_met_mw
+2015-04-05,Meghalaya,737,243.0,True,peak_met_mw
+2015-04-05,Mizoram,736,71.0,False,peak_met_mw
+2015-04-05,Mizoram,737,55.0,True,peak_met_mw
+2015-04-05,Nagaland,736,94.0,False,peak_met_mw
+2015-04-05,Nagaland,737,85.0,True,peak_met_mw
+2015-04-05,Odisha,736,3859.0,False,peak_met_mw
+2015-04-05,Odisha,737,3518.0,True,peak_met_mw
+2015-04-05,Puducherry,736,309.0,False,peak_met_mw
+2015-04-05,Puducherry,737,301.0,True,peak_met_mw
+2015-04-05,Punjab,736,4269.0,False,peak_met_mw
+2015-04-05,Punjab,737,4028.0,True,peak_met_mw
+2015-04-05,Rajasthan,736,6767.0,False,peak_met_mw
+2015-04-05,Rajasthan,737,6679.0,True,peak_met_mw
+2015-04-05,Sikkim,736,79.0,False,peak_met_mw
+2015-04-05,Sikkim,737,57.0,True,peak_met_mw
+2015-04-05,Tamil Nadu,736,12727.0,False,peak_met_mw
+2015-04-05,Tamil Nadu,737,12065.0,True,peak_met_mw
+2015-04-05,Telangana,736,6631.0,False,peak_met_mw
+2015-04-05,Telangana,737,6556.0,True,peak_met_mw
+2015-04-05,Tripura,736,192.0,False,peak_met_mw
+2015-04-05,Tripura,737,91.0,True,peak_met_mw
+2015-04-05,Uttar Pradesh,736,9710.0,False,peak_met_mw
+2015-04-05,Uttar Pradesh,737,9180.0,True,peak_met_mw
+2015-04-05,Uttarakhand,736,1392.0,False,peak_met_mw
+2015-04-05,Uttarakhand,737,1480.0,True,peak_met_mw
+2015-04-05,West Bengal,736,6721.0,False,peak_met_mw
+2015-04-05,West Bengal,737,5932.0,True,peak_met_mw
+2015-04-05,Damodar Valley Corporation,736,2343.0,False,peak_met_mw
+2015-04-05,Damodar Valley Corporation,737,2416.0,True,peak_met_mw
+2015-04-05,Total,736,132297.0,False,peak_met_mw
+2015-04-05,Total,737,127534.0,True,peak_met_mw
+2016-05-26,Andhra Pradesh,1143,7148.0,False,peak_met_mw
+2016-05-26,Andhra Pradesh,1144,5700.0,True,peak_met_mw
+2016-05-26,Arunachal Pradesh,1143,111.0,False,peak_met_mw
+2016-05-26,Arunachal Pradesh,1144,120.0,True,peak_met_mw
+2016-05-26,Assam,1143,1441.0,False,peak_met_mw
+2016-05-26,Assam,1144,1422.0,True,peak_met_mw
+2016-05-26,Bihar,1143,3189.0,False,peak_met_mw
+2016-05-26,Bihar,1144,3327.0,True,peak_met_mw
+2016-05-26,Chandigarh,1143,295.0,False,peak_met_mw
+2016-05-26,Chandigarh,1144,298.0,True,peak_met_mw
+2016-05-26,Chhattisgarh,1143,3127.0,False,peak_met_mw
+2016-05-26,Chhattisgarh,1144,3052.0,True,peak_met_mw
+2016-05-26,Dadra and Nagar Haveli,1143,745.0,False,peak_met_mw
+2016-05-26,Dadra and Nagar Haveli,1144,726.0,True,peak_met_mw
+2016-05-26,Daman and Diu,1143,291.0,False,peak_met_mw
+2016-05-26,Daman and Diu,1144,284.0,True,peak_met_mw
+2016-05-26,Delhi,1143,5330.0,False,peak_met_mw
+2016-05-26,Delhi,1144,5688.0,True,peak_met_mw
+2016-05-26,Goa,1143,451.0,False,peak_met_mw
+2016-05-26,Goa,1144,365.0,True,peak_met_mw
+2016-05-26,Gujarat,1143,14655.0,False,peak_met_mw
+2016-05-26,Gujarat,1144,12828.0,True,peak_met_mw
+2016-05-26,Haryana,1143,6525.0,False,peak_met_mw
+2016-05-26,Haryana,1144,8381.0,True,peak_met_mw
+2016-05-26,Himachal Pradesh,1143,1199.0,False,peak_met_mw
+2016-05-26,Himachal Pradesh,1144,1189.0,True,peak_met_mw
+2016-05-26,Jammu and Kashmir,1143,1706.0,False,peak_met_mw
+2016-05-26,Jammu and Kashmir,1144,1659.0,True,peak_met_mw
+2016-05-26,Jharkhand,1143,982.0,False,peak_met_mw
+2016-05-26,Jharkhand,1144,1086.0,True,peak_met_mw
+2016-05-26,Karnataka,1143,8625.0,False,peak_met_mw
+2016-05-26,Karnataka,1144,6738.0,True,peak_met_mw
+2016-05-26,Kerala,1143,3658.0,False,peak_met_mw
+2016-05-26,Kerala,1144,3024.0,True,peak_met_mw
+2016-05-26,Madhya Pradesh,1143,7217.0,False,peak_met_mw
+2016-05-26,Madhya Pradesh,1144,6432.0,True,peak_met_mw
+2016-05-26,Maharashtra,1143,19506.0,False,peak_met_mw
+2016-05-26,Maharashtra,1144,15271.0,True,peak_met_mw
+2016-05-26,Manipur,1143,129.0,False,peak_met_mw
+2016-05-26,Manipur,1144,135.0,True,peak_met_mw
+2016-05-26,Meghalaya,1143,269.0,False,peak_met_mw
+2016-05-26,Meghalaya,1144,253.0,True,peak_met_mw
+2016-05-26,Mizoram,1143,83.0,False,peak_met_mw
+2016-05-26,Mizoram,1144,69.0,True,peak_met_mw
+2016-05-26,Nagaland,1143,125.0,False,peak_met_mw
+2016-05-26,Nagaland,1144,101.0,True,peak_met_mw
+2016-05-26,Odisha,1143,3768.0,False,peak_met_mw
+2016-05-26,Odisha,1144,4035.0,True,peak_met_mw
+2016-05-26,Puducherry,1143,362.0,False,peak_met_mw
+2016-05-26,Puducherry,1144,274.0,True,peak_met_mw
+2016-05-26,Punjab,1143,6631.0,False,peak_met_mw
+2016-05-26,Punjab,1144,10143.0,True,peak_met_mw
+2016-05-26,Rajasthan,1143,9392.0,False,peak_met_mw
+2016-05-26,Rajasthan,1144,8595.0,True,peak_met_mw
+2016-05-26,Sikkim,1143,85.0,False,peak_met_mw
+2016-05-26,Sikkim,1144,76.0,True,peak_met_mw
+2016-05-26,Tamil Nadu,1143,14431.0,False,peak_met_mw
+2016-05-26,Tamil Nadu,1144,11981.0,True,peak_met_mw
+2016-05-26,Telangana,1143,6258.0,False,peak_met_mw
+2016-05-26,Telangana,1144,5380.0,True,peak_met_mw
+2016-05-26,Tripura,1143,238.0,False,peak_met_mw
+2016-05-26,Tripura,1144,252.0,True,peak_met_mw
+2016-05-26,Uttar Pradesh,1143,12152.0,False,peak_met_mw
+2016-05-26,Uttar Pradesh,1144,13454.0,True,peak_met_mw
+2016-05-26,Uttarakhand,1143,1840.0,False,peak_met_mw
+2016-05-26,Uttarakhand,1144,1824.0,True,peak_met_mw
+2016-05-26,West Bengal,1143,7580.0,False,peak_met_mw
+2016-05-26,West Bengal,1144,7482.0,True,peak_met_mw
+2016-05-26,AMNSIL,1143,534.0,False,peak_met_mw
+2016-05-26,AMNSIL,1144,516.0,True,peak_met_mw
+2016-05-26,Damodar Valley Corporation,1143,2748.0,False,peak_met_mw
+2016-05-26,Damodar Valley Corporation,1144,2706.0,True,peak_met_mw
+2016-05-26,Total,1143,152826.0,False,peak_met_mw
+2016-05-26,Total,1144,144866.0,True,peak_met_mw
+2016-10-01,Andhra Pradesh,1275,6999.0,False,peak_met_mw
+2016-10-01,Andhra Pradesh,1276,6347.0,True,peak_met_mw
+2016-10-01,Arunachal Pradesh,1275,115.0,False,peak_met_mw
+2016-10-01,Arunachal Pradesh,1276,105.0,True,peak_met_mw
+2016-10-01,Assam,1275,1431.0,False,peak_met_mw
+2016-10-01,Assam,1276,1581.0,True,peak_met_mw
+2016-10-01,Bihar,1275,3495.0,False,peak_met_mw
+2016-10-01,Bihar,1276,3453.0,True,peak_met_mw
+2016-10-01,Chandigarh,1275,172.0,False,peak_met_mw
+2016-10-01,Chandigarh,1276,258.0,True,peak_met_mw
+2016-10-01,Chhattisgarh,1275,2900.0,False,peak_met_mw
+2016-10-01,Chhattisgarh,1276,3206.0,True,peak_met_mw
+2016-10-01,Dadra and Nagar Haveli,1275,631.0,False,peak_met_mw
+2016-10-01,Dadra and Nagar Haveli,1276,746.0,True,peak_met_mw
+2016-10-01,Daman and Diu,1275,192.0,False,peak_met_mw
+2016-10-01,Daman and Diu,1276,296.0,True,peak_met_mw
+2016-10-01,Delhi,1275,5171.333333333333,False,peak_met_mw
+2016-10-01,Delhi,1276,5105.666666666667,True,peak_met_mw
+2016-10-01,Goa,1275,426.0,False,peak_met_mw
+2016-10-01,Goa,1276,407.0,True,peak_met_mw
+2016-10-01,Gujarat,1275,9185.0,False,peak_met_mw
+2016-10-01,Gujarat,1276,14533.0,True,peak_met_mw
+2016-10-01,Haryana,1275,5855.0,False,peak_met_mw
+2016-10-01,Haryana,1276,8155.0,True,peak_met_mw
+2016-10-01,Himachal Pradesh,1275,1096.0,False,peak_met_mw
+2016-10-01,Himachal Pradesh,1276,1288.0,True,peak_met_mw
+2016-10-01,Jammu and Kashmir,1275,1806.0,False,peak_met_mw
+2016-10-01,Jammu and Kashmir,1276,1774.0,True,peak_met_mw
+2016-10-01,Jharkhand,1275,1194.0,False,peak_met_mw
+2016-10-01,Jharkhand,1276,1080.0,True,peak_met_mw
+2016-10-01,Karnataka,1275,8613.0,False,peak_met_mw
+2016-10-01,Karnataka,1276,8154.0,True,peak_met_mw
+2016-10-01,Kerala,1275,3357.0,False,peak_met_mw
+2016-10-01,Kerala,1276,3390.0,True,peak_met_mw
+2016-10-01,Madhya Pradesh,1275,8995.0,False,peak_met_mw
+2016-10-01,Madhya Pradesh,1276,7346.0,True,peak_met_mw
+2016-10-01,Maharashtra,1275,17848.0,False,peak_met_mw
+2016-10-01,Maharashtra,1276,16824.0,True,peak_met_mw
+2016-10-01,Manipur,1275,134.0,False,peak_met_mw
+2016-10-01,Manipur,1276,121.0,True,peak_met_mw
+2016-10-01,Meghalaya,1275,271.0,False,peak_met_mw
+2016-10-01,Meghalaya,1276,269.0,True,peak_met_mw
+2016-10-01,Mizoram,1275,70.0,False,peak_met_mw
+2016-10-01,Mizoram,1276,75.0,True,peak_met_mw
+2016-10-01,Nagaland,1275,112.0,False,peak_met_mw
+2016-10-01,Nagaland,1276,103.0,True,peak_met_mw
+2016-10-01,Odisha,1275,3823.0,False,peak_met_mw
+2016-10-01,Odisha,1276,3745.0,True,peak_met_mw
+2016-10-01,Puducherry,1275,317.0,False,peak_met_mw
+2016-10-01,Puducherry,1276,313.0,True,peak_met_mw
+2016-10-01,Punjab,1275,8230.5,False,peak_met_mw
+2016-10-01,Punjab,1276,8030.0,True,peak_met_mw
+2016-10-01,Rajasthan,1275,8646.0,False,peak_met_mw
+2016-10-01,Rajasthan,1276,9354.0,True,peak_met_mw
+2016-10-01,Sikkim,1275,64.0,False,peak_met_mw
+2016-10-01,Sikkim,1276,92.0,True,peak_met_mw
+2016-10-01,Tamil Nadu,1275,12626.0,False,peak_met_mw
+2016-10-01,Tamil Nadu,1276,13804.0,True,peak_met_mw
+2016-10-01,Telangana,1275,7420.0,False,peak_met_mw
+2016-10-01,Telangana,1276,5854.0,True,peak_met_mw
+2016-10-01,Tripura,1275,256.0,False,peak_met_mw
+2016-10-01,Tripura,1276,270.0,True,peak_met_mw
+2016-10-01,Uttar Pradesh,1275,14424.0,False,peak_met_mw
+2016-10-01,Uttar Pradesh,1276,13803.0,True,peak_met_mw
+2016-10-01,Uttarakhand,1275,1531.0,False,peak_met_mw
+2016-10-01,Uttarakhand,1276,1881.0,True,peak_met_mw
+2016-10-01,West Bengal,1275,7430.0,False,peak_met_mw
+2016-10-01,West Bengal,1276,8335.0,True,peak_met_mw
+2016-10-01,AMNSIL,1275,351.0,False,peak_met_mw
+2016-10-01,AMNSIL,1276,512.0,True,peak_met_mw
+2016-10-01,Damodar Valley Corporation,1275,2621.0,False,peak_met_mw
+2016-10-01,Damodar Valley Corporation,1276,2745.0,True,peak_met_mw
+2016-10-01,Total,1275,142078.0,False,peak_met_mw
+2016-10-01,Total,1276,153353.0,True,peak_met_mw
+2017-04-14,Andhra Pradesh,1453,7283.0,False,peak_met_mw
+2017-04-14,Andhra Pradesh,1454,7284.0,True,peak_met_mw
+2017-04-14,Arunachal Pradesh,1453,97.0,False,peak_met_mw
+2017-04-14,Arunachal Pradesh,1454,100.0,True,peak_met_mw
+2017-04-14,Assam,1453,1405.0,False,peak_met_mw
+2017-04-14,Assam,1454,1225.0,True,peak_met_mw
+2017-04-14,Bihar,1453,3702.0,False,peak_met_mw
+2017-04-14,Bihar,1454,3450.0,True,peak_met_mw
+2017-04-14,Chandigarh,1453,210.0,False,peak_met_mw
+2017-04-14,Chandigarh,1454,209.0,True,peak_met_mw
+2017-04-14,Chhattisgarh,1453,4008.0,False,peak_met_mw
+2017-04-14,Chhattisgarh,1454,3963.0,True,peak_met_mw
+2017-04-14,Dadra and Nagar Haveli,1453,742.0,False,peak_met_mw
+2017-04-14,Dadra and Nagar Haveli,1454,759.0,True,peak_met_mw
+2017-04-14,Daman and Diu,1453,310.0,False,peak_met_mw
+2017-04-14,Daman and Diu,1454,300.0,True,peak_met_mw
+2017-04-14,Delhi,1453,4153.0,False,peak_met_mw
+2017-04-14,Delhi,1454,4246.0,True,peak_met_mw
+2017-04-14,Goa,1453,472.0,False,peak_met_mw
+2017-04-14,Goa,1454,494.0,True,peak_met_mw
+2017-04-14,Gujarat,1453,15652.0,False,peak_met_mw
+2017-04-14,Gujarat,1454,15681.0,True,peak_met_mw
+2017-04-14,Haryana,1453,6554.0,False,peak_met_mw
+2017-04-14,Haryana,1454,6714.0,True,peak_met_mw
+2017-04-14,Himachal Pradesh,1453,1164.0,False,peak_met_mw
+2017-04-14,Himachal Pradesh,1454,1120.0,True,peak_met_mw
+2017-04-14,Jammu and Kashmir,1453,1809.0,False,peak_met_mw
+2017-04-14,Jammu and Kashmir,1454,1893.0,True,peak_met_mw
+2017-04-14,Jharkhand,1453,1130.0,False,peak_met_mw
+2017-04-14,Jharkhand,1454,1112.0,True,peak_met_mw
+2017-04-14,Karnataka,1453,9795.0,False,peak_met_mw
+2017-04-14,Karnataka,1454,9653.0,True,peak_met_mw
+2017-04-14,Kerala,1453,3384.0,False,peak_met_mw
+2017-04-14,Kerala,1454,3641.0,True,peak_met_mw
+2017-04-14,Madhya Pradesh,1453,8345.0,False,peak_met_mw
+2017-04-14,Madhya Pradesh,1454,8301.0,True,peak_met_mw
+2017-04-14,Maharashtra,1453,22036.0,False,peak_met_mw
+2017-04-14,Maharashtra,1454,22159.0,True,peak_met_mw
+2017-04-14,Manipur,1453,139.0,False,peak_met_mw
+2017-04-14,Manipur,1454,141.0,True,peak_met_mw
+2017-04-14,Meghalaya,1453,268.0,False,peak_met_mw
+2017-04-14,Meghalaya,1454,215.0,True,peak_met_mw
+2017-04-14,Mizoram,1453,77.0,False,peak_met_mw
+2017-04-14,Mizoram,1454,78.0,True,peak_met_mw
+2017-04-14,Nagaland,1453,103.0,False,peak_met_mw
+2017-04-14,Nagaland,1454,102.0,True,peak_met_mw
+2017-04-14,Odisha,1453,4273.0,False,peak_met_mw
+2017-04-14,Odisha,1454,4250.0,True,peak_met_mw
+2017-04-14,Puducherry,1453,336.0,False,peak_met_mw
+2017-04-14,Puducherry,1454,349.0,True,peak_met_mw
+2017-04-14,Punjab,1453,5862.0,False,peak_met_mw
+2017-04-14,Punjab,1454,6075.0,True,peak_met_mw
+2017-04-14,Rajasthan,1453,6851.0,False,peak_met_mw
+2017-04-14,Rajasthan,1454,8904.0,True,peak_met_mw
+2017-04-14,Sikkim,1453,99.0,False,peak_met_mw
+2017-04-14,Sikkim,1454,88.0,True,peak_met_mw
+2017-04-14,Tamil Nadu,1453,13635.0,False,peak_met_mw
+2017-04-14,Tamil Nadu,1454,14376.0,True,peak_met_mw
+2017-04-14,Telangana,1453,8436.0,False,peak_met_mw
+2017-04-14,Telangana,1454,8237.0,True,peak_met_mw
+2017-04-14,Tripura,1453,238.0,False,peak_met_mw
+2017-04-14,Tripura,1454,226.0,True,peak_met_mw
+2017-04-14,Uttar Pradesh,1453,16152.0,False,peak_met_mw
+2017-04-14,Uttar Pradesh,1454,15939.0,True,peak_met_mw
+2017-04-14,Uttarakhand,1453,1700.0,False,peak_met_mw
+2017-04-14,Uttarakhand,1454,1917.0,True,peak_met_mw
+2017-04-14,West Bengal,1453,8297.0,False,peak_met_mw
+2017-04-14,West Bengal,1454,7665.0,True,peak_met_mw
+2017-04-14,AMNSIL,1453,487.0,False,peak_met_mw
+2017-04-14,AMNSIL,1454,481.0,True,peak_met_mw
+2017-04-14,Damodar Valley Corporation,1453,3011.0,False,peak_met_mw
+2017-04-14,Damodar Valley Corporation,1454,2918.0,True,peak_met_mw
+2017-04-14,Total,1453,162214.0,False,peak_met_mw
+2017-04-14,Total,1454,164265.0,True,peak_met_mw
+2019-02-25,Andhra Pradesh,2132,8780.0,False,peak_met_mw
+2019-02-25,Andhra Pradesh,2133,8877.0,True,peak_met_mw
+2019-02-25,Arunachal Pradesh,2132,132.0,False,peak_met_mw
+2019-02-25,Arunachal Pradesh,2133,142.0,True,peak_met_mw
+2019-02-25,Assam,2132,1408.0,False,peak_met_mw
+2019-02-25,Assam,2133,1383.0,True,peak_met_mw
+2019-02-25,Bihar,2132,4173.0,False,peak_met_mw
+2019-02-25,Bihar,2133,4112.0,True,peak_met_mw
+2019-02-25,Chhattisgarh,2132,3866.0,False,peak_met_mw
+2019-02-25,Chhattisgarh,2133,3989.0,True,peak_met_mw
+2019-02-25,Dadra and Nagar Haveli,2132,780.0,False,peak_met_mw
+2019-02-25,Dadra and Nagar Haveli,2133,783.0,True,peak_met_mw
+2019-02-25,Daman and Diu,2132,300.0,False,peak_met_mw
+2019-02-25,Daman and Diu,2133,309.0,True,peak_met_mw
+2019-02-25,Delhi,2132,3597.0,False,peak_met_mw
+2019-02-25,Delhi,2133,3713.0,True,peak_met_mw
+2019-02-25,Gujarat,2132,15051.0,False,peak_met_mw
+2019-02-25,Gujarat,2133,15027.0,True,peak_met_mw
+2019-02-25,Haryana,2132,5836.0,False,peak_met_mw
+2019-02-25,Haryana,2133,5896.0,True,peak_met_mw
+2019-02-25,Himachal Pradesh,2132,1592.0,False,peak_met_mw
+2019-02-25,Himachal Pradesh,2133,1583.0,True,peak_met_mw
+2019-02-25,Jammu and Kashmir,2132,2188.0,False,peak_met_mw
+2019-02-25,Jammu and Kashmir,2133,2348.0,True,peak_met_mw
+2019-02-25,Jharkhand,2132,999.0,False,peak_met_mw
+2019-02-25,Jharkhand,2133,1000.0,True,peak_met_mw
+2019-02-25,Karnataka,2132,11760.0,False,peak_met_mw
+2019-02-25,Karnataka,2133,11736.0,True,peak_met_mw
+2019-02-25,Kerala,2132,3806.0,False,peak_met_mw
+2019-02-25,Kerala,2133,3825.0,True,peak_met_mw
+2019-02-25,Madhya Pradesh,2132,12072.0,False,peak_met_mw
+2019-02-25,Madhya Pradesh,2133,12388.0,True,peak_met_mw
+2019-02-25,Maharashtra,2132,20813.0,False,peak_met_mw
+2019-02-25,Maharashtra,2133,20774.0,True,peak_met_mw
+2019-02-25,Manipur,2132,186.0,False,peak_met_mw
+2019-02-25,Manipur,2133,179.0,True,peak_met_mw
+2019-02-25,Meghalaya,2132,371.0,False,peak_met_mw
+2019-02-25,Meghalaya,2133,382.0,True,peak_met_mw
+2019-02-25,Mizoram,2132,93.0,False,peak_met_mw
+2019-02-25,Mizoram,2133,102.0,True,peak_met_mw
+2019-02-25,Nagaland,2132,117.0,False,peak_met_mw
+2019-02-25,Nagaland,2133,119.0,True,peak_met_mw
+2019-02-25,Odisha,2132,4303.0,False,peak_met_mw
+2019-02-25,Odisha,2133,4035.0,True,peak_met_mw
+2019-02-25,Puducherry,2132,379.0,False,peak_met_mw
+2019-02-25,Puducherry,2133,388.0,True,peak_met_mw
+2019-02-25,Punjab,2132,5074.0,False,peak_met_mw
+2019-02-25,Punjab,2133,5121.0,True,peak_met_mw
+2019-02-25,Rajasthan,2132,11609.0,False,peak_met_mw
+2019-02-25,Rajasthan,2133,11679.0,True,peak_met_mw
+2019-02-25,Sikkim,2132,97.0,False,peak_met_mw
+2019-02-25,Sikkim,2133,95.0,True,peak_met_mw
+2019-02-25,Tamil Nadu,2132,15042.0,False,peak_met_mw
+2019-02-25,Tamil Nadu,2133,14928.0,True,peak_met_mw
+2019-02-25,Telangana,2132,9916.0,False,peak_met_mw
+2019-02-25,Telangana,2133,10054.0,True,peak_met_mw
+2019-02-25,Tripura,2132,217.0,False,peak_met_mw
+2019-02-25,Tripura,2133,221.0,True,peak_met_mw
+2019-02-25,Uttar Pradesh,2132,14018.0,False,peak_met_mw
+2019-02-25,Uttar Pradesh,2133,14556.0,True,peak_met_mw
+2019-02-25,Uttarakhand,2132,1903.0,False,peak_met_mw
+2019-02-25,Uttarakhand,2133,1921.0,True,peak_met_mw
+2019-02-25,West Bengal,2132,6267.0,False,peak_met_mw
+2019-02-25,West Bengal,2133,6172.0,True,peak_met_mw
+2019-02-25,AMNSIL,2132,625.0,False,peak_met_mw
+2019-02-25,AMNSIL,2133,679.0,True,peak_met_mw
+2019-02-25,Damodar Valley Corporation,2132,3203.0,False,peak_met_mw
+2019-02-25,Damodar Valley Corporation,2133,2974.0,True,peak_met_mw
+2019-02-25,Total,2132,171313.0,False,peak_met_mw
+2019-02-25,Total,2133,172230.0,True,peak_met_mw
+2014-04-28,Andhra Pradesh,388,1500.0,False,peak_unmet_mw
+2014-04-28,Andhra Pradesh,389,600.0,True,peak_unmet_mw
+2014-04-28,Assam,388,248.0,False,peak_unmet_mw
+2014-04-28,Assam,389,274.0,True,peak_unmet_mw
+2014-04-28,Bihar,388,0.0,False,peak_unmet_mw
+2014-04-28,Bihar,389,100.0,True,peak_unmet_mw
+2014-04-28,Gujarat,388,22.0,False,peak_unmet_mw
+2014-04-28,Gujarat,389,9.0,True,peak_unmet_mw
+2014-04-28,Haryana,388,53.0,False,peak_unmet_mw
+2014-04-28,Haryana,389,71.0,True,peak_unmet_mw
+2014-04-28,Jharkhand,388,0.0,False,peak_unmet_mw
+2014-04-28,Jharkhand,389,105.0,True,peak_unmet_mw
+2014-04-28,Karnataka,388,400.0,False,peak_unmet_mw
+2014-04-28,Karnataka,389,450.0,True,peak_unmet_mw
+2014-04-28,Kerala,388,250.0,False,peak_unmet_mw
+2014-04-28,Kerala,389,150.0,True,peak_unmet_mw
+2014-04-28,Maharashtra,388,183.0,False,peak_unmet_mw
+2014-04-28,Maharashtra,389,84.0,True,peak_unmet_mw
+2014-04-28,Manipur,388,7.0,False,peak_unmet_mw
+2014-04-28,Manipur,389,9.0,True,peak_unmet_mw
+2014-04-28,Meghalaya,388,5.0,False,peak_unmet_mw
+2014-04-28,Meghalaya,389,2.0,True,peak_unmet_mw
+2014-04-28,Nagaland,388,3.0,False,peak_unmet_mw
+2014-04-28,Nagaland,389,5.0,True,peak_unmet_mw
+2014-04-28,Rajasthan,388,0.0,False,peak_unmet_mw
+2014-04-28,Rajasthan,389,339.0,True,peak_unmet_mw
+2014-04-28,Tamil Nadu,388,1275.0,False,peak_unmet_mw
+2014-04-28,Tamil Nadu,389,1500.0,True,peak_unmet_mw
+2014-04-28,Tripura,388,2.0,False,peak_unmet_mw
+2014-04-28,Tripura,389,27.0,True,peak_unmet_mw
+2014-04-28,Uttar Pradesh,388,1645.0,False,peak_unmet_mw
+2014-04-28,Uttar Pradesh,389,1910.0,True,peak_unmet_mw
+2014-04-28,Uttarakhand,388,85.0,False,peak_unmet_mw
+2014-04-28,Uttarakhand,389,75.0,True,peak_unmet_mw
+2014-04-28,West Bengal,388,59.0,False,peak_unmet_mw
+2014-04-28,West Bengal,389,46.0,True,peak_unmet_mw
+2014-04-28,Total,388,5893.0,False,peak_unmet_mw
+2014-04-28,Total,389,5912.0,True,peak_unmet_mw
+2014-12-27,Andhra Pradesh,633,0.0,False,peak_unmet_mw
+2014-12-27,Andhra Pradesh,634,100.0,True,peak_unmet_mw
+2014-12-27,Karnataka,633,300.0,False,peak_unmet_mw
+2014-12-27,Karnataka,634,400.0,True,peak_unmet_mw
+2014-12-27,Tamil Nadu,633,1500.0,False,peak_unmet_mw
+2014-12-27,Tamil Nadu,634,896.0,True,peak_unmet_mw
+2014-12-27,Telangana,633,300.0,False,peak_unmet_mw
+2014-12-27,Telangana,634,0.0,True,peak_unmet_mw
+2014-12-27,Total,633,6744.0,False,peak_unmet_mw
+2014-12-27,Total,634,6040.0,True,peak_unmet_mw
+2015-03-22,Telangana,721,135.0,False,peak_unmet_mw
+2015-03-22,Telangana,722,108.0,True,peak_unmet_mw
+2015-03-22,Total,721,3963.0,False,peak_unmet_mw
+2015-03-22,Total,722,3936.0,True,peak_unmet_mw
+2015-04-05,Arunachal Pradesh,736,2.0,False,peak_unmet_mw
+2015-04-05,Arunachal Pradesh,737,1.0,True,peak_unmet_mw
+2015-04-05,Assam,736,154.0,False,peak_unmet_mw
+2015-04-05,Assam,737,361.0,True,peak_unmet_mw
+2015-04-05,Bihar,736,200.0,False,peak_unmet_mw
+2015-04-05,Bihar,737,250.0,True,peak_unmet_mw
+2015-04-05,Delhi,736,1.0,False,peak_unmet_mw
+2015-04-05,Delhi,737,0.0,True,peak_unmet_mw
+2015-04-05,Jammu and Kashmir,736,354.0,False,peak_unmet_mw
+2015-04-05,Jammu and Kashmir,737,355.0,True,peak_unmet_mw
+2015-04-05,Karnataka,736,300.0,False,peak_unmet_mw
+2015-04-05,Karnataka,737,500.0,True,peak_unmet_mw
+2015-04-05,Kerala,736,125.0,False,peak_unmet_mw
+2015-04-05,Kerala,737,30.0,True,peak_unmet_mw
+2015-04-05,Manipur,736,20.0,False,peak_unmet_mw
+2015-04-05,Manipur,737,18.0,True,peak_unmet_mw
+2015-04-05,Meghalaya,736,3.0,False,peak_unmet_mw
+2015-04-05,Meghalaya,737,7.0,True,peak_unmet_mw
+2015-04-05,Mizoram,736,1.0,False,peak_unmet_mw
+2015-04-05,Mizoram,737,5.0,True,peak_unmet_mw
+2015-04-05,Nagaland,736,2.0,False,peak_unmet_mw
+2015-04-05,Nagaland,737,1.0,True,peak_unmet_mw
+2015-04-05,Odisha,736,0.0,False,peak_unmet_mw
+2015-04-05,Odisha,737,200.0,True,peak_unmet_mw
+2015-04-05,Tamil Nadu,736,1121.0,False,peak_unmet_mw
+2015-04-05,Tamil Nadu,737,754.0,True,peak_unmet_mw
+2015-04-05,Tripura,736,11.0,False,peak_unmet_mw
+2015-04-05,Tripura,737,62.0,True,peak_unmet_mw
+2015-04-05,Uttar Pradesh,736,3500.0,False,peak_unmet_mw
+2015-04-05,Uttar Pradesh,737,2420.0,True,peak_unmet_mw
+2015-04-05,Uttarakhand,736,225.0,False,peak_unmet_mw
+2015-04-05,Uttarakhand,737,0.0,True,peak_unmet_mw
+2015-04-05,Total,736,6457.0,False,peak_unmet_mw
+2015-04-05,Total,737,5402.0,True,peak_unmet_mw
+2016-05-26,Arunachal Pradesh,1143,8.0,False,peak_unmet_mw
+2016-05-26,Arunachal Pradesh,1144,1.0,True,peak_unmet_mw
+2016-05-26,Assam,1143,82.0,False,peak_unmet_mw
+2016-05-26,Assam,1144,33.0,True,peak_unmet_mw
+2016-05-26,Bihar,1143,0.0,False,peak_unmet_mw
+2016-05-26,Bihar,1144,100.0,True,peak_unmet_mw
+2016-05-26,Delhi,1143,2.0,False,peak_unmet_mw
+2016-05-26,Delhi,1144,3.0,True,peak_unmet_mw
+2016-05-26,Gujarat,1143,0.0,False,peak_unmet_mw
+2016-05-26,Gujarat,1144,4.0,True,peak_unmet_mw
+2016-05-26,Jammu and Kashmir,1143,427.0,False,peak_unmet_mw
+2016-05-26,Jammu and Kashmir,1144,415.0,True,peak_unmet_mw
+2016-05-26,Karnataka,1143,600.0,False,peak_unmet_mw
+2016-05-26,Karnataka,1144,300.0,True,peak_unmet_mw
+2016-05-26,Manipur,1143,2.0,False,peak_unmet_mw
+2016-05-26,Manipur,1144,5.0,True,peak_unmet_mw
+2016-05-26,Mizoram,1143,0.0,False,peak_unmet_mw
+2016-05-26,Mizoram,1144,1.0,True,peak_unmet_mw
+2016-05-26,Nagaland,1143,3.0,False,peak_unmet_mw
+2016-05-26,Nagaland,1144,2.0,True,peak_unmet_mw
+2016-05-26,Tripura,1143,2.0,False,peak_unmet_mw
+2016-05-26,Tripura,1144,3.0,True,peak_unmet_mw
+2016-05-26,Uttar Pradesh,1143,875.0,False,peak_unmet_mw
+2016-05-26,Uttar Pradesh,1144,2170.0,True,peak_unmet_mw
+2016-05-26,Uttarakhand,1143,75.0,False,peak_unmet_mw
+2016-05-26,Uttarakhand,1144,40.0,True,peak_unmet_mw
+2016-05-26,Total,1143,2076.0,False,peak_unmet_mw
+2016-05-26,Total,1144,3077.0,True,peak_unmet_mw
+2016-10-01,Arunachal Pradesh,1275,6.0,False,peak_unmet_mw
+2016-10-01,Arunachal Pradesh,1276,4.0,True,peak_unmet_mw
+2016-10-01,Assam,1275,78.0,False,peak_unmet_mw
+2016-10-01,Assam,1276,79.0,True,peak_unmet_mw
+2016-10-01,Jammu and Kashmir,1275,451.0,False,peak_unmet_mw
+2016-10-01,Jammu and Kashmir,1276,443.0,True,peak_unmet_mw
+2016-10-01,Manipur,1275,5.0,False,peak_unmet_mw
+2016-10-01,Manipur,1276,3.0,True,peak_unmet_mw
+2016-10-01,Mizoram,1275,6.0,False,peak_unmet_mw
+2016-10-01,Mizoram,1276,0.0,True,peak_unmet_mw
+2016-10-01,Nagaland,1275,2.0,False,peak_unmet_mw
+2016-10-01,Nagaland,1276,3.0,True,peak_unmet_mw
+2016-10-01,Total,1275,550.0,False,peak_unmet_mw
+2016-10-01,Total,1276,534.0,True,peak_unmet_mw
+2017-04-14,Assam,1453,27.0,False,peak_unmet_mw
+2017-04-14,Assam,1454,151.0,True,peak_unmet_mw
+2017-04-14,Bihar,1453,100.0,False,peak_unmet_mw
+2017-04-14,Bihar,1454,0.0,True,peak_unmet_mw
+2017-04-14,Jammu and Kashmir,1453,452.0,False,peak_unmet_mw
+2017-04-14,Jammu and Kashmir,1454,473.0,True,peak_unmet_mw
+2017-04-14,Maharashtra,1453,0.0,False,peak_unmet_mw
+2017-04-14,Maharashtra,1454,19.0,True,peak_unmet_mw
+2017-04-14,Mizoram,1453,1.0,False,peak_unmet_mw
+2017-04-14,Mizoram,1454,2.0,True,peak_unmet_mw
+2017-04-14,Nagaland,1453,2.0,False,peak_unmet_mw
+2017-04-14,Nagaland,1454,1.0,True,peak_unmet_mw
+2017-04-14,Tripura,1453,0.0,False,peak_unmet_mw
+2017-04-14,Tripura,1454,1.0,True,peak_unmet_mw
+2017-04-14,Total,1453,586.0,False,peak_unmet_mw
+2017-04-14,Total,1454,651.0,True,peak_unmet_mw
+2019-02-25,Arunachal Pradesh,2132,3.0,False,peak_unmet_mw
+2019-02-25,Arunachal Pradesh,2133,0.0,True,peak_unmet_mw
+2019-02-25,Assam,2132,43.0,False,peak_unmet_mw
+2019-02-25,Assam,2133,33.0,True,peak_unmet_mw
+2019-02-25,Haryana,2132,0.0,False,peak_unmet_mw
+2019-02-25,Haryana,2133,68.0,True,peak_unmet_mw
+2019-02-25,Himachal Pradesh,2132,0.0,False,peak_unmet_mw
+2019-02-25,Himachal Pradesh,2133,15.0,True,peak_unmet_mw
+2019-02-25,Jammu and Kashmir,2132,547.0,False,peak_unmet_mw
+2019-02-25,Jammu and Kashmir,2133,587.0,True,peak_unmet_mw
+2019-02-25,Manipur,2132,4.0,False,peak_unmet_mw
+2019-02-25,Manipur,2133,3.0,True,peak_unmet_mw
+2019-02-25,Mizoram,2132,1.0,False,peak_unmet_mw
+2019-02-25,Mizoram,2133,0.0,True,peak_unmet_mw
+2019-02-25,Rajasthan,2132,0.0,False,peak_unmet_mw
+2019-02-25,Rajasthan,2133,69.0,True,peak_unmet_mw
+2019-02-25,Tripura,2132,0.0,False,peak_unmet_mw
+2019-02-25,Tripura,2133,8.0,True,peak_unmet_mw
+2019-02-25,Total,2132,600.0,False,peak_unmet_mw
+2019-02-25,Total,2133,785.0,True,peak_unmet_mw

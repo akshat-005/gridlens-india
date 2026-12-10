@@ -1,0 +1,2418 @@
+[
+  {
+    "table":"ember_monthly",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"geo_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"state_ut | national_total | placeholder",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"state_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"state | Union territory | total (as labelled by Ember)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"period",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Month start (monthly) or 1 January (yearly) of the observation",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_bioenergy_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - bioenergy",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_clean_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - clean (renewables + nuclear)",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_coal_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - coal",
+    "missing_pct":5.02
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_fossil_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - fossil (coal + gas and other fossil)",
+    "missing_pct":5.02
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_gas_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - natural gas",
+    "missing_pct":5.02
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_gas_other_fossil_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - gas and other fossil",
+    "missing_pct":5.02
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_hydro_bio_other_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - hydro, bioenergy and other renewables",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_hydro_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - hydro",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_nuclear_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - nuclear",
+    "missing_pct":5.02
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_other_fossil_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - other fossil fuels",
+    "missing_pct":5.02
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_other_renewables_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - other renewables",
+    "missing_pct":49.17
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_renewables_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - renewables (wind and solar + hydro, bio, other)",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_solar_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - solar",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_wind_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - wind",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cap_wind_solar_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - wind and solar",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_bioenergy_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - bioenergy",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_clean_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - clean (renewables + nuclear)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_co2_intensity_provided_g_per_kwh",
+    "dtype":"float64",
+    "unit":"gCO2\/kWh",
+    "description":"Carbon intensity as supplied by Ember (not averaged; recomputed for aggregates)",
+    "missing_pct":1.75
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_coal_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - coal",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_fossil_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - fossil (coal + gas and other fossil)",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_gas_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - natural gas",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_gas_other_fossil_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - gas and other fossil",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_hydro_bio_other_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - hydro, bioenergy and other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_hydro_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - hydro",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_nuclear_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - nuclear",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_other_fossil_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - other fossil fuels",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_other_renewables_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_renewables_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - renewables (wind and solar + hydro, bio, other)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_solar_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_total_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - all sources",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_wind_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - wind",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"emis_wind_solar_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - wind and solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_bioenergy_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - bioenergy",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_clean_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - clean (renewables + nuclear)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_coal_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - coal",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_fossil_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - fossil (coal + gas and other fossil)",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_gas_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - natural gas",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_gas_other_fossil_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - gas and other fossil",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_hydro_bio_other_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - hydro, bioenergy and other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_hydro_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - hydro",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_nuclear_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - nuclear",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_other_fossil_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - other fossil fuels",
+    "missing_pct":2.63
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_other_renewables_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_renewables_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - renewables (wind and solar + hydro, bio, other)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_solar_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_total_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - all sources",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_wind_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - wind",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"gen_wind_solar_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - wind and solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Calendar year",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"month",
+    "dtype":"int32",
+    "unit":"1-12",
+    "description":"Calendar month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"season",
+    "dtype":"str",
+    "unit":"",
+    "description":"IMD season: Winter, Summer, Monsoon, Post-monsoon",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"fiscal_year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Indian fiscal year starting 1 April (2023 = FY2023-24)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"days_in_month",
+    "dtype":"int32",
+    "unit":"days",
+    "description":"Calendar days in the month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_monthly",
+    "column":"renewable_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x renewables \/ total generation (Ember 'Renewables' incl. hydro)",
+    "missing_pct":1.75
+  },
+  {
+    "table":"ember_monthly",
+    "column":"wind_solar_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x (wind+solar) \/ total generation",
+    "missing_pct":1.75
+  },
+  {
+    "table":"ember_monthly",
+    "column":"clean_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x (renewables + nuclear) \/ total generation",
+    "missing_pct":1.75
+  },
+  {
+    "table":"ember_monthly",
+    "column":"fossil_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x fossil \/ total generation",
+    "missing_pct":4.38
+  },
+  {
+    "table":"ember_monthly",
+    "column":"coal_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x coal \/ total generation",
+    "missing_pct":4.38
+  },
+  {
+    "table":"ember_monthly",
+    "column":"co2_intensity_calc_g_per_kwh",
+    "dtype":"float64",
+    "unit":"gCO2\/kWh",
+    "description":"Recomputed: emissions (kt) \/ generation (GWh) x 1000",
+    "missing_pct":1.75
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cf_coal_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of coal = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":51.35
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cf_gas_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of gas = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":55.82
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cf_nuclear_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of nuclear = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":81.62
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cf_hydro_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of hydro = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":16.89
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cf_solar_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of solar = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":2.79
+  },
+  {
+    "table":"ember_monthly",
+    "column":"cf_wind_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of wind = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":72.38
+  },
+  {
+    "table":"ember_yearly",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"geo_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"state_ut | national_total | placeholder",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"state_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"state | Union territory | total (as labelled by Ember)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"period",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Month start (monthly) or 1 January (yearly) of the observation",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_bioenergy_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - bioenergy",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_clean_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - clean (renewables + nuclear)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_coal_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - coal",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_fossil_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - fossil (coal + gas and other fossil)",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_gas_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - natural gas",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_gas_other_fossil_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - gas and other fossil",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_hydro_bio_other_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - hydro, bioenergy and other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_hydro_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - hydro",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_nuclear_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - nuclear",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_other_fossil_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - other fossil fuels",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_other_renewables_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - other renewables",
+    "missing_pct":49.78
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_renewables_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - renewables (wind and solar + hydro, bio, other)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_solar_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_wind_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - wind",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cap_wind_solar_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Installed capacity (stock) - wind and solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_bioenergy_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - bioenergy",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_clean_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - clean (renewables + nuclear)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_co2_intensity_provided_g_per_kwh",
+    "dtype":"float64",
+    "unit":"gCO2\/kWh",
+    "description":"Carbon intensity as supplied by Ember (not averaged; recomputed for aggregates)",
+    "missing_pct":1.35
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_coal_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - coal",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_fossil_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - fossil (coal + gas and other fossil)",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_gas_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - natural gas",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_gas_other_fossil_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - gas and other fossil",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_hydro_bio_other_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - hydro, bioenergy and other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_hydro_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - hydro",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_nuclear_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - nuclear",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_other_fossil_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - other fossil fuels",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_other_renewables_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_renewables_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - renewables (wind and solar + hydro, bio, other)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_solar_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_total_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - all sources",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_wind_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - wind",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"emis_wind_solar_ktco2",
+    "dtype":"float64",
+    "unit":"ktCO2",
+    "description":"Power-sector emissions - wind and solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_bioenergy_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - bioenergy",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_clean_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - clean (renewables + nuclear)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_coal_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - coal",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_fossil_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - fossil (coal + gas and other fossil)",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_gas_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - natural gas",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_gas_other_fossil_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - gas and other fossil",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_hydro_bio_other_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - hydro, bioenergy and other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_hydro_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - hydro",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_nuclear_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - nuclear",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_other_fossil_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - other fossil fuels",
+    "missing_pct":2.69
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_other_renewables_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - other renewables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_renewables_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - renewables (wind and solar + hydro, bio, other)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_solar_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_total_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - all sources",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_wind_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - wind",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"gen_wind_solar_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - wind and solar",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Calendar year",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"month",
+    "dtype":"int32",
+    "unit":"1-12",
+    "description":"Calendar month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"season",
+    "dtype":"str",
+    "unit":"",
+    "description":"IMD season: Winter, Summer, Monsoon, Post-monsoon",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"fiscal_year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Indian fiscal year starting 1 April (2023 = FY2023-24)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"days_in_month",
+    "dtype":"int32",
+    "unit":"days",
+    "description":"Calendar days in the month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"renewable_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x renewables \/ total generation (Ember 'Renewables' incl. hydro)",
+    "missing_pct":1.35
+  },
+  {
+    "table":"ember_yearly",
+    "column":"wind_solar_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x (wind+solar) \/ total generation",
+    "missing_pct":1.35
+  },
+  {
+    "table":"ember_yearly",
+    "column":"clean_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x (renewables + nuclear) \/ total generation",
+    "missing_pct":1.35
+  },
+  {
+    "table":"ember_yearly",
+    "column":"fossil_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x fossil \/ total generation",
+    "missing_pct":4.04
+  },
+  {
+    "table":"ember_yearly",
+    "column":"coal_share_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x coal \/ total generation",
+    "missing_pct":4.04
+  },
+  {
+    "table":"ember_yearly",
+    "column":"co2_intensity_calc_g_per_kwh",
+    "dtype":"float64",
+    "unit":"gCO2\/kWh",
+    "description":"Recomputed: emissions (kt) \/ generation (GWh) x 1000",
+    "missing_pct":1.35
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cf_coal_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of coal = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":50.22
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cf_gas_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of gas = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":54.26
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cf_nuclear_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of nuclear = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":81.17
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cf_hydro_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of hydro = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":14.8
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cf_solar_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of solar = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":0.0
+  },
+  {
+    "table":"ember_yearly",
+    "column":"cf_wind_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"Implied capacity factor of wind = GWh \/ (MW x hours\/1000); approximate",
+    "missing_pct":71.75
+  },
+  {
+    "table":"demand_daily",
+    "column":"date",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Observation day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"entity",
+    "dtype":"str",
+    "unit":"",
+    "description":"Original demand\/weather column label (preserved)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"entity_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"state_ut | non_state_entity | national_total",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":8.11
+  },
+  {
+    "table":"demand_daily",
+    "column":"energy_met_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Daily energy met \/ electricity supplied, invalid values -> NaN",
+    "missing_pct":1.32
+  },
+  {
+    "table":"demand_daily",
+    "column":"energy_met_mu_reported",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"As reported in the corrected file (before invalid-value masking)",
+    "missing_pct":1.31
+  },
+  {
+    "table":"demand_daily",
+    "column":"energy_invalid_negative",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"energy_spike",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"energy_magnitude_typo",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"energy_corrected_vs_original",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_met_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Daily maximum power demand met",
+    "missing_pct":1.31
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_met_mw_reported",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"As reported in the corrected file",
+    "missing_pct":1.31
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_met_invalid_negative",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_met_spike",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_met_magnitude_typo",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_met_corrected_vs_original",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_unmet_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Daily peak unmet demand (shortfall), negatives -> NaN",
+    "missing_pct":1.4
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_unmet_mw_reported",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"As reported (may be negative)",
+    "missing_pct":1.33
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_unmet_invalid_negative",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_unmet_spike",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_unmet_magnitude_typo",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"peak_unmet_corrected_vs_original",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Calendar year",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"month",
+    "dtype":"int32",
+    "unit":"1-12",
+    "description":"Calendar month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"season",
+    "dtype":"str",
+    "unit":"",
+    "description":"IMD season: Winter, Summer, Monsoon, Post-monsoon",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"fiscal_year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Indian fiscal year starting 1 April (2023 = FY2023-24)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"days_in_month",
+    "dtype":"int32",
+    "unit":"days",
+    "description":"Calendar days in the month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"weekday",
+    "dtype":"int32",
+    "unit":"0-6",
+    "description":"Day of week (Monday = 0)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"is_weekend",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Saturday or Sunday",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"shortfall_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x unmet \/ (met + unmet) at peak; approximate",
+    "missing_pct":1.4
+  },
+  {
+    "table":"demand_daily",
+    "column":"load_factor_inconsistent",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Load factor would exceed 100 % (inputs inconsistent; value masked)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_daily",
+    "column":"load_factor_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x energy(MU)x1000 \/ (peak MW x 24 h); NaN where >100 % (inconsistent inputs)",
+    "missing_pct":2.15
+  },
+  {
+    "table":"demand_monthly",
+    "column":"entity",
+    "dtype":"str",
+    "unit":"",
+    "description":"Original demand\/weather column label (preserved)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"entity_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"state_ut | non_state_entity | national_total",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":8.11
+  },
+  {
+    "table":"demand_monthly",
+    "column":"month_start",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"First day of month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"days_energy_valid",
+    "dtype":"int64",
+    "unit":"days",
+    "description":"Days with a valid energy value",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"energy_mu_per_day",
+    "dtype":"float64",
+    "unit":"MU\/day",
+    "description":"Mean daily energy over valid days; NaN if coverage < 90 %",
+    "missing_pct":8.65
+  },
+  {
+    "table":"demand_monthly",
+    "column":"energy_mu_month_sum",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Monthly energy; only for months with every day present",
+    "missing_pct":46.15
+  },
+  {
+    "table":"demand_monthly",
+    "column":"peak_met_mw_max",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Highest daily peak in the month",
+    "missing_pct":1.32
+  },
+  {
+    "table":"demand_monthly",
+    "column":"peak_met_mw_mean",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Mean of daily peaks",
+    "missing_pct":1.32
+  },
+  {
+    "table":"demand_monthly",
+    "column":"peak_unmet_mw_max",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Highest daily unmet peak in the month",
+    "missing_pct":1.32
+  },
+  {
+    "table":"demand_monthly",
+    "column":"peak_unmet_mw_mean",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Mean daily unmet peak",
+    "missing_pct":1.32
+  },
+  {
+    "table":"demand_monthly",
+    "column":"days_unmet_positive",
+    "dtype":"int64",
+    "unit":"days",
+    "description":"Days with unmet peak > 0",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"days_unmet_valid",
+    "dtype":"int64",
+    "unit":"days",
+    "description":"Days with a valid unmet value",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"days_in_month",
+    "dtype":"int32",
+    "unit":"days",
+    "description":"Calendar days in the month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"coverage_energy",
+    "dtype":"float64",
+    "unit":"fraction",
+    "description":"days_energy_valid \/ days_in_month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_monthly",
+    "column":"month_adequate",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":">= 90 % of days present",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"date",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Observation day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"entity",
+    "dtype":"str",
+    "unit":"",
+    "description":"Original demand\/weather column label (preserved)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"t2m_min_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily minimum 2 m temperature (state aggregate)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"t2m_mean_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily mean 2 m temperature (state aggregate)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"t2m_max_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily maximum 2 m temperature (state aggregate)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"dewpoint_mean_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily mean 2 m dew point",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"utci_implausible",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"UTCI outside plausible range (masked)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"utci_mean_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily mean Universal Thermal Climate Index; implausible values -> NaN",
+    "missing_pct":2.3
+  },
+  {
+    "table":"weather_daily",
+    "column":"utci_max_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily maximum UTCI",
+    "missing_pct":2.3
+  },
+  {
+    "table":"weather_daily",
+    "column":"ssrd_mean",
+    "dtype":"float64",
+    "unit":"as supplied",
+    "description":"Mean surface solar radiation downwards (ERA5 convention J\/m2; unit not stated in file)",
+    "missing_pct":0.02
+  },
+  {
+    "table":"weather_daily",
+    "column":"ssrd_negative_clipped",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Negative radiation clipped to 0",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"cloud_cover_mean",
+    "dtype":"float64",
+    "unit":"fraction 0-1",
+    "description":"Mean total cloud cover",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"wind_u10_mean_ms",
+    "dtype":"float64",
+    "unit":"m\/s",
+    "description":"Mean 10 m eastward wind",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"wind_v10_mean_ms",
+    "dtype":"float64",
+    "unit":"m\/s",
+    "description":"Mean 10 m northward wind",
+    "missing_pct":0.0
+  },
+  {
+    "table":"weather_daily",
+    "column":"wind_speed_of_mean_ms",
+    "dtype":"float64",
+    "unit":"m\/s",
+    "description":"Speed of the mean wind vector (not the mean wind speed)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"date",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Observation day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"entity",
+    "dtype":"str",
+    "unit":"",
+    "description":"Original demand\/weather column label (preserved)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"entity_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"state_ut | non_state_entity | national_total",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"energy_met_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Daily energy met \/ electricity supplied, invalid values -> NaN",
+    "missing_pct":1.36
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"energy_met_mu_reported",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"As reported in the corrected file (before invalid-value masking)",
+    "missing_pct":1.36
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"energy_invalid_negative",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"energy_spike",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"energy_magnitude_typo",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"energy_corrected_vs_original",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_met_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Daily maximum power demand met",
+    "missing_pct":1.36
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_met_mw_reported",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"As reported in the corrected file",
+    "missing_pct":1.36
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_met_invalid_negative",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_met_spike",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_met_magnitude_typo",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_met_corrected_vs_original",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_unmet_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Daily peak unmet demand (shortfall), negatives -> NaN",
+    "missing_pct":1.44
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_unmet_mw_reported",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"As reported (may be negative)",
+    "missing_pct":1.37
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_unmet_invalid_negative",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_unmet_spike",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_unmet_magnitude_typo",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_unmet_corrected_vs_original",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Quality flag (value kept; flag only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Calendar year",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"month",
+    "dtype":"int32",
+    "unit":"1-12",
+    "description":"Calendar month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"season",
+    "dtype":"str",
+    "unit":"",
+    "description":"IMD season: Winter, Summer, Monsoon, Post-monsoon",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"fiscal_year",
+    "dtype":"int32",
+    "unit":"year",
+    "description":"Indian fiscal year starting 1 April (2023 = FY2023-24)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"days_in_month",
+    "dtype":"int32",
+    "unit":"days",
+    "description":"Calendar days in the month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"weekday",
+    "dtype":"int32",
+    "unit":"0-6",
+    "description":"Day of week (Monday = 0)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"is_weekend",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Saturday or Sunday",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"shortfall_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x unmet \/ (met + unmet) at peak; approximate",
+    "missing_pct":1.44
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"load_factor_inconsistent",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":"Load factor would exceed 100 % (inputs inconsistent; value masked)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"load_factor_pct",
+    "dtype":"float64",
+    "unit":"%",
+    "description":"100 x energy(MU)x1000 \/ (peak MW x 24 h); NaN where >100 % (inconsistent inputs)",
+    "missing_pct":2.18
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"t2m_min_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily minimum 2 m temperature (state aggregate)",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"t2m_mean_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily mean 2 m temperature (state aggregate)",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"t2m_max_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily maximum 2 m temperature (state aggregate)",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"dewpoint_mean_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily mean 2 m dew point",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"utci_implausible",
+    "dtype":"object",
+    "unit":"bool",
+    "description":"UTCI outside plausible range (masked)",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"utci_mean_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily mean Universal Thermal Climate Index; implausible values -> NaN",
+    "missing_pct":2.48
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"utci_max_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"Daily maximum UTCI",
+    "missing_pct":2.48
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"ssrd_mean",
+    "dtype":"float64",
+    "unit":"as supplied",
+    "description":"Mean surface solar radiation downwards (ERA5 convention J\/m2; unit not stated in file)",
+    "missing_pct":0.08
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"ssrd_negative_clipped",
+    "dtype":"object",
+    "unit":"bool",
+    "description":"Negative radiation clipped to 0",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"cloud_cover_mean",
+    "dtype":"float64",
+    "unit":"fraction 0-1",
+    "description":"Mean total cloud cover",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"wind_u10_mean_ms",
+    "dtype":"float64",
+    "unit":"m\/s",
+    "description":"Mean 10 m eastward wind",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"wind_v10_mean_ms",
+    "dtype":"float64",
+    "unit":"m\/s",
+    "description":"Mean 10 m northward wind",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"wind_speed_of_mean_ms",
+    "dtype":"float64",
+    "unit":"m\/s",
+    "description":"Speed of the mean wind vector (not the mean wind speed)",
+    "missing_pct":0.05
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"energy_detrended",
+    "dtype":"float64",
+    "unit":"ratio",
+    "description":"Energy \/ centred 365-day rolling mean (removes multi-year growth)",
+    "missing_pct":7.48
+  },
+  {
+    "table":"demand_weather_daily",
+    "column":"peak_detrended",
+    "dtype":"float64",
+    "unit":"ratio",
+    "description":"Peak \/ centred 365-day rolling mean",
+    "missing_pct":7.48
+  },
+  {
+    "table":"national_utci_daily",
+    "column":"date",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Observation day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"national_utci_daily",
+    "column":"utci_c",
+    "dtype":"float64",
+    "unit":"degC",
+    "description":"India weighted daily mean UTCI",
+    "missing_pct":0.0
+  },
+  {
+    "table":"national_utci_daily",
+    "column":"energy_met_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Daily energy met \/ electricity supplied, invalid values -> NaN",
+    "missing_pct":7.46
+  },
+  {
+    "table":"national_utci_daily",
+    "column":"peak_met_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Daily maximum power demand met",
+    "missing_pct":7.46
+  },
+  {
+    "table":"national_utci_daily",
+    "column":"peak_unmet_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"Daily peak unmet demand (shortfall), negatives -> NaN",
+    "missing_pct":7.8
+  },
+  {
+    "table":"national_utci_daily",
+    "column":"entity",
+    "dtype":"str",
+    "unit":"",
+    "description":"Original demand\/weather column label (preserved)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"national_utci_daily",
+    "column":"energy_detrended",
+    "dtype":"float64",
+    "unit":"ratio",
+    "description":"Energy \/ centred 365-day rolling mean (removes multi-year growth)",
+    "missing_pct":15.81
+  },
+  {
+    "table":"xcheck_national_monthly",
+    "column":"period",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Month start (monthly) or 1 January (yearly) of the observation",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_national_monthly",
+    "column":"gen_total_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - all sources",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_national_monthly",
+    "column":"gen_gwh_per_day",
+    "dtype":"float64",
+    "unit":"GWh\/day",
+    "description":"Ember monthly generation \/ days in month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_national_monthly",
+    "column":"energy_met_mu_per_day",
+    "dtype":"float64",
+    "unit":"MU\/day",
+    "description":"Mean daily energy met (demand file)",
+    "missing_pct":6.25
+  },
+  {
+    "table":"xcheck_national_monthly",
+    "column":"month_adequate",
+    "dtype":"bool",
+    "unit":"bool",
+    "description":">= 90 % of days present",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_national_monthly",
+    "column":"coverage_energy",
+    "dtype":"float64",
+    "unit":"fraction",
+    "description":"days_energy_valid \/ days_in_month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_national_monthly",
+    "column":"energy_met_to_generation",
+    "dtype":"float64",
+    "unit":"ratio",
+    "description":"energy met per day \/ generation per day (1 MU = 1 GWh)",
+    "missing_pct":6.25
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"period",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"Month start (monthly) or 1 January (yearly) of the observation",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"gen_total_gwh",
+    "dtype":"float64",
+    "unit":"GWh",
+    "description":"Electricity generation - all sources",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"gen_gwh_per_day",
+    "dtype":"float64",
+    "unit":"GWh\/day",
+    "description":"Ember monthly generation \/ days in month",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"energy_mu_per_day",
+    "dtype":"float64",
+    "unit":"MU\/day",
+    "description":"Mean daily energy over valid days; NaN if coverage < 90 %",
+    "missing_pct":7.34
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"adequate",
+    "dtype":"bool",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"n_entities",
+    "dtype":"int64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"xcheck_state_monthly",
+    "column":"gen_to_energy_met",
+    "dtype":"float64",
+    "unit":"ratio",
+    "description":"generation per day \/ energy met per day (context proxy)",
+    "missing_pct":7.34
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"report_date",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"CEA reporting date",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"monitored_capacity_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"CEA monitored capacity (conventional plants only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"today_program_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Programmed generation on the day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"today_actual_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Generation on the reporting day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"fytd_program_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Programmed generation FY to date",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"fytd_actual_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Generation 1 April to reporting date",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"coal_stock_days",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":64.76
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"outage_mw",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"region",
+    "dtype":"str",
+    "unit":"",
+    "description":"CEA operating region",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"state_raw",
+    "dtype":"str",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"state",
+    "dtype":"str",
+    "unit":"",
+    "description":"Canonical state\/UT name (Ember spelling); also 'India Total'\/'Others' in Ember tables",
+    "missing_pct":0.92
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"sector",
+    "dtype":"str",
+    "unit":"",
+    "description":"Central \/ State \/ Pvt",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"plant_type",
+    "dtype":"str",
+    "unit":"",
+    "description":"Thermal, hydro, nuclear, gas turbine, diesel",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr2_stations",
+    "column":"station",
+    "dtype":"str",
+    "unit":"",
+    "description":"Power station name",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"report_date",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"CEA reporting date",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"region",
+    "dtype":"str",
+    "unit":"",
+    "description":"CEA operating region",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"monitored_capacity_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"CEA monitored capacity (conventional plants only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"planned_maintenance_mw",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"forced_outage_mw",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"other_reasons_mw",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"under_maintenance_mw",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr3_regions",
+    "column":"capacity_online_mw",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"report_date",
+    "dtype":"datetime64[us]",
+    "unit":"date",
+    "description":"CEA reporting date",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"particulars",
+    "dtype":"str",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"monitored_capacity_mw",
+    "dtype":"float64",
+    "unit":"MW",
+    "description":"CEA monitored capacity (conventional plants only)",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"today_program_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Programmed generation on the day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"today_actual_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Generation on the reporting day",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"month_program_mu",
+    "dtype":"float64",
+    "unit":"",
+    "description":"",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"month_actual_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Generation in the current month to date",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"fytd_program_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Programmed generation FY to date",
+    "missing_pct":0.0
+  },
+  {
+    "table":"cea_dgr17_fuel",
+    "column":"fytd_actual_mu",
+    "dtype":"float64",
+    "unit":"MU",
+    "description":"Generation 1 April to reporting date",
+    "missing_pct":0.0
+  }
+]

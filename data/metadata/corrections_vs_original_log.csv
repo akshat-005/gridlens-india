@@ -1,0 +1,363 @@
+date,entity,value_original,value_corrected,metric
+2014-05-26,Andhra Pradesh,182.5,231.36666666666667,energy_met_mu
+2014-05-27,Andhra Pradesh,227.4,235.4333333333333,energy_met_mu
+2014-06-02,Andhra Pradesh,106.9,170.9,energy_met_mu
+2016-07-11,Andhra Pradesh,192.8,137.93333333333334,energy_met_mu
+2016-07-12,Andhra Pradesh,145.8,144.56666666666666,energy_met_mu
+2016-07-18,Andhra Pradesh,195.0,144.1,energy_met_mu
+2016-07-19,Andhra Pradesh,138.4,142.0,energy_met_mu
+2022-10-03,Andhra Pradesh,224.4,179.65,energy_met_mu
+2014-11-25,Arunachal Pradesh,101.0,1.8,energy_met_mu
+2014-11-26,Arunachal Pradesh,1.9,1.8,energy_met_mu
+2014-11-25,Assam,1190.0,20.4,energy_met_mu
+2014-11-26,Assam,21.3,20.2,energy_met_mu
+2018-05-14,Bihar,54.0,83.1,energy_met_mu
+2021-05-27,Bihar,49.3,69.15,energy_met_mu
+2014-09-19,Chhattisgarh,93.8,65.76666666666667,energy_met_mu
+2014-09-20,Chhattisgarh,63.7,64.33333333333333,energy_met_mu
+2014-09-25,Chhattisgarh,30.1,73.06666666666666,energy_met_mu
+2014-09-26,Chhattisgarh,73.2,73.93333333333334,energy_met_mu
+2015-01-19,Chhattisgarh,26.1,66.8,energy_met_mu
+2015-01-20,Chhattisgarh,67.8,67.7,energy_met_mu
+2019-06-01,Chhattisgarh,3.8,85.96666666666665,energy_met_mu
+2019-06-02,Chhattisgarh,88.5,85.73333333333333,energy_met_mu
+2020-08-31,Chhattisgarh,82.9,72.0,energy_met_mu
+2013-08-15,Dadra and Nagar Haveli,9.7,14.6,energy_met_mu
+2013-08-26,Dadra and Nagar Haveli,6.0,15.1,energy_met_mu
+2013-08-27,Dadra and Nagar Haveli,15.2,15.1,energy_met_mu
+2014-03-16,Dadra and Nagar Haveli,9.6,11.1,energy_met_mu
+2014-10-11,Dadra and Nagar Haveli,7.6,11.7,energy_met_mu
+2014-10-14,Dadra and Nagar Haveli,15.5,11.75,energy_met_mu
+2014-10-23,Dadra and Nagar Haveli,9.8,12.05,energy_met_mu
+2015-01-26,Dadra and Nagar Haveli,6.7,14.833333333333334,energy_met_mu
+2015-03-06,Dadra and Nagar Haveli,8.8,12.95,energy_met_mu
+2015-09-13,Dadra and Nagar Haveli,8.7,15.933333333333332,energy_met_mu
+2015-09-14,Dadra and Nagar Haveli,15.6,15.966666666666669,energy_met_mu
+2015-11-11,Dadra and Nagar Haveli,10.9,13.05,energy_met_mu
+2016-03-24,Dadra and Nagar Haveli,10.9,16.633333333333336,energy_met_mu
+2016-03-26,Dadra and Nagar Haveli,16.0,16.46666666666667,energy_met_mu
+2016-10-30,Dadra and Nagar Haveli,11.5,13.95,energy_met_mu
+2017-03-13,Dadra and Nagar Haveli,10.6,14.25,energy_met_mu
+2017-10-19,Dadra and Nagar Haveli,11.6,14.05,energy_met_mu
+2017-12-16,Dadra and Nagar Haveli,11.6,17.366666666666664,energy_met_mu
+2017-12-17,Dadra and Nagar Haveli,17.1,17.333333333333332,energy_met_mu
+2018-03-02,Dadra and Nagar Haveli,11.3,15.1,energy_met_mu
+2018-11-03,Dadra and Nagar Haveli,5.4,10.45,energy_met_mu
+2018-11-05,Dadra and Nagar Haveli,15.7,10.2,energy_met_mu
+2018-11-07,Dadra and Nagar Haveli,9.5,11.75,energy_met_mu
+2019-03-21,Dadra and Nagar Haveli,12.1,16.1,energy_met_mu
+2019-10-27,Dadra and Nagar Haveli,12.0,14.3,energy_met_mu
+2020-03-10,Dadra and Nagar Haveli,12.5,16.35,energy_met_mu
+2020-03-22,Dadra and Nagar Haveli,13.5,16.95,energy_met_mu
+2020-03-25,Dadra and Nagar Haveli,3.2,7.550000000000001,energy_met_mu
+2020-11-14,Dadra and Nagar Haveli,12.6,14.9,energy_met_mu
+2021-03-29,Dadra and Nagar Haveli,13.7,17.55,energy_met_mu
+2021-10-05,Dadra and Nagar Haveli,14.5,19.366666666666667,energy_met_mu
+2021-10-06,Dadra and Nagar Haveli,19.6,19.133333333333333,energy_met_mu
+2021-11-04,Dadra and Nagar Haveli,13.6,15.85,energy_met_mu
+2022-03-18,Dadra and Nagar Haveli,13.4,18.15,energy_met_mu
+2013-08-26,Daman and Diu,15.3,5.9,energy_met_mu
+2013-08-27,Daman and Diu,6.2,6.1000000000000005,energy_met_mu
+2017-09-23,Daman and Diu,3.6,7.05,energy_met_mu
+2018-03-02,Daman and Diu,3.8,6.15,energy_met_mu
+2020-03-22,Daman and Diu,3.6,6.300000000000001,energy_met_mu
+2022-03-18,Daman and Diu,4.5,6.9,energy_met_mu
+2016-10-01,Delhi,107.5,102.7,energy_met_mu
+2014-04-20,Goa,0.4,8.933333333333334,energy_met_mu
+2021-05-16,Goa,3.8,7.25,energy_met_mu
+2023-03-15,Goa,0.0,13.933333333333332,energy_met_mu
+2023-03-16,Goa,13.9,13.666666666666666,energy_met_mu
+2015-01-19,Gujarat,53.1,249.4,energy_met_mu
+2015-01-20,Gujarat,256.9,248.8,energy_met_mu
+2016-10-01,Gujarat,320.4,302.2,energy_met_mu
+2021-05-18,Gujarat,179.3,247.2,energy_met_mu
+2023-01-14,Gujarat,292.1,352.6,energy_met_mu
+2024-01-14,Gujarat,325.4,391.25,energy_met_mu
+2020-07-05,Haryana,131.1,207.9,energy_met_mu
+2023-06-25,Haryana,176.0,222.55,energy_met_mu
+2014-09-26,Himachal Pradesh,9.7,18.450000000000003,energy_met_mu
+2016-09-02,Himachal Pradesh,47.7,24.5,energy_met_mu
+2016-09-03,Himachal Pradesh,25.9,25.0,energy_met_mu
+2017-04-11,Himachal Pradesh,144.9,24.3,energy_met_mu
+2017-04-12,Himachal Pradesh,24.9,24.7,energy_met_mu
+2018-04-08,Himachal Pradesh,49.9,26.73333333333333,energy_met_mu
+2018-04-09,Himachal Pradesh,23.5,28.266666666666666,energy_met_mu
+2019-05-22,Himachal Pradesh,13.1,29.066666666666663,energy_met_mu
+2019-05-23,Himachal Pradesh,29.4,28.933333333333334,energy_met_mu
+2021-07-16,Himachal Pradesh,47.1,29.166666666666668,energy_met_mu
+2021-07-17,Himachal Pradesh,32.2,28.73333333333333,energy_met_mu
+2018-02-11,Jammu and Kashmir,20.2,38.55,energy_met_mu
+2019-02-07,Jammu and Kashmir,29.2,43.45,energy_met_mu
+2019-11-07,Jammu and Kashmir,17.8,29.5,energy_met_mu
+2021-01-07,Jammu and Kashmir,48.2,40.6,energy_met_mu
+2022-02-23,Jammu and Kashmir,35.4,53.05,energy_met_mu
+2013-10-13,Jharkhand,8.4,14.4,energy_met_mu
+2016-01-25,Jharkhand,17.2,25.700000000000003,energy_met_mu
+2022-08-20,Jharkhand,18.9,28.35,energy_met_mu
+2014-12-13,Madhya Pradesh,139.5,168.05,energy_met_mu
+2015-01-01,Madhya Pradesh,109.8,143.15,energy_met_mu
+2015-01-19,Madhya Pradesh,89.0,182.4,energy_met_mu
+2015-01-20,Madhya Pradesh,183.9,185.0,energy_met_mu
+2015-02-15,Madhya Pradesh,234.9,175.76666666666665,energy_met_mu
+2015-02-16,Madhya Pradesh,177.1,178.33333333333334,energy_met_mu
+2015-03-01,Madhya Pradesh,107.5,143.05,energy_met_mu
+2015-09-17,Madhya Pradesh,156.8,180.85,energy_met_mu
+2018-02-25,Madhya Pradesh,251.4,198.83333333333331,energy_met_mu
+2018-02-26,Madhya Pradesh,195.3,198.5666666666667,energy_met_mu
+2018-03-04,Madhya Pradesh,255.5,186.0666666666667,energy_met_mu
+2018-03-05,Madhya Pradesh,187.1,187.4333333333333,energy_met_mu
+2021-12-28,Madhya Pradesh,242.0,270.75,energy_met_mu
+2023-11-27,Madhya Pradesh,224.1,266.85,energy_met_mu
+2015-01-19,Maharashtra,104.0,363.1000000000001,energy_met_mu
+2015-01-20,Maharashtra,370.5,366.6000000000001,energy_met_mu
+2023-03-07,Maharashtra,454.0,533.8499999999999,energy_met_mu
+2014-11-25,Manipur,131.0,2.333333333333333,energy_met_mu
+2014-11-26,Manipur,2.3,2.3666666666666667,energy_met_mu
+2014-11-25,Meghalaya,287.0,4.733333333333333,energy_met_mu
+2014-11-26,Meghalaya,5.0,4.766666666666667,energy_met_mu
+2014-11-25,Mizoram,72.0,1.1333333333333335,energy_met_mu
+2014-11-26,Mizoram,1.2,1.1666666666666667,energy_met_mu
+2014-11-25,Nagaland,115.0,2.1333333333333333,energy_met_mu
+2014-11-26,Nagaland,2.2,2.2666666666666666,energy_met_mu
+2013-10-12,Odisha,34.3,38.35,energy_met_mu
+2019-05-03,Odisha,51.1,71.75,energy_met_mu
+2017-05-02,Puducherry,0.0,6.7,energy_met_mu
+2017-05-03,Puducherry,7.7,7.1000000000000005,energy_met_mu
+2020-11-27,Puducherry,6.2,4.55,energy_met_mu
+2016-05-27,Punjab,155.5,148.70000000000002,energy_met_mu
+2016-10-01,Punjab,179.1,177.0666666666667,energy_met_mu
+2020-07-05,Punjab,185.4,262.1,energy_met_mu
+2020-07-12,Punjab,125.6,210.95,energy_met_mu
+2021-07-20,Punjab,206.7,244.5,energy_met_mu
+2022-07-21,Punjab,183.5,234.6,energy_met_mu
+2023-07-05,Punjab,230.4,261.5,energy_met_mu
+2015-03-01,Rajasthan,136.6,167.25,energy_met_mu
+2020-03-06,Rajasthan,153.3,204.75,energy_met_mu
+2015-05-26,Sikkim,3.3,1.2666666666666666,energy_met_mu
+2015-05-27,Sikkim,1.5,1.2333333333333334,energy_met_mu
+2014-06-03,Telangana,40.3,137.56666666666666,energy_met_mu
+2014-06-04,Telangana,117.4,131.4333333333333,energy_met_mu
+2020-09-15,Telangana,140.4,179.5,energy_met_mu
+2022-10-03,Telangana,264.0,203.4,energy_met_mu
+2023-09-03,Telangana,202.3,231.4,energy_met_mu
+2014-11-25,Tripura,182.0,3.0666666666666664,energy_met_mu
+2014-11-26,Tripura,2.7,3.233333333333333,energy_met_mu
+2024-04-05,Tripura,8.9,4.75,energy_met_mu
+2020-09-24,Uttar Pradesh,349.7,424.45,energy_met_mu
+2022-06-30,Uttar Pradesh,357.3,444.9,energy_met_mu
+2014-09-05,Uttarakhand,16.1,36.06666666666666,energy_met_mu
+2014-09-06,Uttarakhand,35.2,35.23333333333333,energy_met_mu
+2015-09-25,Uttarakhand,36.4,26.35,energy_met_mu
+2015-10-04,Uttarakhand,34.8,26.75,energy_met_mu
+2017-12-08,Uttarakhand,74.3,34.233333333333334,energy_met_mu
+2017-12-09,Uttarakhand,34.9,33.36666666666667,energy_met_mu
+2020-05-20,West Bengal,75.1,99.85,energy_met_mu
+2014-07-27,AMNSIL,11.0,6.45,energy_met_mu
+2018-08-29,AMNSIL,0.0,11.166666666666666,energy_met_mu
+2018-08-30,AMNSIL,11.1,11.233333333333334,energy_met_mu
+2019-03-01,AMNSIL,5.4,9.15,energy_met_mu
+2019-04-07,AMNSIL,6.4,9.7,energy_met_mu
+2020-05-11,AMNSIL,12.8,8.4,energy_met_mu
+2013-10-13,Damodar Valley Corporation,38.5,47.85,energy_met_mu
+2014-11-25,Total,4857.700000000001,2802.933333333333,energy_met_mu
+2014-11-26,Total,2833.2999999999997,2817.4666666666667,energy_met_mu
+2014-06-02,Andhra Pradesh,4796.0,8077.0,peak_met_mw
+2014-09-29,Andhra Pradesh,0.0,6094.0,peak_met_mw
+2014-09-30,Andhra Pradesh,6257.0,6258.0,peak_met_mw
+2016-06-29,Andhra Pradesh,116.0,5502.333333333333,peak_met_mw
+2016-06-30,Andhra Pradesh,5518.0,5541.666666666667,peak_met_mw
+2016-07-22,Andhra Pradesh,140.0,6114.333333333333,peak_met_mw
+2016-07-23,Andhra Pradesh,6013.0,6069.666666666667,peak_met_mw
+2022-06-06,Andhra Pradesh,8509.0,10556.5,peak_met_mw
+2023-03-17,Andhra Pradesh,9491.0,10761.0,peak_met_mw
+2021-03-22,Arunachal Pradesh,210.0,124.33333333333331,peak_met_mw
+2021-03-23,Arunachal Pradesh,128.0,128.66666666666666,peak_met_mw
+2022-01-19,Arunachal Pradesh,215.0,149.5,peak_met_mw
+2020-09-24,Bihar,4275.0,5194.5,peak_met_mw
+2021-05-28,Bihar,3087.0,4832.333333333333,peak_met_mw
+2021-05-29,Bihar,4881.0,5180.666666666667,peak_met_mw
+2021-10-28,Bihar,4691.0,5295.5,peak_met_mw
+2022-01-09,Bihar,4761.0,5484.0,peak_met_mw
+2022-02-03,Bihar,5124.0,5393.5,peak_met_mw
+2013-07-29,Chandigarh,799.0,290.3333333333333,peak_met_mw
+2013-07-30,Chandigarh,249.0,304.6666666666667,peak_met_mw
+2018-05-08,Chandigarh,480.0,226.33333333333331,peak_met_mw
+2018-05-09,Chandigarh,212.0,227.66666666666663,peak_met_mw
+2018-09-20,Chandigarh,611.0,233.0,peak_met_mw
+2018-09-21,Chandigarh,254.0,212.0,peak_met_mw
+2019-10-05,Chandigarh,188.0,265.5,peak_met_mw
+2013-10-13,Chhattisgarh,227.0,2541.0,peak_met_mw
+2013-10-14,Chhattisgarh,2201.0,2581.0,peak_met_mw
+2014-07-21,Chhattisgarh,1367.0,2473.5,peak_met_mw
+2014-07-28,Chhattisgarh,0.0,2835.0,peak_met_mw
+2014-07-29,Chhattisgarh,2796.0,2829.0,peak_met_mw
+2013-08-26,Dadra and Nagar Haveli,262.0,631.3333333333334,peak_met_mw
+2013-08-27,Dadra and Nagar Haveli,648.0,637.6666666666666,peak_met_mw
+2013-11-03,Dadra and Nagar Haveli,55.0,574.0,peak_met_mw
+2013-11-04,Dadra and Nagar Haveli,433.0,557.0,peak_met_mw
+2013-11-21,Dadra and Nagar Haveli,363.0,629.0,peak_met_mw
+2013-11-22,Dadra and Nagar Haveli,633.0,624.0,peak_met_mw
+2014-01-15,Dadra and Nagar Haveli,6212.0,610.6666666666666,peak_met_mw
+2014-01-16,Dadra and Nagar Haveli,646.0,619.3333333333334,peak_met_mw
+2014-07-28,Dadra and Nagar Haveli,266.0,643.3333333333334,peak_met_mw
+2014-07-29,Dadra and Nagar Haveli,644.0,629.6666666666666,peak_met_mw
+2014-08-03,Dadra and Nagar Haveli,344.0,534.0,peak_met_mw
+2014-08-04,Dadra and Nagar Haveli,659.0,465.0,peak_met_mw
+2014-08-05,Dadra and Nagar Haveli,376.0,396.0,peak_met_mw
+2014-08-07,Dadra and Nagar Haveli,664.0,494.0,peak_met_mw
+2014-10-23,Dadra and Nagar Haveli,363.0,546.0,peak_met_mw
+2015-09-17,Dadra and Nagar Haveli,385.0,704.6666666666666,peak_met_mw
+2015-09-18,Dadra and Nagar Haveli,671.0,694.3333333333334,peak_met_mw
+2020-03-25,Dadra and Nagar Haveli,266.0,364.0,peak_met_mw
+2020-07-06,Dadra and Nagar Haveli,861.0,558.6666666666666,peak_met_mw
+2020-07-07,Dadra and Nagar Haveli,583.0,576.3333333333334,peak_met_mw
+2013-08-26,Daman and Diu,660.0,252.66666666666663,peak_met_mw
+2013-08-27,Daman and Diu,271.0,258.3333333333333,peak_met_mw
+2014-07-28,Daman and Diu,15578.0,261.6666666666667,peak_met_mw
+2014-07-29,Daman and Diu,241.0,255.33333333333331,peak_met_mw
+2014-08-03,Daman and Diu,620.0,362.0,peak_met_mw
+2014-08-04,Daman and Diu,267.0,461.0,peak_met_mw
+2014-08-05,Daman and Diu,654.0,560.0,peak_met_mw
+2014-08-07,Daman and Diu,268.0,463.5,peak_met_mw
+2015-09-17,Daman and Diu,715.0,287.0,peak_met_mw
+2015-09-18,Daman and Diu,294.0,273.0,peak_met_mw
+2017-09-23,Daman and Diu,94.0,318.0,peak_met_mw
+2018-07-04,Daman and Diu,648.0,494.5,peak_met_mw
+2018-07-06,Daman and Diu,342.0,498.0,peak_met_mw
+2016-10-01,Delhi,5104.0,5105.666666666667,peak_met_mw
+2014-04-26,Goa,741.0,467.3333333333333,peak_met_mw
+2014-04-27,Goa,391.0,446.6666666666667,peak_met_mw
+2014-07-28,Goa,678.0,392.0,peak_met_mw
+2014-07-29,Goa,366.0,388.0,peak_met_mw
+2019-01-11,Goa,46.0,452.0,peak_met_mw
+2019-01-12,Goa,458.0,455.0,peak_met_mw
+2019-03-10,Goa,52.0,494.6666666666667,peak_met_mw
+2019-03-11,Goa,440.0,467.3333333333333,peak_met_mw
+2020-08-13,Goa,64.0,368.3333333333333,peak_met_mw
+2020-08-14,Goa,409.0,345.6666666666667,peak_met_mw
+2013-04-09,Gujarat,111412.0,11437.666666666666,peak_met_mw
+2013-04-10,Gujarat,11289.0,11442.333333333334,peak_met_mw
+2013-05-19,Gujarat,111539.0,11766.0,peak_met_mw
+2013-05-20,Gujarat,11856.0,11692.0,peak_met_mw
+2013-10-14,Gujarat,99.35,9421.0,peak_met_mw
+2013-10-16,Gujarat,10272.0,10006.0,peak_met_mw
+2014-07-28,Gujarat,2798.0,9301.666666666666,peak_met_mw
+2014-07-29,Gujarat,9555.0,9290.333333333334,peak_met_mw
+2015-08-21,Himachal Pradesh,2061.0,1249.0,peak_met_mw
+2015-08-22,Himachal Pradesh,1256.0,1213.0,peak_met_mw
+2016-04-18,Himachal Pradesh,4056.0,1165.3333333333333,peak_met_mw
+2016-04-19,Himachal Pradesh,1215.0,1196.6666666666667,peak_met_mw
+2017-11-13,Himachal Pradesh,1456.0,1046.5,peak_met_mw
+2014-12-22,Jammu and Kashmir,3408.0,1910.6666666666667,peak_met_mw
+2014-12-23,Jammu and Kashmir,2040.0,1905.3333333333333,peak_met_mw
+2015-05-01,Jammu and Kashmir,3171.0,1815.3333333333333,peak_met_mw
+2015-05-03,Jammu and Kashmir,1870.0,1838.6666666666667,peak_met_mw
+2016-10-21,Jammu and Kashmir,4430.0,1773.6666666666667,peak_met_mw
+2016-10-22,Jammu and Kashmir,1767.0,1783.3333333333333,peak_met_mw
+2017-03-12,Jammu and Kashmir,2688.0,1697.5,peak_met_mw
+2018-04-01,Jammu and Kashmir,4401.0,1982.3333333333333,peak_met_mw
+2018-04-02,Jammu and Kashmir,1979.0,2041.6666666666667,peak_met_mw
+2023-06-29,Jammu and Kashmir,3636.0,2458.6666666666665,peak_met_mw
+2023-06-30,Jammu and Kashmir,2539.0,2458.333333333333,peak_met_mw
+2016-08-24,Jharkhand,2389.0,1053.0,peak_met_mw
+2016-08-25,Jharkhand,1002.0,1021.0,peak_met_mw
+2017-05-09,Jharkhand,2203.0,1103.0,peak_met_mw
+2017-05-10,Jharkhand,981.0,1116.0,peak_met_mw
+2017-10-17,Jharkhand,2753.0,1185.3333333333333,peak_met_mw
+2017-10-18,Jharkhand,1113.0,1177.6666666666667,peak_met_mw
+2014-04-07,Madhya Pradesh,70.0,7036.666666666667,peak_met_mw
+2014-07-28,Madhya Pradesh,9956.0,5770.666666666667,peak_met_mw
+2014-07-29,Madhya Pradesh,6211.0,6075.333333333333,peak_met_mw
+2014-12-13,Madhya Pradesh,6871.0,8595.0,peak_met_mw
+2015-01-01,Madhya Pradesh,5740.0,7544.0,peak_met_mw
+2015-03-01,Madhya Pradesh,5597.0,7462.0,peak_met_mw
+2017-12-15,Madhya Pradesh,12139.0,9505.333333333334,peak_met_mw
+2017-12-16,Madhya Pradesh,9281.0,9733.666666666666,peak_met_mw
+2017-12-22,Madhya Pradesh,9346.0,10752.0,peak_met_mw
+2017-12-26,Madhya Pradesh,12254.0,10727.5,peak_met_mw
+2021-12-28,Madhya Pradesh,11902.0,14092.0,peak_met_mw
+2023-11-27,Madhya Pradesh,11618.0,14186.0,peak_met_mw
+2014-07-28,Maharashtra,5733.0,15417.333333333334,peak_met_mw
+2014-07-29,Maharashtra,14969.0,15411.666666666666,peak_met_mw
+2016-04-20,Maharashtra,21.0,19884.33333333333,peak_met_mw
+2016-04-21,Maharashtra,19854.0,19561.666666666668,peak_met_mw
+2023-03-07,Maharashtra,21020.0,26436.5,peak_met_mw
+2017-04-13,Odisha,8386.0,4296.0,peak_met_mw
+2013-04-04,Puducherry,7.0,306.0,peak_met_mw
+2013-04-05,Puducherry,308.0,309.0,peak_met_mw
+2013-06-06,Puducherry,6.0,292.3333333333333,peak_met_mw
+2013-06-07,Puducherry,308.0,294.6666666666667,peak_met_mw
+2013-12-28,Puducherry,6.0,298.6666666666667,peak_met_mw
+2013-12-29,Puducherry,268.0,295.3333333333333,peak_met_mw
+2014-06-11,Puducherry,32.0,317.3333333333333,peak_met_mw
+2014-06-12,Puducherry,303.0,305.6666666666667,peak_met_mw
+2014-10-19,Puducherry,6.0,270.0,peak_met_mw
+2014-10-20,Puducherry,273.0,265.0,peak_met_mw
+2015-03-22,Puducherry,309.0,346.3333333333333,peak_met_mw
+2016-02-07,Puducherry,6.0,297.6666666666667,peak_met_mw
+2016-02-08,Puducherry,324.0,301.3333333333333,peak_met_mw
+2018-09-23,Punjab,4343.0,6676.0,peak_met_mw
+2020-07-12,Punjab,6726.0,10462.0,peak_met_mw
+2024-02-22,Punjab,14183.0,8377.0,peak_met_mw
+2024-02-23,Punjab,9390.0,8920.0,peak_met_mw
+2013-12-18,Rajasthan,4671.0,8986.0,peak_met_mw
+2013-12-19,Rajasthan,8730.0,9025.0,peak_met_mw
+2020-03-06,Rajasthan,8918.0,11424.5,peak_met_mw
+2023-01-29,Rajasthan,12881.0,14790.5,peak_met_mw
+2024-02-04,Rajasthan,7976.0,16977.333333333332,peak_met_mw
+2024-02-05,Rajasthan,15863.0,16856.666666666668,peak_met_mw
+2017-07-27,Sikkim,199.0,66.66666666666667,peak_met_mw
+2017-07-28,Sikkim,93.0,79.33333333333333,peak_met_mw
+2016-02-03,Tamil Nadu,0.0,13300.333333333334,peak_met_mw
+2016-02-04,Tamil Nadu,13289.0,13452.666666666666,peak_met_mw
+2021-11-10,Tamil Nadu,933.0,12229.666666666666,peak_met_mw
+2021-11-11,Tamil Nadu,10698.0,12277.333333333334,peak_met_mw
+2014-08-27,Telangana,3018.0,6060.5,peak_met_mw
+2020-08-10,Telangana,9325.0,10863.0,peak_met_mw
+2020-09-15,Telangana,6685.0,9008.0,peak_met_mw
+2023-09-03,Telangana,9604.0,12148.5,peak_met_mw
+2023-10-01,Telangana,236.0,12441.333333333334,peak_met_mw
+2023-10-02,Telangana,11861.0,12515.666666666666,peak_met_mw
+2024-03-28,Telangana,292.0,14054.333333333334,peak_met_mw
+2024-03-29,Telangana,14558.0,14126.666666666666,peak_met_mw
+2016-03-28,Tripura,159.0,311.0,peak_met_mw
+2023-11-17,Tripura,142.0,236.5,peak_met_mw
+2014-12-11,Uttar Pradesh,10710.0,13254.5,peak_met_mw
+2017-04-03,Uttar Pradesh,21504.0,13836.333333333334,peak_met_mw
+2017-04-04,Uttar Pradesh,14417.0,13505.666666666666,peak_met_mw
+2020-09-24,Uttar Pradesh,17701.0,22052.0,peak_met_mw
+2015-07-27,Uttarakhand,2634.0,1816.5,peak_met_mw
+2018-07-14,AMNSIL,11272.0,550.0,peak_met_mw
+2018-07-15,AMNSIL,541.0,544.0,peak_met_mw
+2018-08-23,AMNSIL,11258.0,522.6666666666666,peak_met_mw
+2018-08-24,AMNSIL,547.0,544.3333333333334,peak_met_mw
+2018-12-19,AMNSIL,10034.0,503.0,peak_met_mw
+2018-12-20,AMNSIL,502.0,490.0,peak_met_mw
+2019-04-21,AMNSIL,5804.0,309.0,peak_met_mw
+2019-04-22,AMNSIL,302.0,317.0,peak_met_mw
+2019-06-16,AMNSIL,6347.0,335.0,peak_met_mw
+2019-06-17,AMNSIL,305.0,324.0,peak_met_mw
+2019-09-02,AMNSIL,5656.0,339.3333333333333,peak_met_mw
+2019-09-03,AMNSIL,344.0,325.6666666666667,peak_met_mw
+2019-09-21,AMNSIL,5808.0,315.6666666666667,peak_met_mw
+2019-09-22,AMNSIL,314.0,304.3333333333333,peak_met_mw
+2019-11-07,AMNSIL,6946.0,336.0,peak_met_mw
+2019-11-08,AMNSIL,428.0,336.0,peak_met_mw
+2020-04-11,AMNSIL,3513.0,196.66666666666663,peak_met_mw
+2020-04-12,AMNSIL,199.0,202.33333333333331,peak_met_mw
+2013-10-25,Damodar Valley Corporation,2295.0,2757.0,peak_met_mw
+2014-01-10,Damodar Valley Corporation,3999.0,2747.0,peak_met_mw
+2014-01-11,Damodar Valley Corporation,2647.0,2790.0,peak_met_mw
+2016-03-28,Damodar Valley Corporation,4867.0,2404.6666666666665,peak_met_mw
+2016-03-29,Damodar Valley Corporation,2637.0,2540.333333333333,peak_met_mw
+2019-02-13,Damodar Valley Corporation,5422.0,3032.333333333333,peak_met_mw
+2019-02-14,Damodar Valley Corporation,3071.0,3044.6666666666665,peak_met_mw
+2020-04-27,Damodar Valley Corporation,3206.0,1683.0,peak_met_mw
+2020-04-28,Damodar Valley Corporation,1499.0,1803.0,peak_met_mw
+2020-10-27,Damodar Valley Corporation,3745.0,3212.0,peak_met_mw
+2021-03-10,Damodar Valley Corporation,4435.0,3120.6666666666665,peak_met_mw
+2021-03-11,Damodar Valley Corporation,3176.0,3132.333333333333,peak_met_mw
+2013-04-09,Total,222652.0,122704.0,peak_met_mw
+2013-04-10,Total,122080.0,122183.0,peak_met_mw
+2013-05-19,Total,225588.0,129653.0,peak_met_mw
+2013-05-20,Total,130726.0,130711.0,peak_met_mw

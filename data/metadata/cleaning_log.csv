@@ -1,0 +1,23 @@
+dataset,step,rows_before,rows_after,detail
+ember_monthly,parse dates,238200.0,238200,0 unparseable dates
+ember_monthly,drop duplicate keys,238200.0,238200,"0 duplicate (state, period, variable, unit) keys"
+ember_monthly,flag missing values,238200.0,238200,3513 NaN values kept as NaN (not zero)
+ember_monthly,pivot to wide (absolute units only),238200.0,3085,48 measure columns; '%' rows dropped and recomputed as sum/sum; hierarchy residual max 2.9e-11; India Total vs sum of states max 0.05
+ember_yearly,build year-start date,17214.0,17214,yearly rows keyed by calendar year
+ember_yearly,drop duplicate keys,17214.0,17214,"0 duplicate (state, period, variable, unit) keys"
+ember_yearly,flag missing values,17214.0,17214,159 NaN values kept as NaN (not zero)
+ember_yearly,pivot to wide (absolute units only),17214.0,223,48 measure columns; '%' rows dropped and recomputed as sum/sum; hierarchy residual max 0.05; India Total vs sum of states max 0.04
+energy_met_mu,parse dates,3955.0,3955,0 unparseable dates
+energy_met_mu,resolve repeated dates,3955.0,3900,43 exact duplicate rows dropped; 12 dates with conflicting values resolved by best Total-vs-components match (later row on ties)
+energy_met_mu,negative values -> NaN + flag,144300.0,144300,3 negative cells set to NaN in `value` (original kept in `value_reported`)
+energy_met_mu,spike screen (flag only),144300.0,144300,"33 spikes (robust z>8.0), 9 order-of-magnitude flags; none removed"
+peak_met_mw,parse dates,3955.0,3955,0 unparseable dates
+peak_met_mw,resolve repeated dates,3955.0,3900,43 exact duplicate rows dropped; 12 dates with conflicting values resolved by best Total-vs-components match (later row on ties)
+peak_met_mw,negative values -> NaN + flag,144300.0,144300,0 negative cells set to NaN in `value` (original kept in `value_reported`)
+peak_met_mw,spike screen (flag only),144300.0,144300,"44 spikes (robust z>8.0), 3 order-of-magnitude flags; none removed"
+peak_unmet_mw,parse dates,3955.0,3955,0 unparseable dates
+peak_unmet_mw,resolve repeated dates,3955.0,3900,47 exact duplicate rows dropped; 8 dates with conflicting values resolved by best Total-vs-components match (later row on ties)
+peak_unmet_mw,negative values -> NaN + flag,144300.0,144300,100 negative cells set to NaN in `value` (original kept in `value_reported`)
+peak_unmet_mw,spike screen (flag only),144300.0,144300,"713 spikes (robust z>8.0), 0 order-of-magnitude flags; none removed"
+weather_state_files,"restrict to >=2013, drop all-NaN rows, K->C",595944.0,148824,36 files; 221 implausible UTCI values -> NaN (all files combined)
+cea_dgr2,parse station hierarchy,,542,41 STATE/REGION TOTAL rows used only for validation (max residual 4.4e-11)

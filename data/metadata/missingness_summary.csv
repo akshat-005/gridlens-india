@@ -1,0 +1,15 @@
+dataset,field,cells,missing,missing_pct
+Ember monthly,Capacity [MW],45789,2649,5.785232261023389
+Ember monthly,Electricity generation [%],45789,810,1.7689838170739696
+Ember monthly,Electricity generation [GWh],48874,0,0.0
+Ember monthly,Power sector emissions [%],45789,0,0.0
+Ember monthly,Power sector emissions [gCO2/kWh],3085,54,1.7504051863857375
+Ember monthly,Power sector emissions [ktCO2],48874,0,0.0
+"Demand (cleaned, state/UT cells)",Energy met [MU],132600,1804,1.3604826546003015
+"Demand (cleaned, state/UT cells)",Peak met [MW],132600,1804,1.3604826546003015
+"Demand (cleaned, state/UT cells)",Peak unmet [MW],132600,1823,1.3748114630467572
+"Weather (state-day, >=2013)",t2m_mean_c,148824,0,0.0
+"Weather (state-day, >=2013)",utci_mean_c,148824,3425,2.301376122130839
+"Weather (state-day, >=2013)",ssrd_mean,148824,36,0.024189646831156264
+"Weather (state-day, >=2013)",cloud_cover_mean,148824,0,0.0
+"Weather (state-day, >=2013)",wind_speed_of_mean_ms,148824,0,0.0

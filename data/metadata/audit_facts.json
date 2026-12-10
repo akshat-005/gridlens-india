@@ -1,0 +1,1027 @@
+{
+  "ember": {
+    "monthly": {
+      "rows": 238200,
+      "columns": 13,
+      "period_min": "2019-01-01",
+      "period_max": "2025-11-01",
+      "n_periods": 83,
+      "geographies": 38,
+      "units": [
+        "%",
+        "GWh",
+        "MW",
+        "gCO2/kWh",
+        "ktCO2"
+      ],
+      "categories": [
+        "Capacity",
+        "Electricity generation",
+        "Power sector emissions"
+      ],
+      "variables": 18,
+      "missing_value_pct": 1.4748110831234258,
+      "duplicate_keys": 0,
+      "zero_values": 96432,
+      "negative_values": 0,
+      "hierarchy_residuals": {
+        "gen_total_gwh": 2.9103830456733704e-11,
+        "gen_clean_gwh": 7.275957614183426e-12,
+        "gen_renewables_gwh": 7.275957614183426e-12,
+        "gen_fossil_gwh": 1.4551915228366852e-11,
+        "gen_gas_other_fossil_gwh": 9.094947017729282e-13,
+        "gen_hydro_bio_other_gwh": 3.637978807091713e-12
+      },
+      "national_vs_states_max_abs_gwh": 0.04999999998835847,
+      "missing_by_category": [
+        {
+          "category": "Capacity",
+          "unit": "MW",
+          "missing_pct": 5.785232261023389
+        },
+        {
+          "category": "Electricity generation",
+          "unit": "%",
+          "missing_pct": 1.7689838170739696
+        },
+        {
+          "category": "Electricity generation",
+          "unit": "GWh",
+          "missing_pct": 0.0
+        },
+        {
+          "category": "Power sector emissions",
+          "unit": "%",
+          "missing_pct": 0.0
+        },
+        {
+          "category": "Power sector emissions",
+          "unit": "gCO2/kWh",
+          "missing_pct": 1.7504051863857375
+        },
+        {
+          "category": "Power sector emissions",
+          "unit": "ktCO2",
+          "missing_pct": 0.0
+        }
+      ],
+      "first_valid_capacity": "2019-03-01 00:00:00"
+    },
+    "yearly": {
+      "rows": 17214,
+      "columns": 13,
+      "period_min": "2019",
+      "period_max": "2024",
+      "n_periods": 6,
+      "geographies": 38,
+      "units": [
+        "%",
+        "GWh",
+        "MW",
+        "gCO2/kWh",
+        "ktCO2"
+      ],
+      "categories": [
+        "Capacity",
+        "Electricity generation",
+        "Power sector emissions"
+      ],
+      "variables": 18,
+      "missing_value_pct": 0.9236667828511677,
+      "duplicate_keys": 0,
+      "zero_values": 6659,
+      "negative_values": 0,
+      "hierarchy_residuals": {
+        "gen_total_gwh": 0.049999999813735485,
+        "gen_clean_gwh": 0.010000000009313226,
+        "gen_renewables_gwh": 0.02000000001862645,
+        "gen_fossil_gwh": 0.049999999813735485,
+        "gen_gas_other_fossil_gwh": 3.637978807091713e-12,
+        "gen_hydro_bio_other_gwh": 0.009999999980209395
+      },
+      "national_vs_states_max_abs_gwh": 0.0400000000372529,
+      "missing_by_category": [
+        {
+          "category": "Capacity",
+          "unit": "MW",
+          "missing_pct": 3.3544877606527654
+        },
+        {
+          "category": "Electricity generation",
+          "unit": "%",
+          "missing_pct": 1.3599274705349047
+        },
+        {
+          "category": "Electricity generation",
+          "unit": "GWh",
+          "missing_pct": 0.0
+        },
+        {
+          "category": "Power sector emissions",
+          "unit": "%",
+          "missing_pct": 0.0
+        },
+        {
+          "category": "Power sector emissions",
+          "unit": "gCO2/kWh",
+          "missing_pct": 1.345291479820628
+        },
+        {
+          "category": "Power sector emissions",
+          "unit": "ktCO2",
+          "missing_pct": 0.0
+        }
+      ],
+      "first_valid_capacity": "2019-01-01 00:00:00"
+    },
+    "others_placeholder": {
+      "periods": 44,
+      "last": "2022-08-01",
+      "total_generation_all_zero": true
+    },
+    "ladakh_first_period": "2021-07-01",
+    "monthly_vs_yearly_max_abs_gwh": 0.0400000000372529,
+    "capacity_first_valid": "2019-03-01",
+    "other_renewables_capacity_last_valid": "2022-08-01"
+  },
+  "demand": {
+    "energy_met_mu": {
+      "file": "corrected_daily_energy_met_MU.csv",
+      "rows": 3955,
+      "columns": 40,
+      "date_min": "2013-01-01",
+      "date_max": "2024-04-28",
+      "unique_dates": 3900,
+      "calendar_days": 4136,
+      "missing_calendar_days": 236,
+      "duplicate_dates": 55,
+      "exact_duplicate_rows": 43,
+      "conflicting_duplicate_dates": 12,
+      "empty_columns": [
+        "Andaman and Nicobar Islands",
+        "Lakshadweep"
+      ],
+      "n_entities": 39,
+      "missing_value_pct_state_cols": 1.3386711616800113,
+      "negative_cells": 3,
+      "total_vs_sum_within_1": 79.87357774968395,
+      "total_gt_sum_days": 717,
+      "total_lt_sum_days": 79,
+      "total_minus_sum_median_when_gt": 43.600000000000364,
+      "mean_total": 3464.726042983565,
+      "mean_sum_of_components": 3458.3414664981037,
+      "total_vs_sum_max_abs": 589.5,
+      "total_vs_sum_worst_date": "2015-01-19",
+      "gap_runs_over_3_days": [
+        [
+          "2013-01-08",
+          "2013-03-30",
+          82
+        ],
+        [
+          "2014-01-01",
+          "2014-01-07",
+          7
+        ],
+        [
+          "2017-02-11",
+          "2017-02-19",
+          9
+        ],
+        [
+          "2017-03-17",
+          "2017-03-23",
+          7
+        ],
+        [
+          "2018-08-18",
+          "2018-08-22",
+          5
+        ],
+        [
+          "2020-08-02",
+          "2020-08-05",
+          4
+        ],
+        [
+          "2020-08-24",
+          "2020-08-29",
+          6
+        ],
+        [
+          "2020-09-11",
+          "2020-09-14",
+          4
+        ],
+        [
+          "2020-09-17",
+          "2020-09-23",
+          7
+        ],
+        [
+          "2021-05-31",
+          "2021-06-03",
+          4
+        ]
+      ],
+      "corrections_vs_original": 162,
+      "flags_spike": 33,
+      "flags_negative": 3
+    },
+    "peak_met_mw": {
+      "file": "corrected_peak_met_MW.csv",
+      "rows": 3955,
+      "columns": 40,
+      "date_min": "2013-01-01",
+      "date_max": "2024-04-28",
+      "unique_dates": 3900,
+      "calendar_days": 4136,
+      "missing_calendar_days": 236,
+      "duplicate_dates": 55,
+      "exact_duplicate_rows": 43,
+      "conflicting_duplicate_dates": 12,
+      "empty_columns": [
+        "Andaman and Nicobar Islands",
+        "Lakshadweep"
+      ],
+      "n_entities": 39,
+      "missing_value_pct_state_cols": 1.3386711616800113,
+      "negative_cells": 0,
+      "total_vs_sum_within_1": 78.48293299620734,
+      "total_gt_sum_days": 763,
+      "total_lt_sum_days": 88,
+      "total_minus_sum_median_when_gt": 1905.0,
+      "mean_total": 167834.28643590392,
+      "mean_sum_of_components": 167549.24968495575,
+      "total_vs_sum_max_abs": 19863.333333333314,
+      "total_vs_sum_worst_date": "2016-04-20",
+      "gap_runs_over_3_days": [
+        [
+          "2013-01-08",
+          "2013-03-30",
+          82
+        ],
+        [
+          "2014-01-01",
+          "2014-01-07",
+          7
+        ],
+        [
+          "2017-02-11",
+          "2017-02-19",
+          9
+        ],
+        [
+          "2017-03-17",
+          "2017-03-23",
+          7
+        ],
+        [
+          "2018-08-18",
+          "2018-08-22",
+          5
+        ],
+        [
+          "2020-08-02",
+          "2020-08-05",
+          4
+        ],
+        [
+          "2020-08-24",
+          "2020-08-29",
+          6
+        ],
+        [
+          "2020-09-11",
+          "2020-09-14",
+          4
+        ],
+        [
+          "2020-09-17",
+          "2020-09-23",
+          7
+        ],
+        [
+          "2021-05-31",
+          "2021-06-03",
+          4
+        ]
+      ],
+      "corrections_vs_original": 200,
+      "flags_spike": 44,
+      "flags_negative": 0
+    },
+    "peak_unmet_mw": {
+      "file": "peak_unmet_MW.csv",
+      "rows": 3955,
+      "columns": 40,
+      "date_min": "2013-01-01",
+      "date_max": "2024-04-28",
+      "unique_dates": 3900,
+      "calendar_days": 4136,
+      "missing_calendar_days": 236,
+      "duplicate_dates": 55,
+      "exact_duplicate_rows": 47,
+      "conflicting_duplicate_dates": 8,
+      "empty_columns": [
+        "Andaman and Nicobar Islands",
+        "Lakshadweep"
+      ],
+      "n_entities": 39,
+      "missing_value_pct_state_cols": 1.3520157325467062,
+      "negative_cells": 100,
+      "total_vs_sum_within_1": 99.89886219974716,
+      "total_gt_sum_days": 0,
+      "total_lt_sum_days": 0,
+      "total_minus_sum_median_when_gt": NaN,
+      "mean_total": 1977.3530751708429,
+      "mean_sum_of_components": 1976.7916561314792,
+      "total_vs_sum_max_abs": 0.0,
+      "total_vs_sum_worst_date": "2013-01-01",
+      "gap_runs_over_3_days": [
+        [
+          "2013-01-08",
+          "2013-03-30",
+          82
+        ],
+        [
+          "2014-01-01",
+          "2014-01-07",
+          7
+        ],
+        [
+          "2017-02-11",
+          "2017-02-19",
+          9
+        ],
+        [
+          "2017-03-17",
+          "2017-03-23",
+          7
+        ],
+        [
+          "2018-08-18",
+          "2018-08-22",
+          5
+        ],
+        [
+          "2020-08-02",
+          "2020-08-05",
+          4
+        ],
+        [
+          "2020-08-24",
+          "2020-08-29",
+          6
+        ],
+        [
+          "2020-09-11",
+          "2020-09-14",
+          4
+        ],
+        [
+          "2020-09-17",
+          "2020-09-23",
+          7
+        ],
+        [
+          "2021-05-31",
+          "2021-06-03",
+          4
+        ]
+      ],
+      "corrections_vs_original": 0,
+      "flags_spike": 713,
+      "flags_negative": 100
+    },
+    "telangana_first_valid": "2014-06-02",
+    "dnh_last_valid": "2022-05-31",
+    "magnitude_check": {
+      "mean_daily_energy_mu": 3469.278333333333,
+      "annualised_bu_2019": 1294.8031174033147,
+      "max_peak_met_mw": 249623.0,
+      "max_peak_met_date": "2023-09-01",
+      "median_load_factor_pct": 86.81072427219604,
+      "load_factor_gt_100_days": 1,
+      "median_shortfall_pct": 0.48441080701243733
+    }
+  },
+  "weather": {
+    "files": [
+      {
+        "file": "Andaman_and_Nicobar.csv",
+        "entity": "Andaman and Nicobar Islands",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 2,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 27.05462304899416,
+        "temp_max_c": 31.65276
+      },
+      {
+        "file": "Andhra_Pradesh.csv",
+        "entity": "Andhra Pradesh",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 27.397517381743512,
+        "temp_max_c": 41.757600000000025
+      },
+      {
+        "file": "Arunachal_Pradesh.csv",
+        "entity": "Arunachal Pradesh",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 12.75727729837494,
+        "temp_max_c": 26.886300000000006
+      },
+      {
+        "file": "Assam.csv",
+        "entity": "Assam",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 23.506861470428348,
+        "temp_max_c": 37.15832
+      },
+      {
+        "file": "Bihar.csv",
+        "entity": "Bihar",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.478178049900343,
+        "temp_max_c": 44.75613000000004
+      },
+      {
+        "file": "Chandigarh.csv",
+        "entity": "Chandigarh",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 23.3320029118589,
+        "temp_max_c": 45.6841
+      },
+      {
+        "file": "Chhattisgarh.csv",
+        "entity": "Chhattisgarh",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.596117326164464,
+        "temp_max_c": 44.51580000000001
+      },
+      {
+        "file": "Dadra_and_Nagar_Haveli.csv",
+        "entity": "Dadra and Nagar Haveli",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 26.317814292877447,
+        "temp_max_c": 41.428800000000024
+      },
+      {
+        "file": "Daman_and_Diu.csv",
+        "entity": "Daman and Diu",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 26.317814292877447,
+        "temp_max_c": 41.428800000000024
+      },
+      {
+        "file": "Goa.csv",
+        "entity": "Goa",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.426399299220705,
+        "temp_max_c": 36.78393
+      },
+      {
+        "file": "Gujarat.csv",
+        "entity": "Gujarat",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 27.009878906542646,
+        "temp_max_c": 42.76064000000002
+      },
+      {
+        "file": "Haryana.csv",
+        "entity": "Haryana",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 24.642495412311987,
+        "temp_max_c": 46.20300000000003
+      },
+      {
+        "file": "Himachal_Pradesh.csv",
+        "entity": "Himachal Pradesh",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 4.92555906421799,
+        "temp_max_c": 23.540830000000028
+      },
+      {
+        "file": "Jammu_and_Kashmir.csv",
+        "entity": "Jammu and Kashmir",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 1196,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": -2.186331713284578,
+        "temp_max_c": 21.637500000000045
+      },
+      {
+        "file": "Jharkhand.csv",
+        "entity": "Jharkhand",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 24.620652813991445,
+        "temp_max_c": 43.01986000000005
+      },
+      {
+        "file": "Karnataka.csv",
+        "entity": "Karnataka",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.39828524074188,
+        "temp_max_c": 38.87206000000003
+      },
+      {
+        "file": "Kerala.csv",
+        "entity": "Kerala",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.735520173986608,
+        "temp_max_c": 36.035420000000045
+      },
+      {
+        "file": "Lakshadweep.csv",
+        "entity": "Lakshadweep",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 2,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 27.312231553796916,
+        "temp_max_c": 31.20962000000003
+      },
+      {
+        "file": "Madhya_Pradesh.csv",
+        "entity": "Madhya Pradesh",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.394938931915686,
+        "temp_max_c": 44.660360000000026
+      },
+      {
+        "file": "Maharashtra.csv",
+        "entity": "Maharashtra",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 26.29328423065308,
+        "temp_max_c": 42.47866000000005
+      },
+      {
+        "file": "Manipur.csv",
+        "entity": "Manipur",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 19.785703987192676,
+        "temp_max_c": 33.487360000000024
+      },
+      {
+        "file": "Meghalaya.csv",
+        "entity": "Meghalaya",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 21.578258544070586,
+        "temp_max_c": 34.33224000000001
+      },
+      {
+        "file": "Mizoram.csv",
+        "entity": "Mizoram",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 21.85021425723436,
+        "temp_max_c": 37.17610000000002
+      },
+      {
+        "file": "Nagaland.csv",
+        "entity": "Nagaland",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 19.514113688757348,
+        "temp_max_c": 32.788080000000036
+      },
+      {
+        "file": "NCT_of_Delhi.csv",
+        "entity": "Delhi",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 24.748343036911763,
+        "temp_max_c": 46.71633000000003
+      },
+      {
+        "file": "Odisha.csv",
+        "entity": "Odisha",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.926261160514734,
+        "temp_max_c": 42.64343000000002
+      },
+      {
+        "file": "Puducherry.csv",
+        "entity": "Puducherry",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 28.09180926176526,
+        "temp_max_c": 36.94348000000002
+      },
+      {
+        "file": "Punjab.csv",
+        "entity": "Punjab",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 23.886721310940636,
+        "temp_max_c": 46.28332
+      },
+      {
+        "file": "Rajasthan.csv",
+        "entity": "Rajasthan",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 26.199006895426834,
+        "temp_max_c": 46.71243000000004
+      },
+      {
+        "file": "Sikkim.csv",
+        "entity": "Sikkim",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 1,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 4.9188792835135855,
+        "temp_max_c": 18.40780000000001
+      },
+      {
+        "file": "Tamil_Nadu.csv",
+        "entity": "Tamil Nadu",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 27.265881635957253,
+        "temp_max_c": 39.02355
+      },
+      {
+        "file": "Telangana.csv",
+        "entity": "Telangana",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 27.355347024708536,
+        "temp_max_c": 43.93000000000001
+      },
+      {
+        "file": "Tripura.csv",
+        "entity": "Tripura",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 24.71662394248779,
+        "temp_max_c": 39.06936000000002
+      },
+      {
+        "file": "Uttar_Pradesh.csv",
+        "entity": "Uttar Pradesh",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.109258690267648,
+        "temp_max_c": 45.35840000000002
+      },
+      {
+        "file": "Uttarakhand.csv",
+        "entity": "Uttarakhand",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 11.395950492357903,
+        "temp_max_c": 29.523740000000032
+      },
+      {
+        "file": "West_Bengal.csv",
+        "entity": "West Bengal",
+        "rows": 16554,
+        "date_min": "1979-01-01",
+        "date_max": "2024-04-27",
+        "duplicate_dates": 0,
+        "all_nan_rows": 1,
+        "utci_nan_rows": 90,
+        "utci_first_nan": "2024-01-29",
+        "utci_implausible": 0,
+        "ssrd_negative_min_rows": 4381,
+        "temp_mean_c": 25.453818615356756,
+        "temp_max_c": 40.763239999999996
+      }
+    ],
+    "national": {
+      "rows": 15341,
+      "date_min": "1979-01-01",
+      "date_max": "2020-12-31",
+      "duplicates": 0,
+      "utci_min_k": 285.13859920955275,
+      "utci_max_k": 307.7686198647837
+    }
+  },
+  "cea": {
+    "report_dates": {
+      "dgr2": "2026-10-26",
+      "dgr3": "2026-10-26",
+      "dgr17": "2026-10-26"
+    },
+    "retrieved_at": {
+      "dgr2": null,
+      "dgr3": "2026/10/28 10:34:33",
+      "dgr17": "2026/10/28 10:44:23"
+    },
+    "dgr2_station_rows": 542,
+    "dgr2_total_rows": 41,
+    "dgr2_states": 34,
+    "dgr2_sum_vs_totals_max_resid": 4.3655745685100555e-11,
+    "dgr2_monitored_total_mw": 313363.786,
+    "dgr3_total_mw": 311714.5250000001,
+    "dgr17_total_mw": 313363.78599999996,
+    "coal_check": [
+      {
+        "fuel": "Coal + lignite",
+        "cea_monitored_mw_2026_10_26": 231807.51,
+        "ember_capacity_mw": 226256.84,
+        "ember_period": "2025-11-01 00:00:00",
+        "ratio_cea_to_ember": 1.0245326063954576
+      },
+      {
+        "fuel": "Nuclear",
+        "cea_monitored_mw_2026_10_26": 8780.0,
+        "ember_capacity_mw": 8780.0,
+        "ember_period": "2025-11-01 00:00:00",
+        "ratio_cea_to_ember": 1.0
+      },
+      {
+        "fuel": "Hydro",
+        "cea_monitored_mw_2026_10_26": 52064.65999999998,
+        "ember_capacity_mw": 55537.27,
+        "ember_period": "2025-11-01 00:00:00",
+        "ratio_cea_to_ember": 0.9374724396787956
+      },
+      {
+        "fuel": "Natural gas",
+        "cea_monitored_mw_2026_10_26": 19642.834999999992,
+        "ember_capacity_mw": 20122.41,
+        "ember_period": "2025-11-01 00:00:00",
+        "ratio_cea_to_ember": 0.9761671191472588
+      }
+    ]
+  },
+  "generated_at": "2026-10-28T22:53:38",
+  "limitations": [
+    "Ember covers 2019-01 to 2025-11; the demand and weather files stop on 2024-04-28 / 2024-04-26. Only 2019-01..2024-04 can be compared across sources.",
+    "Energy met (demand) and generation (Ember) are different concepts: generation is where power is produced, energy met is where it is delivered. Their ratio is a context proxy, not an import/export measurement.",
+    "The 'Total' of the peak-met file is NOT a coincident (simultaneous) national peak: where it differs from the sum of the entity peaks by more than 1 MW it is above the sum on 763 days (median +1,905 MW) and below on only 88; mean Total 167,834 MW vs mean component sum 167,549 MW. A simultaneous peak can never exceed the sum of non-simultaneous state peaks, so the national peak is treated as a non-coincident total that overstates true simultaneous demand. No peak is summed over days.",
+    "The demand files do not include definitions; peak met, peak unmet and energy met are interpreted from names, units and magnitude checks.",
+    "Corrected files contain fractional (neighbour-interpolated) replacement values for obvious typos; the pipeline keeps a flag on every corrected cell.",
+    "peak_unmet has no corrected version: 100 negative cells are set to NaN (kept in `*_reported`) and spike flags are advisory.",
+    "Andhra Pradesh energy before 2014-06-02 includes the area that later became Telangana (Telangana is empty until then).",
+    "Andaman & Nicobar and Lakshadweep have no demand data; Ladakh has none either (Ember Ladakh starts 2021-07).",
+    "Weather is a state-level spatial aggregate of reanalysis-style variables; it cannot represent within-state variation (e.g. hill vs plain areas). UTCI is missing from 2024-01-29.",
+    "No population, GDP or industrial-activity data were supplied, so per-capita comparisons are not possible; shares, index numbers and per-MW measures are used instead.",
+    "No state geometry was supplied, so the dashboard has no choropleth map.",
+    "CEA 'monitored capacity' covers conventional (thermal/hydro/nuclear) stations only; the three CEA files are one-day snapshots (2026-10-26) and are not a time series.",
+    "Capacity is a stock reported per month (end-of-period convention not documented); implied capacity factors for fast-growing solar are therefore biased low.",
+    "The national daily load factor divides energy by (reported total peak x 24 h); because that total is a non-coincident sum it is biased low relative to a true system load factor."
+  ]
+}

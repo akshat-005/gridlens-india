@@ -1,0 +1,12 @@
+dataset,file,content,rows,date_min,date_max,frequency,units,geography,role
+Ember monthly (long),india_monthly_full_release_long_format.csv,"Generation (GWh), capacity (MW), emissions (ktCO2, gCO2/kWh) by state x fuel",238200,2019-01-01,2025-11-01,Monthly,GWh; MW; ktCO2; gCO2/kWh; %,38 labels (36 states/UTs + India Total + Others),Primary
+Ember yearly (long),india_yearly_full_release_long_format.csv,Same variables aggregated by calendar year,17214,2019,2024,Yearly,GWh; MW; ktCO2; gCO2/kWh; %,38 labels,Primary
+Daily energy met (supplied) - corrected,corrected_daily_energy_met_MU.csv,Wide: one column per state/UT/entity + reported Total,3955,2013-01-01,2024-04-28,Daily,MU (=GWh),34 state/UT + 2 non-state entities + Total (2 empty),Primary
+Daily peak power demand met - corrected,corrected_peak_met_MW.csv,Wide: one column per state/UT/entity + reported Total,3955,2013-01-01,2024-04-28,Daily,MW,34 state/UT + 2 non-state entities + Total (2 empty),Primary
+Daily peak unmet demand (shortfall),peak_unmet_MW.csv,Wide: one column per state/UT/entity + reported Total,3955,2013-01-01,2024-04-28,Daily,MW,34 state/UT + 2 non-state entities + Total (2 empty),Primary
+Uncorrected originals,daily_energy_met_MU.csv; peak_met_MW.csv,Used only to document what the 'corrected' files changed,3955,2013-01-01,2024-04-28,Daily,MU; MW,same as above,Comparison only
+State weather (36 files),Andhra_Pradesh.csv ... West_Bengal.csv,"Daily min/mean/max of temperature, dew point, wind, solar radiation, cloud cover, UTCI",595944,1979-01-01,2024-04-27,Daily,"K (temperature, UTCI); m/s; as supplied (radiation); fraction (cloud)",36 state/UT files,Supplementary
+National weighted UTCI,weighted_daily_mean_utci_india.csv,India-wide weighted daily mean UTCI,15341,1979-01-01,2020-12-31,Daily,K,India (one series),Supplementary
+CEA DGR-2 station report,dgr2-2026-10-26.xls,Station/unit generation by region > state > sector > type,542,2026-10-26,2026-10-26,Snapshot (1 day + FY-to-date),MU; MW,34 states + Bhutan imports,Snapshot
+CEA DGR-3 capacity availability,dgr3-2026-10-26.xls,"Monitored capacity, outages, capacity online by region",6,2026-10-26,2026-10-26,Snapshot,MW,5 regions + total,Snapshot
+CEA DGR-17 fuel-wise generation,dgr17-2026-10-26.xls,National generation by fuel (today / month / FY-to-date),11,2026-10-26,2026-10-26,Snapshot,MU; MW,India,Snapshot

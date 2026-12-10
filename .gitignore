@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.claude/
+.DS_Store
+Thumbs.db
+
+.impeccable/
+
+# Raw data (Ember, demand, weather, CEA) are large, supplied separately, and redistribution is unconfirmed.
+# Synthetic messy copies are shipped on purpose.
+datasets/*
+!datasets/synthetic/
+
+# Rebuild with: python -m src.pipeline   (comment these out to ship the built tables)
+# data/processed/*.parquet

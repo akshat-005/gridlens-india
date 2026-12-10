@@ -1,0 +1,303 @@
+table,column,dtype,unit,description,missing_pct
+ember_monthly,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,0.0
+ember_monthly,geo_type,str,,state_ut | national_total | placeholder,0.0
+ember_monthly,state_type,str,,state | Union territory | total (as labelled by Ember),0.0
+ember_monthly,period,datetime64[us],date,Month start (monthly) or 1 January (yearly) of the observation,0.0
+ember_monthly,cap_bioenergy_mw,float64,MW,Installed capacity (stock) - bioenergy,2.79
+ember_monthly,cap_clean_mw,float64,MW,Installed capacity (stock) - clean (renewables + nuclear),2.79
+ember_monthly,cap_coal_mw,float64,MW,Installed capacity (stock) - coal,5.02
+ember_monthly,cap_fossil_mw,float64,MW,Installed capacity (stock) - fossil (coal + gas and other fossil),5.02
+ember_monthly,cap_gas_mw,float64,MW,Installed capacity (stock) - natural gas,5.02
+ember_monthly,cap_gas_other_fossil_mw,float64,MW,Installed capacity (stock) - gas and other fossil,5.02
+ember_monthly,cap_hydro_bio_other_mw,float64,MW,"Installed capacity (stock) - hydro, bioenergy and other renewables",2.79
+ember_monthly,cap_hydro_mw,float64,MW,Installed capacity (stock) - hydro,2.79
+ember_monthly,cap_nuclear_mw,float64,MW,Installed capacity (stock) - nuclear,5.02
+ember_monthly,cap_other_fossil_mw,float64,MW,Installed capacity (stock) - other fossil fuels,5.02
+ember_monthly,cap_other_renewables_mw,float64,MW,Installed capacity (stock) - other renewables,49.17
+ember_monthly,cap_renewables_mw,float64,MW,"Installed capacity (stock) - renewables (wind and solar + hydro, bio, other)",2.79
+ember_monthly,cap_solar_mw,float64,MW,Installed capacity (stock) - solar,2.79
+ember_monthly,cap_wind_mw,float64,MW,Installed capacity (stock) - wind,2.79
+ember_monthly,cap_wind_solar_mw,float64,MW,Installed capacity (stock) - wind and solar,2.79
+ember_monthly,emis_bioenergy_ktco2,float64,ktCO2,Power-sector emissions - bioenergy,0.0
+ember_monthly,emis_clean_ktco2,float64,ktCO2,Power-sector emissions - clean (renewables + nuclear),0.0
+ember_monthly,emis_co2_intensity_provided_g_per_kwh,float64,gCO2/kWh,Carbon intensity as supplied by Ember (not averaged; recomputed for aggregates),1.75
+ember_monthly,emis_coal_ktco2,float64,ktCO2,Power-sector emissions - coal,2.63
+ember_monthly,emis_fossil_ktco2,float64,ktCO2,Power-sector emissions - fossil (coal + gas and other fossil),2.63
+ember_monthly,emis_gas_ktco2,float64,ktCO2,Power-sector emissions - natural gas,2.63
+ember_monthly,emis_gas_other_fossil_ktco2,float64,ktCO2,Power-sector emissions - gas and other fossil,2.63
+ember_monthly,emis_hydro_bio_other_ktco2,float64,ktCO2,"Power-sector emissions - hydro, bioenergy and other renewables",0.0
+ember_monthly,emis_hydro_ktco2,float64,ktCO2,Power-sector emissions - hydro,0.0
+ember_monthly,emis_nuclear_ktco2,float64,ktCO2,Power-sector emissions - nuclear,2.63
+ember_monthly,emis_other_fossil_ktco2,float64,ktCO2,Power-sector emissions - other fossil fuels,2.63
+ember_monthly,emis_other_renewables_ktco2,float64,ktCO2,Power-sector emissions - other renewables,0.0
+ember_monthly,emis_renewables_ktco2,float64,ktCO2,"Power-sector emissions - renewables (wind and solar + hydro, bio, other)",0.0
+ember_monthly,emis_solar_ktco2,float64,ktCO2,Power-sector emissions - solar,0.0
+ember_monthly,emis_total_ktco2,float64,ktCO2,Power-sector emissions - all sources,0.0
+ember_monthly,emis_wind_ktco2,float64,ktCO2,Power-sector emissions - wind,0.0
+ember_monthly,emis_wind_solar_ktco2,float64,ktCO2,Power-sector emissions - wind and solar,0.0
+ember_monthly,gen_bioenergy_gwh,float64,GWh,Electricity generation - bioenergy,0.0
+ember_monthly,gen_clean_gwh,float64,GWh,Electricity generation - clean (renewables + nuclear),0.0
+ember_monthly,gen_coal_gwh,float64,GWh,Electricity generation - coal,2.63
+ember_monthly,gen_fossil_gwh,float64,GWh,Electricity generation - fossil (coal + gas and other fossil),2.63
+ember_monthly,gen_gas_gwh,float64,GWh,Electricity generation - natural gas,2.63
+ember_monthly,gen_gas_other_fossil_gwh,float64,GWh,Electricity generation - gas and other fossil,2.63
+ember_monthly,gen_hydro_bio_other_gwh,float64,GWh,"Electricity generation - hydro, bioenergy and other renewables",0.0
+ember_monthly,gen_hydro_gwh,float64,GWh,Electricity generation - hydro,0.0
+ember_monthly,gen_nuclear_gwh,float64,GWh,Electricity generation - nuclear,2.63
+ember_monthly,gen_other_fossil_gwh,float64,GWh,Electricity generation - other fossil fuels,2.63
+ember_monthly,gen_other_renewables_gwh,float64,GWh,Electricity generation - other renewables,0.0
+ember_monthly,gen_renewables_gwh,float64,GWh,"Electricity generation - renewables (wind and solar + hydro, bio, other)",0.0
+ember_monthly,gen_solar_gwh,float64,GWh,Electricity generation - solar,0.0
+ember_monthly,gen_total_gwh,float64,GWh,Electricity generation - all sources,0.0
+ember_monthly,gen_wind_gwh,float64,GWh,Electricity generation - wind,0.0
+ember_monthly,gen_wind_solar_gwh,float64,GWh,Electricity generation - wind and solar,0.0
+ember_monthly,year,int32,year,Calendar year,0.0
+ember_monthly,month,int32,1-12,Calendar month,0.0
+ember_monthly,season,str,,"IMD season: Winter, Summer, Monsoon, Post-monsoon",0.0
+ember_monthly,fiscal_year,int32,year,Indian fiscal year starting 1 April (2023 = FY2023-24),0.0
+ember_monthly,days_in_month,int32,days,Calendar days in the month,0.0
+ember_monthly,renewable_share_pct,float64,%,100 x renewables / total generation (Ember 'Renewables' incl. hydro),1.75
+ember_monthly,wind_solar_share_pct,float64,%,100 x (wind+solar) / total generation,1.75
+ember_monthly,clean_share_pct,float64,%,100 x (renewables + nuclear) / total generation,1.75
+ember_monthly,fossil_share_pct,float64,%,100 x fossil / total generation,4.38
+ember_monthly,coal_share_pct,float64,%,100 x coal / total generation,4.38
+ember_monthly,co2_intensity_calc_g_per_kwh,float64,gCO2/kWh,Recomputed: emissions (kt) / generation (GWh) x 1000,1.75
+ember_monthly,cf_coal_pct,float64,%,Implied capacity factor of coal = GWh / (MW x hours/1000); approximate,51.35
+ember_monthly,cf_gas_pct,float64,%,Implied capacity factor of gas = GWh / (MW x hours/1000); approximate,55.82
+ember_monthly,cf_nuclear_pct,float64,%,Implied capacity factor of nuclear = GWh / (MW x hours/1000); approximate,81.62
+ember_monthly,cf_hydro_pct,float64,%,Implied capacity factor of hydro = GWh / (MW x hours/1000); approximate,16.89
+ember_monthly,cf_solar_pct,float64,%,Implied capacity factor of solar = GWh / (MW x hours/1000); approximate,2.79
+ember_monthly,cf_wind_pct,float64,%,Implied capacity factor of wind = GWh / (MW x hours/1000); approximate,72.38
+ember_yearly,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,0.0
+ember_yearly,geo_type,str,,state_ut | national_total | placeholder,0.0
+ember_yearly,state_type,str,,state | Union territory | total (as labelled by Ember),0.0
+ember_yearly,period,datetime64[us],date,Month start (monthly) or 1 January (yearly) of the observation,0.0
+ember_yearly,cap_bioenergy_mw,float64,MW,Installed capacity (stock) - bioenergy,0.0
+ember_yearly,cap_clean_mw,float64,MW,Installed capacity (stock) - clean (renewables + nuclear),0.0
+ember_yearly,cap_coal_mw,float64,MW,Installed capacity (stock) - coal,2.69
+ember_yearly,cap_fossil_mw,float64,MW,Installed capacity (stock) - fossil (coal + gas and other fossil),2.69
+ember_yearly,cap_gas_mw,float64,MW,Installed capacity (stock) - natural gas,2.69
+ember_yearly,cap_gas_other_fossil_mw,float64,MW,Installed capacity (stock) - gas and other fossil,2.69
+ember_yearly,cap_hydro_bio_other_mw,float64,MW,"Installed capacity (stock) - hydro, bioenergy and other renewables",0.0
+ember_yearly,cap_hydro_mw,float64,MW,Installed capacity (stock) - hydro,0.0
+ember_yearly,cap_nuclear_mw,float64,MW,Installed capacity (stock) - nuclear,2.69
+ember_yearly,cap_other_fossil_mw,float64,MW,Installed capacity (stock) - other fossil fuels,2.69
+ember_yearly,cap_other_renewables_mw,float64,MW,Installed capacity (stock) - other renewables,49.78
+ember_yearly,cap_renewables_mw,float64,MW,"Installed capacity (stock) - renewables (wind and solar + hydro, bio, other)",0.0
+ember_yearly,cap_solar_mw,float64,MW,Installed capacity (stock) - solar,0.0
+ember_yearly,cap_wind_mw,float64,MW,Installed capacity (stock) - wind,0.0
+ember_yearly,cap_wind_solar_mw,float64,MW,Installed capacity (stock) - wind and solar,0.0
+ember_yearly,emis_bioenergy_ktco2,float64,ktCO2,Power-sector emissions - bioenergy,0.0
+ember_yearly,emis_clean_ktco2,float64,ktCO2,Power-sector emissions - clean (renewables + nuclear),0.0
+ember_yearly,emis_co2_intensity_provided_g_per_kwh,float64,gCO2/kWh,Carbon intensity as supplied by Ember (not averaged; recomputed for aggregates),1.35
+ember_yearly,emis_coal_ktco2,float64,ktCO2,Power-sector emissions - coal,2.69
+ember_yearly,emis_fossil_ktco2,float64,ktCO2,Power-sector emissions - fossil (coal + gas and other fossil),2.69
+ember_yearly,emis_gas_ktco2,float64,ktCO2,Power-sector emissions - natural gas,2.69
+ember_yearly,emis_gas_other_fossil_ktco2,float64,ktCO2,Power-sector emissions - gas and other fossil,2.69
+ember_yearly,emis_hydro_bio_other_ktco2,float64,ktCO2,"Power-sector emissions - hydro, bioenergy and other renewables",0.0
+ember_yearly,emis_hydro_ktco2,float64,ktCO2,Power-sector emissions - hydro,0.0
+ember_yearly,emis_nuclear_ktco2,float64,ktCO2,Power-sector emissions - nuclear,2.69
+ember_yearly,emis_other_fossil_ktco2,float64,ktCO2,Power-sector emissions - other fossil fuels,2.69
+ember_yearly,emis_other_renewables_ktco2,float64,ktCO2,Power-sector emissions - other renewables,0.0
+ember_yearly,emis_renewables_ktco2,float64,ktCO2,"Power-sector emissions - renewables (wind and solar + hydro, bio, other)",0.0
+ember_yearly,emis_solar_ktco2,float64,ktCO2,Power-sector emissions - solar,0.0
+ember_yearly,emis_total_ktco2,float64,ktCO2,Power-sector emissions - all sources,0.0
+ember_yearly,emis_wind_ktco2,float64,ktCO2,Power-sector emissions - wind,0.0
+ember_yearly,emis_wind_solar_ktco2,float64,ktCO2,Power-sector emissions - wind and solar,0.0
+ember_yearly,gen_bioenergy_gwh,float64,GWh,Electricity generation - bioenergy,0.0
+ember_yearly,gen_clean_gwh,float64,GWh,Electricity generation - clean (renewables + nuclear),0.0
+ember_yearly,gen_coal_gwh,float64,GWh,Electricity generation - coal,2.69
+ember_yearly,gen_fossil_gwh,float64,GWh,Electricity generation - fossil (coal + gas and other fossil),2.69
+ember_yearly,gen_gas_gwh,float64,GWh,Electricity generation - natural gas,2.69
+ember_yearly,gen_gas_other_fossil_gwh,float64,GWh,Electricity generation - gas and other fossil,2.69
+ember_yearly,gen_hydro_bio_other_gwh,float64,GWh,"Electricity generation - hydro, bioenergy and other renewables",0.0
+ember_yearly,gen_hydro_gwh,float64,GWh,Electricity generation - hydro,0.0
+ember_yearly,gen_nuclear_gwh,float64,GWh,Electricity generation - nuclear,2.69
+ember_yearly,gen_other_fossil_gwh,float64,GWh,Electricity generation - other fossil fuels,2.69
+ember_yearly,gen_other_renewables_gwh,float64,GWh,Electricity generation - other renewables,0.0
+ember_yearly,gen_renewables_gwh,float64,GWh,"Electricity generation - renewables (wind and solar + hydro, bio, other)",0.0
+ember_yearly,gen_solar_gwh,float64,GWh,Electricity generation - solar,0.0
+ember_yearly,gen_total_gwh,float64,GWh,Electricity generation - all sources,0.0
+ember_yearly,gen_wind_gwh,float64,GWh,Electricity generation - wind,0.0
+ember_yearly,gen_wind_solar_gwh,float64,GWh,Electricity generation - wind and solar,0.0
+ember_yearly,year,int32,year,Calendar year,0.0
+ember_yearly,month,int32,1-12,Calendar month,0.0
+ember_yearly,season,str,,"IMD season: Winter, Summer, Monsoon, Post-monsoon",0.0
+ember_yearly,fiscal_year,int32,year,Indian fiscal year starting 1 April (2023 = FY2023-24),0.0
+ember_yearly,days_in_month,int32,days,Calendar days in the month,0.0
+ember_yearly,renewable_share_pct,float64,%,100 x renewables / total generation (Ember 'Renewables' incl. hydro),1.35
+ember_yearly,wind_solar_share_pct,float64,%,100 x (wind+solar) / total generation,1.35
+ember_yearly,clean_share_pct,float64,%,100 x (renewables + nuclear) / total generation,1.35
+ember_yearly,fossil_share_pct,float64,%,100 x fossil / total generation,4.04
+ember_yearly,coal_share_pct,float64,%,100 x coal / total generation,4.04
+ember_yearly,co2_intensity_calc_g_per_kwh,float64,gCO2/kWh,Recomputed: emissions (kt) / generation (GWh) x 1000,1.35
+ember_yearly,cf_coal_pct,float64,%,Implied capacity factor of coal = GWh / (MW x hours/1000); approximate,50.22
+ember_yearly,cf_gas_pct,float64,%,Implied capacity factor of gas = GWh / (MW x hours/1000); approximate,54.26
+ember_yearly,cf_nuclear_pct,float64,%,Implied capacity factor of nuclear = GWh / (MW x hours/1000); approximate,81.17
+ember_yearly,cf_hydro_pct,float64,%,Implied capacity factor of hydro = GWh / (MW x hours/1000); approximate,14.8
+ember_yearly,cf_solar_pct,float64,%,Implied capacity factor of solar = GWh / (MW x hours/1000); approximate,0.0
+ember_yearly,cf_wind_pct,float64,%,Implied capacity factor of wind = GWh / (MW x hours/1000); approximate,71.75
+demand_daily,date,datetime64[us],date,Observation day,0.0
+demand_daily,entity,str,,Original demand/weather column label (preserved),0.0
+demand_daily,entity_type,str,,state_ut | non_state_entity | national_total,0.0
+demand_daily,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,8.11
+demand_daily,energy_met_mu,float64,MU,"Daily energy met / electricity supplied, invalid values -> NaN",1.32
+demand_daily,energy_met_mu_reported,float64,MU,As reported in the corrected file (before invalid-value masking),1.31
+demand_daily,energy_invalid_negative,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,energy_spike,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,energy_magnitude_typo,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,energy_corrected_vs_original,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_met_mw,float64,MW,Daily maximum power demand met,1.31
+demand_daily,peak_met_mw_reported,float64,MW,As reported in the corrected file,1.31
+demand_daily,peak_met_invalid_negative,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_met_spike,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_met_magnitude_typo,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_met_corrected_vs_original,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_unmet_mw,float64,MW,"Daily peak unmet demand (shortfall), negatives -> NaN",1.4
+demand_daily,peak_unmet_mw_reported,float64,MW,As reported (may be negative),1.33
+demand_daily,peak_unmet_invalid_negative,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_unmet_spike,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_unmet_magnitude_typo,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,peak_unmet_corrected_vs_original,bool,bool,Quality flag (value kept; flag only),0.0
+demand_daily,year,int32,year,Calendar year,0.0
+demand_daily,month,int32,1-12,Calendar month,0.0
+demand_daily,season,str,,"IMD season: Winter, Summer, Monsoon, Post-monsoon",0.0
+demand_daily,fiscal_year,int32,year,Indian fiscal year starting 1 April (2023 = FY2023-24),0.0
+demand_daily,days_in_month,int32,days,Calendar days in the month,0.0
+demand_daily,weekday,int32,0-6,Day of week (Monday = 0),0.0
+demand_daily,is_weekend,bool,bool,Saturday or Sunday,0.0
+demand_daily,shortfall_pct,float64,%,100 x unmet / (met + unmet) at peak; approximate,1.4
+demand_daily,load_factor_inconsistent,bool,bool,Load factor would exceed 100 % (inputs inconsistent; value masked),0.0
+demand_daily,load_factor_pct,float64,%,100 x energy(MU)x1000 / (peak MW x 24 h); NaN where >100 % (inconsistent inputs),2.15
+demand_monthly,entity,str,,Original demand/weather column label (preserved),0.0
+demand_monthly,entity_type,str,,state_ut | non_state_entity | national_total,0.0
+demand_monthly,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,8.11
+demand_monthly,month_start,datetime64[us],date,First day of month,0.0
+demand_monthly,days_energy_valid,int64,days,Days with a valid energy value,0.0
+demand_monthly,energy_mu_per_day,float64,MU/day,Mean daily energy over valid days; NaN if coverage < 90 %,8.65
+demand_monthly,energy_mu_month_sum,float64,MU,Monthly energy; only for months with every day present,46.15
+demand_monthly,peak_met_mw_max,float64,MW,Highest daily peak in the month,1.32
+demand_monthly,peak_met_mw_mean,float64,MW,Mean of daily peaks,1.32
+demand_monthly,peak_unmet_mw_max,float64,MW,Highest daily unmet peak in the month,1.32
+demand_monthly,peak_unmet_mw_mean,float64,MW,Mean daily unmet peak,1.32
+demand_monthly,days_unmet_positive,int64,days,Days with unmet peak > 0,0.0
+demand_monthly,days_unmet_valid,int64,days,Days with a valid unmet value,0.0
+demand_monthly,days_in_month,int32,days,Calendar days in the month,0.0
+demand_monthly,coverage_energy,float64,fraction,days_energy_valid / days_in_month,0.0
+demand_monthly,month_adequate,bool,bool,>= 90 % of days present,0.0
+weather_daily,date,datetime64[us],date,Observation day,0.0
+weather_daily,entity,str,,Original demand/weather column label (preserved),0.0
+weather_daily,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,0.0
+weather_daily,t2m_min_c,float64,degC,Daily minimum 2 m temperature (state aggregate),0.0
+weather_daily,t2m_mean_c,float64,degC,Daily mean 2 m temperature (state aggregate),0.0
+weather_daily,t2m_max_c,float64,degC,Daily maximum 2 m temperature (state aggregate),0.0
+weather_daily,dewpoint_mean_c,float64,degC,Daily mean 2 m dew point,0.0
+weather_daily,utci_implausible,bool,bool,UTCI outside plausible range (masked),0.0
+weather_daily,utci_mean_c,float64,degC,Daily mean Universal Thermal Climate Index; implausible values -> NaN,2.3
+weather_daily,utci_max_c,float64,degC,Daily maximum UTCI,2.3
+weather_daily,ssrd_mean,float64,as supplied,Mean surface solar radiation downwards (ERA5 convention J/m2; unit not stated in file),0.02
+weather_daily,ssrd_negative_clipped,bool,bool,Negative radiation clipped to 0,0.0
+weather_daily,cloud_cover_mean,float64,fraction 0-1,Mean total cloud cover,0.0
+weather_daily,wind_u10_mean_ms,float64,m/s,Mean 10 m eastward wind,0.0
+weather_daily,wind_v10_mean_ms,float64,m/s,Mean 10 m northward wind,0.0
+weather_daily,wind_speed_of_mean_ms,float64,m/s,Speed of the mean wind vector (not the mean wind speed),0.0
+demand_weather_daily,date,datetime64[us],date,Observation day,0.0
+demand_weather_daily,entity,str,,Original demand/weather column label (preserved),0.0
+demand_weather_daily,entity_type,str,,state_ut | non_state_entity | national_total,0.0
+demand_weather_daily,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,0.0
+demand_weather_daily,energy_met_mu,float64,MU,"Daily energy met / electricity supplied, invalid values -> NaN",1.36
+demand_weather_daily,energy_met_mu_reported,float64,MU,As reported in the corrected file (before invalid-value masking),1.36
+demand_weather_daily,energy_invalid_negative,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,energy_spike,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,energy_magnitude_typo,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,energy_corrected_vs_original,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_met_mw,float64,MW,Daily maximum power demand met,1.36
+demand_weather_daily,peak_met_mw_reported,float64,MW,As reported in the corrected file,1.36
+demand_weather_daily,peak_met_invalid_negative,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_met_spike,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_met_magnitude_typo,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_met_corrected_vs_original,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_unmet_mw,float64,MW,"Daily peak unmet demand (shortfall), negatives -> NaN",1.44
+demand_weather_daily,peak_unmet_mw_reported,float64,MW,As reported (may be negative),1.37
+demand_weather_daily,peak_unmet_invalid_negative,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_unmet_spike,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_unmet_magnitude_typo,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,peak_unmet_corrected_vs_original,bool,bool,Quality flag (value kept; flag only),0.0
+demand_weather_daily,year,int32,year,Calendar year,0.0
+demand_weather_daily,month,int32,1-12,Calendar month,0.0
+demand_weather_daily,season,str,,"IMD season: Winter, Summer, Monsoon, Post-monsoon",0.0
+demand_weather_daily,fiscal_year,int32,year,Indian fiscal year starting 1 April (2023 = FY2023-24),0.0
+demand_weather_daily,days_in_month,int32,days,Calendar days in the month,0.0
+demand_weather_daily,weekday,int32,0-6,Day of week (Monday = 0),0.0
+demand_weather_daily,is_weekend,bool,bool,Saturday or Sunday,0.0
+demand_weather_daily,shortfall_pct,float64,%,100 x unmet / (met + unmet) at peak; approximate,1.44
+demand_weather_daily,load_factor_inconsistent,bool,bool,Load factor would exceed 100 % (inputs inconsistent; value masked),0.0
+demand_weather_daily,load_factor_pct,float64,%,100 x energy(MU)x1000 / (peak MW x 24 h); NaN where >100 % (inconsistent inputs),2.18
+demand_weather_daily,t2m_min_c,float64,degC,Daily minimum 2 m temperature (state aggregate),0.05
+demand_weather_daily,t2m_mean_c,float64,degC,Daily mean 2 m temperature (state aggregate),0.05
+demand_weather_daily,t2m_max_c,float64,degC,Daily maximum 2 m temperature (state aggregate),0.05
+demand_weather_daily,dewpoint_mean_c,float64,degC,Daily mean 2 m dew point,0.05
+demand_weather_daily,utci_implausible,object,bool,UTCI outside plausible range (masked),0.05
+demand_weather_daily,utci_mean_c,float64,degC,Daily mean Universal Thermal Climate Index; implausible values -> NaN,2.48
+demand_weather_daily,utci_max_c,float64,degC,Daily maximum UTCI,2.48
+demand_weather_daily,ssrd_mean,float64,as supplied,Mean surface solar radiation downwards (ERA5 convention J/m2; unit not stated in file),0.08
+demand_weather_daily,ssrd_negative_clipped,object,bool,Negative radiation clipped to 0,0.05
+demand_weather_daily,cloud_cover_mean,float64,fraction 0-1,Mean total cloud cover,0.05
+demand_weather_daily,wind_u10_mean_ms,float64,m/s,Mean 10 m eastward wind,0.05
+demand_weather_daily,wind_v10_mean_ms,float64,m/s,Mean 10 m northward wind,0.05
+demand_weather_daily,wind_speed_of_mean_ms,float64,m/s,Speed of the mean wind vector (not the mean wind speed),0.05
+demand_weather_daily,energy_detrended,float64,ratio,Energy / centred 365-day rolling mean (removes multi-year growth),7.48
+demand_weather_daily,peak_detrended,float64,ratio,Peak / centred 365-day rolling mean,7.48
+national_utci_daily,date,datetime64[us],date,Observation day,0.0
+national_utci_daily,utci_c,float64,degC,India weighted daily mean UTCI,0.0
+national_utci_daily,energy_met_mu,float64,MU,"Daily energy met / electricity supplied, invalid values -> NaN",7.46
+national_utci_daily,peak_met_mw,float64,MW,Daily maximum power demand met,7.46
+national_utci_daily,peak_unmet_mw,float64,MW,"Daily peak unmet demand (shortfall), negatives -> NaN",7.8
+national_utci_daily,entity,str,,Original demand/weather column label (preserved),0.0
+national_utci_daily,energy_detrended,float64,ratio,Energy / centred 365-day rolling mean (removes multi-year growth),15.81
+xcheck_national_monthly,period,datetime64[us],date,Month start (monthly) or 1 January (yearly) of the observation,0.0
+xcheck_national_monthly,gen_total_gwh,float64,GWh,Electricity generation - all sources,0.0
+xcheck_national_monthly,gen_gwh_per_day,float64,GWh/day,Ember monthly generation / days in month,0.0
+xcheck_national_monthly,energy_met_mu_per_day,float64,MU/day,Mean daily energy met (demand file),6.25
+xcheck_national_monthly,month_adequate,bool,bool,>= 90 % of days present,0.0
+xcheck_national_monthly,coverage_energy,float64,fraction,days_energy_valid / days_in_month,0.0
+xcheck_national_monthly,energy_met_to_generation,float64,ratio,energy met per day / generation per day (1 MU = 1 GWh),6.25
+xcheck_state_monthly,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,0.0
+xcheck_state_monthly,period,datetime64[us],date,Month start (monthly) or 1 January (yearly) of the observation,0.0
+xcheck_state_monthly,gen_total_gwh,float64,GWh,Electricity generation - all sources,0.0
+xcheck_state_monthly,gen_gwh_per_day,float64,GWh/day,Ember monthly generation / days in month,0.0
+xcheck_state_monthly,energy_mu_per_day,float64,MU/day,Mean daily energy over valid days; NaN if coverage < 90 %,7.34
+xcheck_state_monthly,adequate,bool,,,0.0
+xcheck_state_monthly,n_entities,int64,,,0.0
+xcheck_state_monthly,gen_to_energy_met,float64,ratio,generation per day / energy met per day (context proxy),7.34
+cea_dgr2_stations,report_date,datetime64[us],date,CEA reporting date,0.0
+cea_dgr2_stations,monitored_capacity_mw,float64,MW,CEA monitored capacity (conventional plants only),0.0
+cea_dgr2_stations,today_program_mu,float64,MU,Programmed generation on the day,0.0
+cea_dgr2_stations,today_actual_mu,float64,MU,Generation on the reporting day,0.0
+cea_dgr2_stations,fytd_program_mu,float64,MU,Programmed generation FY to date,0.0
+cea_dgr2_stations,fytd_actual_mu,float64,MU,Generation 1 April to reporting date,0.0
+cea_dgr2_stations,coal_stock_days,float64,,,64.76
+cea_dgr2_stations,outage_mw,float64,,,0.0
+cea_dgr2_stations,region,str,,CEA operating region,0.0
+cea_dgr2_stations,state_raw,str,,,0.0
+cea_dgr2_stations,state,str,,Canonical state/UT name (Ember spelling); also 'India Total'/'Others' in Ember tables,0.92
+cea_dgr2_stations,sector,str,,Central / State / Pvt,0.0
+cea_dgr2_stations,plant_type,str,,"Thermal, hydro, nuclear, gas turbine, diesel",0.0
+cea_dgr2_stations,station,str,,Power station name,0.0
+cea_dgr3_regions,report_date,datetime64[us],date,CEA reporting date,0.0
+cea_dgr3_regions,region,str,,CEA operating region,0.0
+cea_dgr3_regions,monitored_capacity_mw,float64,MW,CEA monitored capacity (conventional plants only),0.0
+cea_dgr3_regions,planned_maintenance_mw,float64,,,0.0
+cea_dgr3_regions,forced_outage_mw,float64,,,0.0
+cea_dgr3_regions,other_reasons_mw,float64,,,0.0
+cea_dgr3_regions,under_maintenance_mw,float64,,,0.0
+cea_dgr3_regions,capacity_online_mw,float64,,,0.0
+cea_dgr17_fuel,report_date,datetime64[us],date,CEA reporting date,0.0
+cea_dgr17_fuel,particulars,str,,,0.0
+cea_dgr17_fuel,monitored_capacity_mw,float64,MW,CEA monitored capacity (conventional plants only),0.0
+cea_dgr17_fuel,today_program_mu,float64,MU,Programmed generation on the day,0.0
+cea_dgr17_fuel,today_actual_mu,float64,MU,Generation on the reporting day,0.0
+cea_dgr17_fuel,month_program_mu,float64,,,0.0
+cea_dgr17_fuel,month_actual_mu,float64,MU,Generation in the current month to date,0.0
+cea_dgr17_fuel,fytd_program_mu,float64,MU,Programmed generation FY to date,0.0
+cea_dgr17_fuel,fytd_actual_mu,float64,MU,Generation 1 April to reporting date,0.0
